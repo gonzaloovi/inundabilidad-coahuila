@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coahuila: zonas susceptibles de inundación</title>
+  <meta name="description" content="Mapa interactivo del Índice de inundabilidad para una lluvia de 100 años de periodo de retorno (CENAPRED–CONAGUA) en Coahuila, con detalle por municipio y código postal en Saltillo y las principales ciudades.">
+  <meta name="author" content="CEDIL para El Coahuilense">
+  <meta property="og:title" content="Coahuila: zonas susceptibles de inundación">
+  <meta property="og:description" content="Busca tu código postal o colonia y consulta qué parte de su superficie está en zona susceptible de inundarse con una lluvia de 100 años.">
+  <meta property="og:image" content="mapas/04_Saltillo_ciudad_CP_TR100.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/maplibre-gl/maplibre-gl.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="cabeza">
+    <div>
+      <p class="ante">Índice de inundabilidad · periodo de retorno de 100 años</p>
+      <h1>Coahuila: zonas susceptibles de inundación</h1>
+    </div>
+    <div class="credito-top">Un estudio de <b>CEDIL</b> para <img src="img/elcoahuilense.svg" alt="El Coahuilense" class="logo-ec-top"></div>
+    <nav>
+      <a href="#metodo">Cómo se hizo</a>
+      <a href="#descargas">Descargas</a>
+    </nav>
+  </header>
+
+  <main class="app">
+    <aside id="panel" aria-label="Controles del mapa">
+      <section class="cifras">
+        <div><b id="k-estado">18.9 %</b><span>del territorio estatal es susceptible</span></div>
+        <div><b id="k-saltillo">24 %</b><span>de la superficie de la ciudad de Saltillo</span></div>
+      </section>
+      <p class="entrada">Zonas donde la topografía favorece que el agua se acumule o escurra con una lluvia que tiene 1 % de probabilidad de ocurrir cada año. Toca un código postal o un municipio para ver sus cifras.</p>
+
+      <section class="grupo">
+        <label class="tit" for="q">Buscar código postal o colonia</label>
+        <div class="buscador">
+          <input id="q" type="search" placeholder="Ej. 25130 o Bellavista" autocomplete="off" enterkeyhint="search">
+          <button id="buscar" type="button" class="boton">Buscar</button>
+        </div>
+        <div id="resultados" aria-live="polite"></div>
+      </section>
+
+      <section class="grupo">
+        <span class="tit">Capas</span>
+        <label class="tg"><input type="checkbox" id="c-inund" checked> Zonas susceptibles (TR100)</label>
+        <label class="tg"><input type="checkbox" id="c-cp" checked> Códigos postales coloreados por %</label>
+        <label class="tg"><input type="checkbox" id="c-mun"> Municipios coloreados por %</label>
+        <label class="tg"><input type="checkbox" id="c-urb"> Límite de localidades urbanas</label>
+        <div class="leyenda">
+          <div class="fila"><span class="sw" style="background:#1c5fa8"></span>Celda de 30 m susceptible (ciudades)</div>
+          <div class="fila"><span class="rampa azul"></span>Densidad en celdas de 150 m (resto del estado)</div>
+          <div class="fila sub">% de superficie susceptible</div>
+          <div class="escala" id="escala"></div>
+        </div>
+      </section>
+
+      <section class="grupo">
+        <span class="tit">Saltillo: CP con mayor proporción</span>
+        <p class="nota-chica">Códigos postales urbanos del municipio con al menos 20 ha.</p>
+        <ol class="lista" id="lista-cp"></ol>
+      </section>
+
+      <section class="grupo">
+        <span class="tit">Municipios</span>
+        <ol class="lista" id="lista-mun"></ol>
+      </section>
+    </aside>
+    <div id="mapa" role="region" aria-label="Mapa de zonas susceptibles de inundación"></div>
+  </main>
+
+  <section class="texto" id="metodo">
+    <div class="estrecho">
+      <h2>Cómo se hizo</h2>
+      <p>La capa es el <b>Índice de inundabilidad para un periodo de retorno de 100 años</b> del Atlas Nacional de Riesgos (CENAPRED–CONAGUA), un ráster de celdas de 30 m. El índice parte del índice topográfico de Beven y Kirkby y agrega factores de suelo, hidrología y precipitación sobre el continuo de elevaciones de INEGI (Uribe-Alcántara, Montes-León y García-Celis; Montes, 2011). Sirve para identificar de forma preliminar las áreas que podrían inundarse con una lluvia de esa magnitud.</p>
+      <p>Recortamos el ráster de la región Noreste al estado y calculamos qué parte de cada municipio, localidad y código postal cae en zona susceptible. Los límites y la población 2020 son de INEGI. Los polígonos de códigos postales son de SEPOMEX (datos.gob.mx) y la lista de asentamientos de cada código viene del Catálogo Nacional de Códigos Postales de Correos de México (corte del 12 de noviembre de 2026).</p>
+      <h3>Qué no dice este mapa</h3>
+      <ul>
+        <li>No es un mapa de peligro: no da profundidades ni velocidades del agua.</li>
+        <li>No considera colectores pluviales, bordos, canalizaciones ni obras recientes.</li>
+        <li>Las celdas de 30 m ensanchan los cauces angostos, así que dentro de la ciudad el porcentaje de un código postal puede sobreestimarse donde hay arroyos encauzados.</li>
+        <li>Un código postal agrupa varias colonias; su porcentaje es un promedio y no aplica igual a cada una.</li>
+        <li>Los límites municipales están simplificados: las superficies por municipio son aproximadas (±1–2 %).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="texto alt" id="descargas">
+    <div class="estrecho">
+      <h2>Descargas</h2>
+      <ul class="descargas">
+        <li><a href="descargas/Inundabilidad_TR100_Coahuila_tablas.xlsx">Tablas en Excel</a> · municipios, localidades y códigos postales con sus asentamientos.</li>
+        <li><a href="descargas/Inundabilidad_Coahuila_QGIS.zip">Paquete para QGIS</a> · ráster de 30 m recortado a Coahuila, GeoPackage con estilos y proyecto listo para abrir (12 MB).</li>
+        <li>Tablas en CSV: <a href="descargas/csv/municipios_coahuila_TR100.csv">municipios</a>, <a href="descargas/csv/localidades_coahuila_TR100.csv">localidades</a> y <a href="descargas/csv/codigos_postales_coahuila_TR100.csv">códigos postales</a>. <a href="descargas/LEEME.md">Diccionario de datos y advertencias</a>.</li>
+        <li>Mapas en alta resolución: <a href="mapas/01_Coahuila_zonas_susceptibles_TR100.png">Coahuila</a>, <a href="mapas/02_Coahuila_porcentaje_municipal_TR100.png">ranking municipal</a>, <a href="mapas/03_Saltillo_municipio_TR100.png">municipio de Saltillo</a> y <a href="mapas/04_Saltillo_ciudad_CP_TR100.png">ciudad de Saltillo por código postal</a>.</li>
+      </ul>
+      <footer class="pie">
+        <p class="pie-credito"><b>Estudio elaborado por CEDIL a solicitud de El Coahuilense.</b></p>
+        <div class="logos">
+          <div class="logo-bloque"><span>Elaboración</span><img src="img/cedil.png" alt="Centro de Estudios y Divulgación para la Libertad A.C. (CEDIL)" class="logo-cedil"></div>
+          <div class="logo-bloque"><span>A solicitud de</span><img src="img/elcoahuilense.svg" alt="El Coahuilense" class="logo-ec"></div>
+        </div>
+        <p>Datos: Índice de inundabilidad TR100, Atlas Nacional de Riesgos (CENAPRED–CONAGUA); Marco Geoestadístico y Censo 2020 (INEGI); polígonos de códigos postales (SEPOMEX, datos.gob.mx); Catálogo Nacional de Códigos Postales (Correos de México). Mapa base: OpenFreeMap, datos de © OpenStreetMap.</p>
+      </footer>
+    </div>
+  </section>
+
+  <script src="vendor/maplibre-gl/maplibre-gl.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

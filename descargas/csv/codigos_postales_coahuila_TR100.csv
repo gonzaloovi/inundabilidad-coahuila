@@ -1,0 +1,1316 @@
+﻿cp,cve_mun,municipio_sepomex,n_asent,asentamientos,tipos,zona,area_ha,inund_ha,pct_inund
+25000,030,Saltillo,1.0,Saltillo Centro,Colonia,Urbano,654.84,262.17,40.04
+25010,030,Saltillo,8.0,Vista Hermosa; La Fuente; Privada la Misión; Privada la Campana; Nuevo Saltillo; Privada de San Javier; Solidaridad; Parajes de la Sierra,Colonia; Fraccionamiento,Urbano,179.55,54.45,30.33
+25013,030,Saltillo,14.0,15 de Septiembre; Villa Morelos; Milenio; El Monte del Sinaí; Cordillera; La Cascada; Ampliación Morelos; Amistad; Morelos Nueva Creación; Balcones de Morelos; Valle de Morelos; Parque Industrial Amistad; Privada Morelos; Colibrí,Colonia; Fraccionamiento; Zona industrial,Urbano,341.46,33.3,9.75
+25014,030,Saltillo,3.0,10 de Abril; San Pedro de los Pinos; Cecilia Ocelli de Salinas,Colonia,Urbano,15.84,13.23,83.52
+25015,030,Saltillo,14.0,Fundadores; El Pedregal; Fuentes del Pedregal; Edgar Puente; Nueva Vida; Villa de Santiago; Lomas del Pedregal; Lomas de Zapaliname; Valle de las Aves; Salomón Abedrop; Lomas de San Francisco; Nueva Independencia; Nuevo Progreso; Introductores de Ganado,Colonia; Fraccionamiento,Urbano,362.25,54.27,14.98
+25016,030,Saltillo,25.0,Ignacio Zaragoza; Residencial los Rosales; Colinas de Santiago; Popular Loma Blanca; Sierra Alta Residencial; Prados de San José; Tres Vientos; Valle de los Almendros; Privada Villas de San José; Nuevo Valle de los Almendros; Ciudad Mirasierra; Lomas del Bosque; Puerta del Oriente; Privadas la Torre; Privada los Magueyes; Loma Linda; Gaspar Valdez; Real del Sol; Recreativo Sección 38; Francisco I Madero Rústico; Nuevo Mirasierra; Privadas Sierras del Oriente; Sierra Blanca; Misión Cerritos; Santa Lucía,Colonia; Fraccionamiento,Urbano,1766.25,373.86,21.17
+25017,030,Saltillo,3.0,Ampliación Valle de Morelos; Morelos; Ampliación Morelos Segundo Sector,Colonia; Fraccionamiento,Urbano,154.17,56.43,36.6
+25019,030,Saltillo,20.0,Conquistadores; Privada Nogal I; La Nogalera; El Cerrito; Nueva Tlaxcala; Rubén Jaramillo; Tierra y Libertad; La Morita; Nueva Imagen; El Ejido; El Nogalar; Nuevo Amanecer; Las Candelarias; Postal Cerritos; San José; Los Lirios; Candelarias Residencial; Santa María; Las Maravillas; Villa Fundadores,Colonia; Fraccionamiento,Urbano,297.45,24.03,8.08
+25020,030,Saltillo,7.0,Provivienda; San Ramón; Urdiñola; Zapaliname; Indio; San Esteban; Valle de San Ramón,Colonia; Fraccionamiento,Urbano,176.22,86.04,48.83
+25022,030,Saltillo,2.0,Centro Metropolitano; Parque las Maravillas,Equipamiento,Urbano,239.22,15.57,6.51
+25023,030,Saltillo,12.0,Universidad Pueblo; Montevista; Cantabria; Nueva Esperanza; La Palma; El Paraíso; San Vicente; Arboledas Popular; Loma Bonita; Valle de las Palmas; Valle de Santa Elena; La Rosaleda,Colonia; Fraccionamiento,Urbano,166.05,47.34,28.51
+25030,030,Saltillo,4.0,Agua Azul; Arcos de Belén; González Cepeda; Loma de Santa Anita,Colonia,Urbano,70.83,18.99,26.81
+25034,030,Saltillo,3.0,Magisterio Sección 38; Santa Anita; Esther Santos,Colonia; Fraccionamiento,Urbano,26.19,0.0,0.0
+25036,030,Saltillo,1.0,Huertas de Venancio,Colonia,Urbano,6.48,3.15,48.61
+25038,030,Saltillo,2.0,Condesa; Ampliación San Ramón,Colonia,Urbano,17.01,5.31,31.22
+25039,030,Saltillo,1.0,Deimos,Colonia,Urbano,1.44,0.63,43.75
+25040,030,Saltillo,5.0,Ojo de Agua; San Lorenzo; Barrio Santa Anita; Viramontes; Balcones de Bellavista,Barrio; Colonia; Fraccionamiento,Urbano,53.73,13.59,25.29
+25043,030,Saltillo,1.0,Héroes de Chapultepec,Colonia,Urbano,9.63,3.6,37.38
+25045,030,Saltillo,2.0,Zapateros; Portal de Santiago,Colonia; Fraccionamiento,Urbano,1.89,0.63,33.33
+25047,030,Saltillo,1.0,Los Álamos,Fraccionamiento,Urbano,4.95,0.54,10.91
+25048,030,Saltillo,2.0,Burócratas del Estado; Lomas de Chapultepec,Colonia,Urbano,25.92,4.68,18.06
+25049,030,Saltillo,3.0,Santa María; Simón Bolívar; Águila de Oro,Barrio; Colonia,Urbano,17.01,0.0,0.0
+25050,030,Saltillo,6.0,Benito Juárez; María del Carmen Cabello; Centenario; Chapultepec; La Madrid; Rosa María Gutiérrez,Colonia,Urbano,159.93,50.13,31.34
+25056,030,Saltillo,1.0,El Salvador,Colonia,Urbano,42.3,0.54,1.28
+25057,030,Saltillo,8.0,El Volcán; Los Nogales; Jesús Cabello; Lomas de San Javier; Colinas de San Francisco; La Herradura; Los Nogales II; Parajes de Oriente,Colonia; Fraccionamiento,Urbano,175.95,38.43,21.84
+25060,030,Saltillo,12.0,Bellavista; Francisco I Madero; Segovia Gil; Lázaro Cárdenas; Los Arcos; Lucio Blanco; Miravalle; San Lorenzo Oriente; Luis Donaldo Colosio; Acueducto; La Central; Bellavista Mesa de Arizpe,Colonia; Fraccionamiento; Unidad habitacional,Urbano,241.65,50.67,20.97
+25065,030,Saltillo,6.0,Huertas de San Lorenzo; 15 de Abril; Cerrada San Lorenzo; Jesús García Corona; Patria Libre; Nueva Reforma,Colonia; Fraccionamiento,Urbano,61.38,16.2,26.39
+25067,030,Saltillo,1.0,Quinta Valle,Colonia,Urbano,1.71,0.18,10.53
+25068,030,Saltillo,1.0,Quinta Esmeralda,Colonia,Urbano,2.25,0.45,20.0
+25069,030,Saltillo,3.0,Villa Universidad; Valle de Lourdes; Las Haciendas,Colonia; Fraccionamiento,Urbano,41.67,15.21,36.5
+25070,030,Saltillo,7.0,Landin; Lomas de Guadalupe; Lourdes; Privada Obregón Sur; Balcones de Landin; Lomas de Landín; Privada Rincón de Salazar,Colonia; Fraccionamiento,Urbano,228.6,49.68,21.73
+25075,030,Saltillo,2.0,26 de Marzo; Ferrocarrilero 7 de Noviembre,Colonia,Urbano,32.67,19.08,58.4
+25076,030,Saltillo,1.0,Buenos Aires,Colonia,Urbano,53.91,7.02,13.02
+25077,030,Saltillo,2.0,Los Balcones de Buenavista; Valle Alto,Colonia,Urbano,3.51,0.0,0.0
+25080,030,Saltillo,5.0,Eulalio Gutiérrez Treviño; Girasol; Parques de la Cañada; Froylán Mier Narro; Los Periodistas,Colonia; Fraccionamiento,Urbano,112.59,28.98,25.74
+25083,030,Saltillo,6.0,El Refugio la Soledad; Hacienda del Refugio; Parque Industrial la Angostura; Sierra del Sur; Hacienda el Mimbre; Amistad Alianzas,Colonia; Equipamiento; Fraccionamiento; Zona industrial,Urbano,308.61,35.73,11.58
+25084,030,Saltillo,14.0,Lomas del Sur; Valle de San Lorenzo; La Estrella; 69 Batallón de Infantería; Las Teresitas; Niños Héroes; Lomas del Refugio; Las Rosas; Colinas de San Lorenzo; Parajes de Santa Elena; Hacienda las Isabeles; Villas de la Angostura; Ampliación la Estrella; Nuevo Teresitas,Colonia; Fraccionamiento; Zona militar,Urbano,637.92,48.51,7.6
+25085,030,Saltillo,5.0,Guadalupe Victoria; Rincón de Foret; Foret; Montevalle; Genaro Vázquez Rojas,Colonia; Fraccionamiento,Urbano,61.74,10.89,17.64
+25086,030,Saltillo,3.0,Burócratas Municipales; Ampliación 26 de Marzo; Privada Colombia,Colonia; Fraccionamiento,Urbano,83.34,36.18,43.41
+25087,030,Saltillo,1.0,Ampliación Girasol,Colonia,Urbano,7.74,0.27,3.49
+25088,030,Saltillo,17.0,Hacienda Narro; Villas de San Francisco; Viñedos el Álamo; Agua Nueva; Ricardo Flores Magón; Nueva Jerusalén; El Álamo; 23 de Noviembre; El Progreso; María del Carmen Cavazos; Australia; 12 de Octubre; La Esperanza; San Juanita; El Álamo II; Mario Ortiz Rodríguez; El Álamo,Colonia; Fraccionamiento,Urbano,488.61,171.9,35.18
+25090,030,Saltillo,2.0,Lomas de Lourdes; Valle Dorado,Colonia; Fraccionamiento,Urbano,460.89,115.2,25.0
+25092,030,Saltillo,4.0,Lomas de Santa Cruz; Humberto Dávila Esquivel; Villas de San Lorenzo; Las Huertas de Lourdes,Colonia; Fraccionamiento; Unidad habitacional,Urbano,99.9,6.03,6.04
+25093,030,Saltillo,9.0,Santa Mónica; Los Buitres; Colinas del Sur; 10 de Mayo; Hacienda el Cortijo; Mesa de Lourdes; Portal del Sur; Ampliación Colinas del Sur; Los Buitres II,Colonia; Fraccionamiento,Urbano,62.64,11.97,19.11
+25094,030,Saltillo,6.0,Monteverde Residencial; Paseo de la Estrella; Privadas la Estrella; Bosques de las Lomas Residencial; Cumbres Vista Residencial; Portal de las Lomas,Fraccionamiento,Urbano,100.8,0.0,0.0
+25096,030,Saltillo,7.0,Miguel Hidalgo; Vistas de Peña; Vistas de Peña Sur; María de León; Federico Berrueto Ramón Popular; Federico Berrueto Ramón; Lomas Verdes,Colonia; Fraccionamiento,Urbano,318.96,21.78,6.83
+25097,030,Saltillo,2.0,Vicente Guerrero; Las Rosas,Colonia,Urbano,111.15,23.4,21.05
+25100,030,Saltillo,5.0,Nazario S Ortiz Garza; Industrial Valle de Saltillo; Hacienda San Rafael; Omega; La Purísima,Colonia; Fraccionamiento,Urbano,193.68,62.19,32.11
+25107,030,Saltillo,5.0,Asturias; Portal de Asturias; Rincón de Asturias; Valle Verde Sector II; Nuevo México,Colonia; Fraccionamiento,Urbano,53.37,16.38,30.69
+25110,030,Saltillo,13.0,Ciudad las Torres; Las Torres; Nuevo Atardecer; Portales; Evaristo Pérez Arreola; Valle de las Torres; Flora Ortega; El Rodeo; Valle Azteca; La Florencia; Valle de las Torres II; Balcones de las Torres; Valle Satélite,Colonia; Fraccionamiento,Urbano,304.56,82.98,27.25
+25113,030,Saltillo,1.0,Satélite Sur,Colonia,Urbano,60.93,31.32,51.4
+25114,030,Saltillo,1.0,Parque Industrial las Torres,Zona industrial,Urbano,51.39,10.98,21.37
+25115,030,Saltillo,7.0,Satélite Norte; Santorini; Saltillo 2000; Portal de los Agaves; Portal del Quijote; San José de Flores; Portal del Pedregal,Colonia; Fraccionamiento,Urbano,771.66,96.12,12.46
+25116,030,Saltillo,3.0,Valencia; Andalucía; San Isidro,Colonia; Fraccionamiento,Urbano,893.88,32.94,3.69
+25117,030,Saltillo,8.0,Ankara Residencial; Triana; Privada Lantana; Privada Luxor; Villas Castellana; Real Ankara; El Rocal Residencial; Santa Fe,Fraccionamiento,Urbano,341.91,69.84,20.43
+25120,030,Saltillo,1.0,Francisco I Madero,Colonia,Urbano,32.31,1.17,3.62
+25123,030,Saltillo,5.0,Pedregal de los Santos Sur; Ejido Padres Santos; La Parcela 74; La Magueyada; Ejido la Vega,Colonia; Ranchería,Rural; Urbano,142.74,17.28,12.11
+25124,030,Saltillo,6.0,Las Cumbres; Rancho Flores; Loma Dorada; Ocho de Enero; Ignacio Allende; Residencial Rincón de San Vicente,Colonia; Fraccionamiento,Urbano,186.93,2.25,1.2
+25125,030,Saltillo,2.0,Roma; Adolfo López Mateos,Colonia,Urbano,27.99,12.33,44.05
+25128,030,Saltillo,3.0,Josefa Ortiz de Domínguez; Puerto de Flores; 1° de Mayo,Colonia,Urbano,312.12,7.02,2.25
+25130,030,Saltillo,4.0,Anáhuac; Antonio Cárdenas; Gustavo Espinosa Mireles; Isabel Amalia Dávila,Colonia,Urbano,90.9,57.78,63.56
+25137,030,Saltillo,3.0,Pueblo Insurgentes; Paraíso; Hacienda la Magueyada,Colonia; Fraccionamiento,Urbano,88.83,36.0,40.53
+25138,030,Saltillo,6.0,González Norte; Altaria Residencial; Emilio Carranza; Valle Universidad; Privada Guadalupe; Cerrada Guadalupe,Colonia; Fraccionamiento,Urbano,58.77,21.6,36.75
+25140,030,Saltillo,13.0,Cerro del Pueblo; Ejército Constitucionalista; Independencia; Panteones; Hacienda San Pablo; Las Mitras; Sierras del Poniente; Azteca; Valle de San Antonio; Campo Verde; Obrera; María Luisa; Antonio Cárdenas Sur,Colonia; Fraccionamiento,Urbano,116.64,26.55,22.76
+25146,030,Saltillo,1.0,Oscar Flores Tapia,Colonia,Urbano,28.08,0.0,0.0
+25147,030,Saltillo,1.0,Loma Alta,Colonia,Urbano,2.07,0.0,0.0
+25150,030,Saltillo,4.0,Alfredo V Bonfil; Mirador; Universo; Valle de las Flores Popular,Colonia,Urbano,79.11,34.74,43.91
+25154,030,Saltillo,1.0,Ejido la Minita,Colonia,Urbano,673.11,21.78,3.24
+25155,030,Saltillo,5.0,Los Balcones; Puerto de la Virgen; Rincón de Guadalupe; Valle del Poniente; Las Margaritas,Colonia,Urbano,272.07,37.71,13.86
+25156,030,Saltillo,1.0,Francisco Villa,Colonia,Urbano,36.0,0.0,0.0
+25157,030,Saltillo,4.0,Los Fresnos; Valle Escondido; Valle Escondido Sur; Venustiano Carranza,Colonia,Urbano,57.69,0.0,0.0
+25160,030,Saltillo,6.0,Alameda; Del Valle; Zamora; Bordo Ferrocarril; Huerta los Pilares; Privada Quinta Narro,Colonia; Fraccionamiento,Urbano,81.81,38.79,47.41
+25167,030,Saltillo,4.0,Guayulera Tierra y Esperanza; Ampliación Pacheco; Providencia; Privada Coahuila y Zacatecas,Colonia; Fraccionamiento,Urbano,14.76,3.78,25.61
+25168,030,Saltillo,1.0,Privada Beta Centauro,Fraccionamiento,Urbano,1.53,0.9,58.82
+25169,030,Saltillo,2.0,Brisas del Valle; Unidad Modelo,Colonia,Urbano,8.91,2.97,33.33
+25170,030,Saltillo,3.0,El Bosque; La Minita; La Peñita,Colonia,Urbano,105.48,24.21,22.95
+25179,030,Saltillo,1.0,Los Cuernitos,Colonia,Urbano,15.66,0.09,0.57
+25180,030,Saltillo,3.0,Chamizal; Guayulera; Ruiz Cortines,Colonia,Urbano,120.06,67.23,56.0
+25186,030,Saltillo,2.0,San Miguel; El Edén,Colonia,Urbano,22.86,11.52,50.39
+25188,030,Saltillo,1.0,Río Verde,Colonia,Urbano,5.58,3.69,66.13
+25190,030,Saltillo,3.0,5 de Mayo; El Tanquecito; Providencia,Colonia,Urbano,20.7,2.43,11.74
+25193,030,Saltillo,1.0,Héroes de Nacozari,Colonia,Urbano,260.46,59.94,23.01
+25194,030,Saltillo,5.0,Ignacio Zaragoza Popular; Valle Verde; Julieta Pérez; Diana Laura Riojas de Colosio; Los Berros,Colonia,Urbano,66.6,24.93,37.43
+25195,030,Saltillo,1.0,Patria Nueva,Colonia,Urbano,9.9,2.97,30.0
+25196,030,Saltillo,1.0,Santa Teresa,Colonia,Urbano,12.78,7.2,56.34
+25197,030,Saltillo,6.0,Ladrilleros; Los Rosarios Popular; La Esmeralda; La Joyita; El Morillo; La Romita,Colonia; Fraccionamiento,Urbano,48.78,28.53,58.49
+25198,030,Saltillo,1.0,Los Pinos,Colonia,Urbano,9.27,3.6,38.83
+25199,030,Saltillo,1.0,San Isidro,Colonia,Urbano,6.39,0.27,4.23
+25200,030,Saltillo,12.0,Las Huertas; Los Rodríguez; Arboledas Residencial; Los Zendejos; La Rioja Terrán; La Rioja; Villanatura; Villas de Sayavedra; Jardines de Versalles; Las Cabañas; Villas del Ranchito; Rincón de Sayavedra,Colonia; Fraccionamiento,Urbano,212.4,43.11,20.3
+25203,030,Saltillo,3.0,Las Magnolias; Jacarandas Jardín; Nuestra Señora de Fátima,Colonia; Fraccionamiento,Urbano,48.69,12.69,26.06
+25204,030,Saltillo,20.0,Habita; Los González; San Alberto; Residencial San Patricio; El Portal; Privada Emilio Rodríguez; La Cantera Residencial; Habita II; La Joya; Albareda Residencial; Saqqara; Los Pinos; Valle Real; Villa Toscana; Villas de San Miguel; Los Siller; San Patricio Plus; San José Residencial; Hacienda San Jerónimo; Villas de Aranjuez,Colonia; Fraccionamiento,Urbano,854.73,239.58,28.03
+25206,030,Saltillo,4.0,Jardines Coloniales; Parque Industrial Ventura; Las Quintas; Privada Coloniales,Colonia; Fraccionamiento; Zona industrial,Urbano,122.49,38.7,31.59
+25207,030,Saltillo,7.0,Los Algodones; Country Club Residencial; Puerta del Sol; El Suspiro; Valle Hermoso; Los Cedros Residencial; Albatros Residencial,Colonia; Fraccionamiento,Urbano,386.37,32.58,8.43
+25208,030,Saltillo,6.0,Jardines del Campestre Residencial; Loma Blanca; Los Bosques; Vivennto Residencial; Nogalar del Campestre; Campestre Capellanía,Fraccionamiento,Urbano,141.3,46.35,32.8
+25209,030,Saltillo,23.0,Los Valdez; Villa San Juan; Rincón de los Adobes; Rincón de Alcántara; Sorrento; Lomas de Peña; San Juan Bautista; Torrealta Residencial; Rincón de los Encinos; Punta Bosque; La Poza; Peña Alta; Seterra Residencial; Torrada Residencial; Tossá; Los Almendros Plus; Campestre la Poza; El Campanario; Las Misiones; Quinta Real; Los Arrayanes; Santa Rosa Residencial; Villa del Carmen Residencial,Colonia; Fraccionamiento,Urbano,1003.41,132.75,13.23
+25210,030,Saltillo,12.0,Hacienda de Peña; Las Brisas; Los Álamos; Nueva España; Rancho de Peña; Rivera del Valle; Riviera Residencial; La Noria; Villa Vergel Residencial; Privadas de Santiago; Valle las Palmas; Oasis,Colonia; Fraccionamiento,Urbano,232.38,81.63,35.13
+25215,030,Saltillo,1.0,Valle San Agustín,Colonia,Urbano,47.43,10.98,23.15
+25220,030,Saltillo,5.0,Río Bravo; Virreyes Obrera; Virreyes Popular; Residencial los Encinos; Zona Industrial,Colonia; Fraccionamiento; Unidad habitacional; Zona industrial,Urbano,156.69,60.03,38.31
+25225,030,Saltillo,3.0,Virreyes Colonial; Brisas Poniente; Virreyes Industrial,Colonia; Fraccionamiento; Zona industrial,Urbano,262.44,33.93,12.93
+25230,030,Saltillo,3.0,Villa Olímpica; FOVISSSTE Virreyes; Virreyes Residencial,Colonia; Unidad habitacional,Urbano,69.75,23.76,34.06
+25238,030,Saltillo,1.0,Valle de los Virreyes,Colonia,Urbano,2.25,2.07,92.0
+25239,030,Saltillo,2.0,Virreyes Pensiones; Cima de Virreyes Residencial,Colonia; Fraccionamiento,Urbano,6.12,2.16,35.29
+25240,030,Saltillo,8.0,Kiosco; Jardín; La Salle; Privadas Luxemburgo; Santiago; San Luis; Villas de San Fernando; Villa Olímpica Oriente,Colonia; Fraccionamiento,Urbano,184.77,62.01,33.56
+25250,030,Saltillo,4.0,Los Doctores; Villas de San Carlos; Villas de San Gabriel; Villas de San Isidro,Colonia; Fraccionamiento,Urbano,75.06,11.88,15.83
+25253,030,Saltillo,4.0,Alpes Norte; Lagos Continental; Residencial los Reales; Centro de Investigación en Química Aplicada,Colonia; Equipamiento; Fraccionamiento,Urbano,87.48,27.72,31.69
+25254,030,Saltillo,1.0,San Isidro,Fraccionamiento,Urbano,36.09,3.33,9.23
+25256,030,Saltillo,1.0,Real de Peña,Colonia,Urbano,28.8,4.59,15.94
+25260,030,Saltillo,5.0,Insurgentes; Jardines del Valle; Los Maestros; Universidad; Privada Santa María,Colonia,Urbano,121.59,46.26,38.05
+25265,030,Saltillo,1.0,República Poniente,Colonia,Urbano,52.47,15.57,29.67
+25270,030,Saltillo,5.0,Cumbres; Latinoamericana; Alpes; Los Ángeles; El Charquillo,Colonia,Urbano,165.69,89.46,53.99
+25277,030,Saltillo,1.0,Jardín Oriente,Colonia,Urbano,3.87,0.0,0.0
+25279,030,Saltillo,1.0,Residencial los Parques,Fraccionamiento,Urbano,13.86,0.0,0.0
+25280,030,Saltillo,9.0,El Olmo; Guanajuato; ISSSTE; Jardines del Lago; República; República Norte; República Oriente; Tecnológico; Rancho las Varas,Colonia; Unidad habitacional,Urbano,300.24,124.92,41.61
+25284,030,Saltillo,1.0,Topo Chico,Colonia,Urbano,75.51,39.6,52.44
+25285,030,Saltillo,1.0,Joyas del Boulevard,Colonia,Urbano,0.72,0.0,0.0
+25286,030,Saltillo,2.0,Guanajuato Oriente; Los Adobes,Colonia; Fraccionamiento,Urbano,23.22,15.12,65.12
+25290,030,Saltillo,10.0,América; Europa; Oceanía; Oceanía Boulevares; Saltillo 400; Valle de las Flores INFONAVIT; Privadas de Aragón; Portales de Aragón; Las Flores; Avícola,Colonia; Fraccionamiento; Unidad habitacional,Urbano,331.74,131.04,39.5
+25293,030,Saltillo,4.0,Real Hibernia; Villa Hibernia; Rincón del Cielo; Rinconada de la Hibernia,Fraccionamiento,Urbano,4.95,2.97,60.0
+25294,030,Saltillo,15.0,Terranova; Terralta; Magisterio Sección 38; Los Zacatones; Parque Industrial Cerritos; Visalta; Terravento; El Sáuz; Santa Bárbara; San José de los Cerritos; Leandro Valle; Los Cerritos; Camino Real; Ex Hacienda los Cerritos; Hacienda Real,Colonia; Fraccionamiento; Unidad habitacional; Zona industrial,Urbano,433.8,117.36,27.05
+25295,030,Saltillo,3.0,Residencial el Tapanco; Las Praderas; Las Margaritas,Colonia; Fraccionamiento,Urbano,58.05,28.89,49.77
+25296,030,Saltillo,10.0,Bonanza; Bugambilias; La Florida; Nueva Aurora; Villas de la Aurora; Hacienda la Aurora Residencial; Cruz del Aire; Rincón de la Florida; La Rosa; Los Geranios,Colonia; Fraccionamiento,Urbano,113.58,49.41,43.5
+25297,030,Saltillo,13.0,La Hibernia; Los Cipreses; Nueva Libertad; Los Tulipanes; Alcazar Residencial; Los Chabacanos; Gustavo Díaz Ordaz; La Fragua; Privada Tulipanes; Los Olivos Residencial; El Baluarte; El Rosario; Balcones de la Aurora,Colonia; Fraccionamiento,Urbano,155.7,39.87,25.61
+25298,030,Saltillo,51.0,Portareal Residencial; Universidad la Salle; La Libertad el Puente; La Aurora; Los Manantiales; Las Canteras; Terrazas Residencial; Villas la Joya; La Libertad; La Trinidad; Real de Torrecillas Residencial; Villa Fontana; Tierra Santa Residencial; Lenna Residencial; Villa Colonial; Plaza Armillita; Bosques de la Aurora; Jardines del Plaza; Cerrada del Plaza; La Herradura; Privadas Plaza; La Escondida; Faena; Rincón Campestre; Monte Sabino Residencial; Las Villas Residencial; Montalia; Emiliano Zapata; San Ángel; Santa Cristina; La Palmilla; Rosales de la Aurora; La Cieneguita; San Luis; Real de Villas de la Aurora; El Toreo; Hacienda San Carlos; La Ciudadela; Los Molinos; Torrecillas y Ramones; Jardines de los Bosques; Residencial Plaza; San José Oriente; Conejo Ixtlero; Villa Bonita; Villas de San Sebastián; Rincones de la Aurora; Alondra; Villas de Guadalupe; Villas del Camino Real; Puerta del Rey,Colonia; Fraccionamiento,Urbano,943.11,342.09,36.27
+25300,030,Saltillo,9.0,Providencia; San José de la Joya; Parque Industrial Santa Mónica; Daimler Freightliner; Parque Industrial Alianza Derramadero; Parque Industrial Santa Fe; Chrysler de México; Parque Industrial Derramadero; Parque Industrial Alianza Derramadero Norte,Ejido; Zona industrial,Rural,11373.21,1693.98,14.89
+25301,030,Saltillo,5.0,El Clavel; Hedionda del Lobo; La Noria; Cinco de Mayo; José María Morelos (Tanque Roto),Ejido; Ranchería,Rural,5917.05,684.63,11.57
+25302,030,Saltillo,6.0,El Derramadero; Santa Teresa de los Muchachos; El Refugio de las Cajas; Cadereyta (La Pompa); La Nogalera (San Alberto); El Campestre,Colonia; Ejido; Ranchería; Rancho,Rural,10514.34,2185.38,20.78
+25303,030,Saltillo,6.0,Rancho Nuevo; Chapula; San Blas; Santa Rita; San Eligio (Anexo Santa Teresa); Los Carrizales,Colonia; Ejido,Rural,13967.19,1030.14,7.38
+25304,030,Saltillo,1.0,San Juan de la Vaquería,Ejido,Rural,17387.01,1778.13,10.23
+25305,030,Saltillo,2.0,Pino Real [Fraccionamiento Campestre]; San José de los Cerritos,Exhacienda; Rancho,Rural,5989.32,474.75,7.93
+25306,030,Saltillo,2.0,Cuauhtémoc; El Recreo,Ejido,Rural,8539.56,973.26,11.4
+25307,030,Saltillo,2.0,La Encantada; La Encantada [Estación],Ejido; Paraje,Rural,7860.51,195.84,2.49
+25310,030,Saltillo,3.0,El Caracol; El Sauz; Parque Industrial Amistad Saltillo,Ejido; Rancho; Zona industrial,Rural,6653.97,737.46,11.08
+25311,030,Saltillo,5.0,Cuautla; La Majada y Tinaja; Plan de Ayala; Puebla; El Paraíso,Colonia; Ejido,Rural,7220.52,1153.17,15.97
+25313,030,Saltillo,2.0,Llanos de la Unión; Llanos de la Unión,Ejido; Ranchería,Rural,4099.23,305.37,7.45
+25314,,,,,,,6897.69,521.19,7.56
+25315,030,Saltillo,5.0,Buenavista; La Angostura; Rincón de los Pastores; Eulalio Gutiérrez Treviño; Ampliación Rincón de los Pastores,Colonia; Ejido,Rural; Urbano,395.55,76.14,19.25
+25316,,,,,,,516.69,68.22,13.2
+25317,,,,,,,3272.13,350.82,10.72
+25318,030,Saltillo,1.0,Palma Gorda,Ejido,Rural,4756.05,606.87,12.76
+25319,,,,,,,2614.14,50.85,1.95
+25320,030,Saltillo,2.0,El Jagüey de Ferniza; La Peñita,Colonia; Ejido,Rural,10029.06,1476.99,14.73
+25321,030,Saltillo,2.0,Santa Fe de los Linderos; Santa Fe de los Linderos (Sector 2),Ejido,Rural,9308.97,1098.63,11.8
+25322,030,Saltillo,1.0,Hedionda Grande,Ejido,Rural,10100.52,2998.98,29.69
+25323,,,,,,,12616.38,3251.25,25.77
+25324,030,Saltillo,3.0,Agua Nueva; Agua Nueva; Los Ángeles,Ejido; Paraje; Rancho,Rural,17869.14,1616.67,9.05
+25325,030,Saltillo,2.0,Estación Carneros; Las Colonias,Ejido; Paraje,Rural,6348.96,1651.77,26.02
+25326,030,Saltillo,2.0,Buñuelos; San Felipe,Ejido,Rural,10867.41,3879.27,35.7
+25327,030,Saltillo,1.0,Tanque de Emergencia,Ejido,Rural,6447.51,2115.99,32.82
+25328,030,Saltillo,2.0,El Cercado; Puyas y las Hormigas (Las Hormigas),Ejido,Rural,11657.07,723.51,6.21
+25329,030,Saltillo,3.0,La Esperanza (Las Puyas); San José del Alamito; El Venado (Profesor Roberto Barrios),Ejido,Rural,17989.38,1357.65,7.55
+25330,030,Saltillo,2.0,Estación el Fraile; La India,Ejido; Paraje,Rural,13265.91,4236.75,31.94
+25331,030,Saltillo,2.0,Santa Anita; Santa Victoria,Ejido; Rancho,Rural,15388.11,1138.5,7.4
+25332,030,Saltillo,3.0,Astillero; Palmas Altas; Tinajuela,Ejido,Rural,18346.86,2172.78,11.84
+25333,030,Saltillo,2.0,Zacatera; Refugio de Altamira,Ejido,Rural,12127.95,750.87,6.19
+25334,030,Saltillo,6.0,Benito Juárez; El Mezquite; El Salitre; Guadalupe Victoria; Las Mangas; Potrero de San Pedro,Ejido,Rural,28647.81,2937.33,10.25
+25335,030,Saltillo,3.0,Gómez Farías; San Miguel (San Miguel del Banco); La Puerta (Anexo San Miguel del Banco),Ejido; Ranchería,Rural,15195.69,2607.48,17.16
+25336,030,Saltillo,5.0,Presa de los Muchachos; San Francisco del Ejido; San Juan del Retiro; Nuevo Gómez Farías; La Cuchilla,Ejido,Rural,27119.16,3730.95,13.76
+25337,030,Saltillo,4.0,El Colorado; El Rayado; Presa de Guadalupe; El Porvenir,Ejido,Rural,37040.76,10089.81,27.24
+25338,030,Saltillo,2.0,Jazminal; Punta Santa Elena,Ejido,Rural,33402.15,10280.61,30.78
+25340,030,Saltillo,2.0,Presa de San Pedro; Santa Rosa,Ejido,Rural,15432.84,184.77,1.2
+25343,030,Saltillo,4.0,Encarnación de Guzmán; San Isidro; Tanque Escondido; Puerto Rocamontes,Colonia; Ejido; Rancho,Rural,20082.15,6654.51,33.14
+25344,030,Saltillo,2.0,Santa Elena [Estación]; La Colonia de San Sebastián,Ejido; Paraje,Rural,16531.65,5354.19,32.39
+25345,030,Saltillo,1.0,Presa de San Javier,Ejido,Rural,17400.24,4794.39,27.55
+25346,030,Saltillo,1.0,La Purísima,Ejido,Rural,11901.6,5770.44,48.48
+25347,030,Saltillo,2.0,La Ventura; Tanque del Cerro,Ejido,Rural,10972.71,1971.27,17.97
+25348,030,Saltillo,1.0,El Ranchito,Ejido,Rural,10968.48,2476.35,22.58
+25350,004,Arteaga,2.0,Ambrosía Residencial; Arteaga Centro,Colonia; Fraccionamiento,Urbano,320.49,155.52,48.53
+25352,004,Arteaga,6.0,Autopista; Residencial la Nogalera; Santa Elena; El Mirador; Jardín; La Partición,Colonia; Fraccionamiento,Urbano,298.26,144.72,48.52
+25353,004,Arteaga,7.0,Las Huertas; Cumbres de Loma Azul; Mesa de las Cabras; Abraham Cepeda; Ayuntamiento; San Francisco; San Isidro,Colonia; Fraccionamiento; Zona industrial,Urbano,172.26,88.29,51.25
+25354,004,Arteaga,25.0,Los Pioneros; Las Casas; Valle Real; Las Flores; Estrella de David; Los Cedros; Privada Alameda; Canoas; EL Potrero; Hacienda del Peñol; Kilómetro Doce y Medio; Loma Alta; Los Portales; Parque Industrial Davisa Arteaga II; Pedregal de las Lomas; Universidad Autónoma de Coahuila; Valle Real; Valle Real y los Cedros; San Isidro de las Palomas; El Refugio; La Joya; Ejidal; Luis Donaldo Colosio; Loma Bonita; Loma Alta,Colonia; Equipamiento; Fraccionamiento; Rancho; Zona industrial,Rural; Urbano,1614.6,439.02,27.19
+25355,004,Arteaga,1.0,Bella Unión,Colonia,Urbano,688.86,193.59,28.1
+25356,004,Arteaga,12.0,Valle del Oriente; Parque Industrial Fundadores; Privadas los Llanos; 4 de Octubre; 11 de Octubre; Ampliación California; Arteaga Industrial Park; Campestre San Antonio; Maderas y Empaques Industriales Forestales; Parque Industrial Davisa Arteaga; Privada Buenos Aires; San Jerónimo,Colonia; Fraccionamiento; Zona industrial,Rural; Urbano,522.54,175.14,33.52
+25357,004,Arteaga,3.0,Cumbres de Zapalinamé; San Ignacio; Los Laureles,Colonia,Rural,3780.72,448.56,11.86
+25360,004,Arteaga,1.0,Los Lirios,Ejido,Rural,9123.66,1555.02,17.04
+25363,004,Arteaga,3.0,Puerto Carbonera; Las Copetonas; Piedra Blanca (El Ranchito),Ejido; Ranchería; Rancho,Rural,14031.09,1581.93,11.27
+25364,,,,,,,5604.66,549.54,9.81
+25365,004,Arteaga,4.0,El Paraíso; El Tunal; San Juan de los Dolores; Rancho Nuevo,Ejido; Pueblo; Ranchería; Rancho,Rural,8441.01,1198.44,14.2
+25366,004,Arteaga,1.0,El Carmen (Las Vigas),Ranchería,Rural,10364.31,854.28,8.24
+25367,004,Arteaga,1.0,La Nogalera,Colonia,Rural,2424.78,222.12,9.16
+25368,004,Arteaga,1.0,Server Industrial Park,Zona industrial,Rural,1164.78,134.01,11.51
+25369,004,Arteaga,1.0,Privanzas del Campestre,Fraccionamiento,Rural,499.77,15.03,3.01
+25370,004,Arteaga,4.0,El Paraíso; La Purísima; San Antonio de las Alazanas; El Dieciocho de Marzo (El Dieciocho),Colonia; Ejido; Pueblo; Rancho,Rural; Urbano,5825.7,1905.39,32.71
+25372,004,Arteaga,1.0,Los Quelites,Rancho,Rural,9234.36,819.81,8.88
+25373,004,Arteaga,3.0,Potrero de Ábrego; El Ranchito; Nuncio,Ejido; Pueblo,Rural,16289.01,1459.8,8.96
+25374,004,Arteaga,2.0,La Efigenia; Santa Rita,Ejido; Ranchería,Rural,5222.7,750.33,14.37
+25375,004,Arteaga,2.0,La Ciruela; Mesa de las Tablas,Ejido; Ranchería,Rural,9824.4,1029.15,10.48
+25380,004,Arteaga,4.0,Tierras Prietas; La Presa; Escobedo; La Biznaga,Colonia; Ranchería; Rancho,Rural,6409.53,3927.06,61.27
+25382,004,Arteaga,2.0,La Rosita; Jame,Colonia; Rancho,Rural,4070.16,691.47,16.99
+25385,004,Arteaga,2.0,San Ignacio de Abajo; San Juanito (San Juanito de los Valdez),Ranchería,Rural,4993.29,2093.58,41.93
+25386,004,Arteaga,2.0,El Porvenir; Los Llanos,Ejido; Ranchería,Rural,6517.17,4136.49,63.47
+25387,004,Arteaga,2.0,San José del Vergel; Emiliano Zapata,Ejido; Ranchería,Rural,4957.65,2655.0,53.55
+25389,004,Arteaga,1.0,Artesillas,Ejido,Rural,2914.56,946.44,32.47
+25390,004,Arteaga,1.0,Sierra Hermosa,Ejido,Rural,5204.79,1240.29,23.83
+25393,004,Arteaga,1.0,El Diamante,Ejido,Rural,5830.65,1014.57,17.4
+25395,004,Arteaga,1.0,El Cedrito,Ejido,Rural,3545.64,1233.36,34.79
+25396,004,Arteaga,1.0,Chapultepec (Chapul),Ejido,Rural,3106.44,702.72,22.62
+25398,004,Arteaga,2.0,Guadalupe; Huachichil (El Huache),Pueblo; Rancho,Rural,5526.18,1261.17,22.82
+25399,004,Arteaga,1.0,El Poleo,Ranchería,Rural,3385.08,543.42,16.05
+25400,015,Juárez,1.0,Juárez Centro,Pueblo,Urbano,222.93,46.53,20.87
+25403,,,,,,,11415.96,3058.38,26.79
+25404,,,,,,,21046.23,5347.8,25.41
+25405,,,,,,,25116.75,4846.59,19.3
+25406,015,Juárez,1.0,Presita Magueyosa,Ejido,Rural,25807.41,4111.47,15.93
+25407,,,,,,,38594.52,12236.58,31.71
+25410,015,Juárez,1.0,Don Martín,Colonia,Rural,28757.7,9007.47,31.32
+25413,015,Juárez,2.0,El Álamo (Hacienda el Álamo); El Álamo,Ejido; Exhacienda,Rural,17718.66,5261.94,29.7
+25414,,,,,,,10789.92,3144.78,29.15
+25415,,,,,,,10467.36,3209.94,30.67
+25416,,,,,,,12884.85,3648.69,28.32
+25417,,,,,,,10127.43,2645.46,26.12
+25418,015,Juárez,1.0,Santa Rita,Granja,Rural,15195.24,5669.37,37.31
+25419,015,Juárez,2.0,Sección 22-0; El Cuarenta y Cinco,Colonia; Pueblo,Rural,16257.42,6031.71,37.1
+25420,026,Progreso,2.0,Ignacio Zaragoza (Casa Blanca); Progreso,Ejido; Pueblo,Rural; Urbano,16779.42,4300.56,25.63
+25430,026,Progreso,1.0,San José de Aura,Pueblo,Rural,10678.77,3052.53,28.59
+25431,026,Progreso,2.0,San José de Aura; Mineral la Luz (Minas de la Luz),Ejido,Rural,13644.9,2948.13,21.61
+25433,,,,,,,12047.49,1405.8,11.67
+25440,026,Progreso,1.0,San Alberto,Ejido,Rural,29350.44,6488.37,22.11
+25445,026,Progreso,1.0,Jaboncillos,Ejido,Rural,21432.78,5035.68,23.5
+25446,026,Progreso,2.0,Minas de Barroterán; El Sauz (Roncesvalles),Ejido; Rancho,Rural,20356.83,5531.04,27.17
+25447,026,Progreso,1.0,Las Iglesias,Ejido,Rural,10499.31,2497.68,23.79
+25460,026,Progreso,1.0,Ramírez,Ejido,Rural,15265.26,3624.57,23.74
+25462,,,,,,,39004.38,10300.05,26.41
+25463,026,Progreso,1.0,Mexiquito,Ejido,Rural,19611.99,8926.47,45.52
+25464,,,,,,,20263.86,5583.69,27.55
+25465,,,,,,,29702.43,5830.56,19.63
+25466,,,,,,,28176.48,6442.02,22.86
+25470,008,Escobedo,1.0,Escobedo,Pueblo,Urbano,161.73,14.67,9.07
+25473,,,,,,,5490.0,1357.2,24.72
+25474,,,,,,,12147.84,2544.03,20.94
+25480,008,Escobedo,1.0,Obayos,Ejido,Rural,15926.49,2928.96,18.39
+25483,008,Escobedo,1.0,Veintinueve de Noviembre (Borregas),Ejido,Rural,10940.85,1854.0,16.95
+25490,008,Escobedo,3.0,Estación Hermanas; Primero de Mayo; Menonita (La Gaviota),Ejido; Paraje; Ranchería,Rural,2615.94,389.88,14.9
+25493,,,,,,,14166.99,1753.92,12.38
+25494,,,,,,,6335.28,1641.69,25.91
+25495,008,Escobedo,2.0,Agua de la Herradura; El Tulillo,Colonia; Ejido,Rural,13098.69,3203.1,24.45
+25496,,,,,,,20945.97,3736.89,17.84
+25500,031,San Buenaventura,2.0,San Buenaventura Centro; Chabacanos,Colonia; Fraccionamiento,Urbano,383.13,156.69,40.9
+25503,031,San Buenaventura,3.0,Benito Juárez; Pueblo Nuevo; Nueva Esperanza,Colonia; Fraccionamiento,Urbano,583.11,179.82,30.84
+25504,031,San Buenaventura,3.0,Ejido Saca de Bucareli; Solidaridad; San Andrés,Colonia; Fraccionamiento,Urbano,738.36,178.2,24.13
+25505,031,San Buenaventura,4.0,Magisterio; 18 de Febrero; Eulalio Gutiérrez; Amalia Solórzano,Colonia; Fraccionamiento,Urbano,461.79,125.28,27.13
+25506,031,San Buenaventura,4.0,Valle del Campestre; California; Reforma; 16 de Abril,Colonia; Fraccionamiento,Rural; Urbano,176.76,44.64,25.25
+25507,031,San Buenaventura,1.0,Los Nogales,Fraccionamiento,Urbano,18.54,7.2,38.83
+25508,031,San Buenaventura,2.0,San Pedro; Lindavista,Colonia; Fraccionamiento,Urbano,53.1,23.04,43.39
+25510,,,,,,,3897.99,1108.35,28.43
+25513,,,,,,,1868.13,632.07,33.83
+25514,,,,,,,3685.32,808.29,21.93
+25515,,,,,,,3735.09,619.65,16.59
+25520,,,,,,,22771.8,4455.54,19.57
+25521,,,,,,,41187.06,5685.12,13.8
+25522,031,San Buenaventura,1.0,El Berrendo (Nuevo Sacramento),Ejido,Rural,52197.03,6813.36,13.05
+25523,,,,,,,70710.75,14714.91,20.81
+25524,,,,,,,65789.46,22542.21,34.26
+25525,,,,,,,36852.21,3053.16,8.28
+25526,,,,,,,44221.59,6124.68,13.85
+25527,,,,,,,55466.01,6110.37,11.02
+25528,,,,,,,66239.64,13581.09,20.5
+25529,,,,,,,50834.52,6319.8,12.43
+25530,031,San Buenaventura,1.0,San Francisco,Ejido,Rural,3500.46,1012.5,28.92
+25532,031,San Buenaventura,1.0,Guadalupe Victoria (El Cerrito),Ejido,Rural,11713.68,2650.32,22.63
+25533,031,San Buenaventura,2.0,San Antonio de las Higueras; San Blas,Ejido,Rural,23308.83,3646.71,15.65
+25534,031,San Buenaventura,1.0,San Lorenzo,Ejido,Rural,15188.85,2962.89,19.51
+25535,031,San Buenaventura,1.0,San Antonio de la Cascada,Ejido,Rural,22623.03,4852.62,21.45
+25536,031,San Buenaventura,2.0,Nuevo Poblado del Sombrerete (Nuevo Sombrerete); Santa Gertrudis,Ejido,Rural,3210.03,558.45,17.4
+25537,,,,,,,16411.32,3755.52,22.88
+25538,,,,,,,23166.54,4654.17,20.09
+25540,001,Abasolo,8.0,Don Carlos; Abasolo; El Nogal; Hidilio de Hoyos; La Tinaja; Los Ángeles (Osvaldo Mata); Rogelio Medrano Rodríguez; La Granja,Fraccionamiento; Pueblo; Ranchería; Rancho,Rural; Urbano,260.37,100.98,38.78
+25543,,,,,,,3165.48,807.21,25.5
+25544,,,,,,,4005.0,1094.22,27.32
+25545,001,Abasolo,5.0,Oscar Jiménez Pérez; El Orejas; Los Vargas; Lozano; Lupita,Ranchería,Rural,2111.04,611.37,28.96
+25547,001,Abasolo,3.0,Los Pozos; Los Pozos Dos; San Ángel,Ranchería,Rural,9663.84,2206.71,22.83
+25550,001,Abasolo,4.0,Los Rodríguez; Oscar García Valdez; Roberto Valdés; Elmer Maldonado,Pueblo; Ranchería,Rural,8100.09,1748.88,21.59
+25553,,,,,,,4471.02,1103.04,24.67
+25554,001,Abasolo,8.0,Casa Blanca [Centro de Mejoramiento Genético]; El Huracán; La Chimenea; Los Arcos; Los Fresnos; San Antonio; San Isidro; San Pablo,Ranchería,Rural,7492.77,1714.68,22.88
+25555,001,Abasolo,7.0,Las Adjuntas; Antonio de Hoyos (Kilómetro 24) [Taller]; El Paraíso; El Rosario; Buena Suerte (Los García); Santa Elvira; Vitali,Ranchería,Rural,10768.05,2474.1,22.98
+25560,001,Abasolo,1.0,El Arco (El Arco de Babiácora),Ranchería,Rural,7022.79,1486.26,21.16
+25565,001,Abasolo,1.0,Pájaros Azules,Ranchería,Rural,10947.33,2005.29,18.32
+25567,001,Abasolo,1.0,El Indio,Ranchería,Rural,5786.1,955.89,16.52
+25570,005,Candela,2.0,San Luisito; Candela,Barrio; Pueblo,Urbano,277.65,77.94,28.07
+25571,005,Candela,1.0,Las Coloradas,Ranchería,Rural,19002.06,4888.71,25.73
+25572,,,,,,,15538.77,3203.64,20.62
+25573,,,,,,,16253.37,2410.38,14.83
+25574,,,,,,,14787.0,4207.59,28.45
+25575,,,,,,,13376.43,3319.11,24.81
+25576,005,Candela,1.0,Valladares,Rancho,Rural,7338.33,1843.2,25.12
+25580,005,Candela,1.0,San Pedro,Ejido,Rural,18448.56,2802.51,15.19
+25583,,,,,,,22703.94,3780.9,16.65
+25584,,,,,,,17076.87,3685.14,21.58
+25585,,,,,,,10196.19,1954.53,19.17
+25586,,,,,,,19755.54,4501.35,22.79
+25587,005,Candela,1.0,Nueva Esperanza (Las Vacas),Ejido,Rural,16386.57,3565.44,21.76
+25590,005,Candela,1.0,El Huizachal,Ejido,Rural,19137.6,2052.09,10.72
+25600,010,Frontera,1.0,Frontera Centro,Colonia,Urbano,127.62,40.59,31.81
+25610,010,Frontera,1.0,Héroe de Nacozari,Colonia,Urbano,52.11,1.08,2.07
+25616,010,Frontera,1.0,Teksid,Zona industrial,Urbano,300.87,27.0,8.97
+25617,010,Frontera,7.0,Jardines Aeropuerto; Aviación; Huizachal; Magisterio; Aeropuerto; Industrial Aeropuerto; Monte Albán,Colonia; Fraccionamiento; Zona industrial,Urbano,387.99,71.46,18.42
+25618,010,Frontera,3.0,Industrial; Regidores; Cordón Industrial,Colonia; Fraccionamiento; Zona industrial,Urbano,817.2,279.18,34.16
+25619,010,Frontera,3.0,Rieles del Valle; San Cristóbal; Luis Donaldo Colosio,Colonia; Fraccionamiento,Urbano,36.81,0.0,0.0
+25626,010,Frontera,2.0,Elsa Hernández; Morelos,Colonia,Urbano,65.52,0.0,0.0
+25627,010,Frontera,1.0,Praderas del Norte,Colonia,Urbano,13.23,9.63,72.79
+25628,010,Frontera,2.0,Sierrita; Ampliación Sierrita,Colonia,Urbano,103.95,20.43,19.65
+25629,010,Frontera,6.0,Felipe Pescador; Ferrocarrilera; Magisterial; Jesús García Corona; Monterreal; Nuevo Monterreal,Colonia; Fraccionamiento,Urbano,99.27,30.87,31.1
+25630,010,Frontera,3.0,PEMEX; El Alacrán; Americana,Barrio; Colonia,Urbano,48.51,7.11,14.66
+25640,010,Frontera,2.0,Venustiano Carranza; Occidental,Colonia,Urbano,715.77,124.02,17.33
+25643,010,Frontera,3.0,Fidencio Mendoza Castillo [Sector de Producción 1]; Parque Industrial Tierranorte; Industrial Fundidores,Colonia; Zona industrial,Rural; Urbano,866.52,105.3,12.15
+25644,010,Frontera,3.0,Vanesa Guerrero; Diana Laura Riojas de Colosio; Hermosa Provincia,Colonia,Rural,657.27,37.53,5.71
+25650,010,Frontera,1.0,Bellavista,Colonia,Urbano,61.2,33.48,54.71
+25660,010,Frontera,1.0,Roma,Colonia,Urbano,21.06,10.89,51.71
+25668,010,Frontera,1.0,10 de Mayo,Colonia,Urbano,30.96,16.92,54.65
+25669,010,Frontera,2.0,Paraíso; Las Palmas,Colonia,Urbano,12.78,6.48,50.7
+25670,010,Frontera,1.0,Independencia,Colonia,Urbano,22.59,12.06,53.39
+25680,010,Frontera,1.0,Guadalupe Borja de Díaz Ordaz,Colonia,Urbano,381.33,140.85,36.94
+25700,018,Monclova,1.0,Monclova Centro,Colonia,Urbano,285.21,127.8,44.81
+25710,018,Monclova,5.0,Los Cedros; Los Bosques; Los Reyes; Roma; Rosita,Colonia,Urbano,106.74,28.53,26.73
+25714,018,Monclova,1.0,Picasso,Colonia,Urbano,14.94,0.9,6.02
+25716,018,Monclova,2.0,Tecnológico; Magisterio,Colonia,Urbano,66.33,23.94,36.09
+25717,018,Monclova,3.0,10 de Mayo; Ampliación Roma; Teocali,Colonia,Urbano,67.41,26.01,38.58
+25718,018,Monclova,3.0,Leandro Valle; PEMEX; Bugambilias,Colonia,Urbano,165.69,39.33,23.74
+25720,018,Monclova,13.0,Chamizal; Francisco I Madero; Jesús García; Los Pinos; Regina; San Francisco; Santa Mónica; El Escorial; Guadalupe Norte; Jardines de Santa Cecilia; La Salle; Santa Fe; Contry Residencial,Colonia; Fraccionamiento; Unidad habitacional,Urbano,260.73,94.32,36.18
+25724,018,Monclova,5.0,Rinconada Santa Mónica; Privada las Nueces; Brisas del Valle; Universitaria; Quinta San Francisco,Colonia; Fraccionamiento,Urbano,163.89,34.92,21.31
+25725,018,Monclova,5.0,Arboledas; Brisas Norte; Las Palmas; Elsa Hernández; Las Palmas II,Colonia; Fraccionamiento,Urbano,54.0,23.49,43.5
+25726,018,Monclova,1.0,San Pablo,Colonia,Urbano,112.59,33.66,29.9
+25730,018,Monclova,15.0,Santa Lucía; Victoriano Cepeda; Williamson; Chapultepec; Del Prado; Del Valle; El Pueblo; Jardines del Valle; La Palma; Jardines de Guadalupe; Jardines de Guanajuato; El Milagro; Aguanaval; Guanajuato; Saltillo,Colonia; Fraccionamiento,Urbano,245.97,50.31,20.45
+25732,018,Monclova,2.0,Santa Isabel; 5 de Abril,Colonia,Urbano,60.21,19.89,33.03
+25733,018,Monclova,6.0,21 de Marzo; Estancias de San Juan Bautista; Los Ángeles; Los 90s; Campestre; Jardines de Montessori,Colonia; Fraccionamiento,Urbano,525.06,123.03,23.43
+25734,018,Monclova,10.0,Villas del Norte; Privanzas Monclova Residencial; Estancias de Santa Ana; Villas de Santa Ana; Francisco Villa; FSTSE las Estancias; Conjunto Acero; Granjas del Río; Estableros del Norte; Brisas del Río,Colonia; Fraccionamiento,Rural; Urbano,465.03,117.09,25.18
+25740,018,Monclova,13.0,Continental; Emiliano Zapata; Guerrero; Héroes del 47; Hipódromo; Pedregal de San Ángel; San Miguel; Santa Bárbara; Tierra y Libertad; Revolución; San Isidro; San Carlos; Soledad Reyes,Colonia; Fraccionamiento,Urbano,468.18,221.76,47.37
+25743,018,Monclova,7.0,Las Misiones; Posada del Sol; Lucrecia Solano; Valle de San Miguel; El Campanario; 2 de Abril; Ampliación Barrera,Colonia; Fraccionamiento,Rural; Urbano,328.5,28.53,8.68
+25746,018,Monclova,1.0,Hipódromo,Fraccionamiento,Urbano,19.53,9.09,46.54
+25747,018,Monclova,9.0,Guadalupe Murguía; José de las Fuentes Rodriguez; Eliseo Mendoza Berrueto; 21 de Marzo; Veteranos de la Revolución; Ciudad Sanitaria; Lomas de San Miguel; Plan de Guadalupe; Policarpo Cárdenas,Colonia; Fraccionamiento,Urbano,584.1,106.92,18.31
+25748,018,Monclova,7.0,Valle Nogalar; Chinameca; Del Río; Pipila; 23 de Abril; La Ribera; San Miguel,Colonia; Fraccionamiento,Urbano,353.79,122.22,34.55
+25749,018,Monclova,3.0,Lomas de Tecolotes; Mirador; Miguel Hidalgo,Colonia,Urbano,146.7,52.11,35.52
+25750,018,Monclova,8.0,Anáhuac; Ciudad Deportiva; Guadalupe; Guadalupe AHMSA; Independencia; Miravalle; Nueva Miravalle; Mirador Guadalupe,Colonia; Fraccionamiento,Urbano,439.29,151.92,34.58
+25756,018,Monclova,2.0,Zona Industrial; Azteca,Fraccionamiento; Zona industrial,Urbano,54.72,28.26,51.64
+25757,018,Monclova,2.0,Margarito Silva; San Salvador,Colonia,Urbano,39.42,26.1,66.21
+25758,018,Monclova,2.0,Telefonistas; Lomas de La Cantera,Colonia; Fraccionamiento,Urbano,12.15,6.3,51.85
+25760,018,Monclova,10.0,Benavides; Cañada Norte; Cañada Sur; Carranza; Deportivo; 18 de Marzo; Ejidal Labradores Blanco; Elizondo; Industrial; 1 de Mayo,Colonia,Urbano,203.22,76.59,37.69
+25766,018,Monclova,1.0,Cañada Sureste,Colonia,Urbano,12.24,4.14,33.82
+25767,018,Monclova,2.0,Braulio Fernández Aguirre; Emiliano Zapata Sur,Colonia,Urbano,32.13,16.65,51.82
+25768,018,Monclova,1.0,Cañada Poniente,Colonia,Urbano,5.49,3.96,72.13
+25770,018,Monclova,13.0,Aguilar; Barrera; Buenos Aires; El Potrero; La Loma; Las Flores; Moderno; Progreso; San Antonio del Potrero; San José; Purísima; Lomas de La Gloria; Andalucía,Colonia; Fraccionamiento,Urbano,1340.28,567.99,42.38
+25775,018,Monclova,7.0,Ampliación las Flores; Las Malvinas; Monclova 400; Oscar Flores Tapia; Paloma Cordero de de La Madrid; Córdoba; Loma Verde,Colonia; Fraccionamiento,Urbano,183.51,77.76,42.37
+25776,018,Monclova,4.0,Santiago de la Monclova; 288; El Roble; La Amistad,Colonia; Fraccionamiento,Urbano,268.74,55.35,20.6
+25777,018,Monclova,1.0,Libertad,Colonia,Urbano,30.42,16.65,54.73
+25780,018,Monclova,4.0,Calderón; Miguel Ramos Arizpe; Colinas del Fierro; Carmen Serdán,Colonia,Urbano,310.5,58.68,18.9
+25785,018,Monclova,1.0,Curva de Juan Sánchez,Colonia,Urbano,112.77,7.92,7.02
+25790,018,Monclova,17.0,Las Villas; Vicente Armendariz; Asturias; Burócratas; Eva Sámano de López Mateos; Francisco I Madero; Loma Linda; Monclova; Obrera Norte; Obrera Sur; Rogelio Montemayor Segui; Carlos Salinas de Gortari; Industrial Sur; Obrera Sur Sector II; Obrera Sur Sector III; Colinas de Santiago; Guadalupe Camarillo,Colonia; Fraccionamiento,Urbano,1029.42,274.41,26.66
+25793,018,Monclova,3.0,Patricia Blizzard de Paez; Santa Eulalia; Villarreal,Colonia; Fraccionamiento,Urbano,35.28,17.19,48.72
+25796,018,Monclova,5.0,Otilio Montaño; Las Esperanzas; Los Álamos; Mezquital del Valle; Praderas del Sur 3er Sector,Colonia; Fraccionamiento,Urbano,108.54,30.24,27.86
+25799,018,Monclova,1.0,Praderas del Sur,Colonia,Urbano,22.32,6.21,27.82
+25800,010,Frontera,3.0,Ampliación la Cruz Tercer Sector; La Cruz; Ocho de Enero,Colonia; Ejido,Rural; Urbano,2840.49,670.05,23.59
+25802,010,Frontera,2.0,Nuevo Poblado de Fresnillo (Fresnillo); Fracción Ejidal Pozuelos de Abajo,Ejido,Rural,1081.89,167.4,15.47
+25804,010,Frontera,1.0,Pozuelos de Abajo,Ejido,Rural,1865.7,326.07,17.48
+25805,010,Frontera,1.0,El Borrego (Pueblo Nuevo),Colonia,Rural,1580.94,306.9,19.41
+25810,010,Frontera,2.0,Doctor Esteban Martínez; San Antonio,Colonia; Fraccionamiento,Rural,749.34,208.53,27.83
+25813,,,,,,,2637.72,422.64,16.02
+25814,,,,,,,857.88,210.42,24.53
+25815,010,Frontera,1.0,La Polka 1,Zona federal,Rural,590.31,125.19,21.21
+25816,,,,,,,2611.98,428.76,16.42
+25817,,,,,,,1244.7,110.16,8.85
+25818,,,,,,,1308.6,306.45,23.42
+25820,010,Frontera,1.0,Pozuelos de Arriba,Ejido,Rural,6160.59,410.13,6.66
+25823,010,Frontera,1.0,La Mota,Ranchería,Rural,2081.07,276.03,13.26
+25824,,,,,,,6949.53,551.16,7.93
+25825,,,,,,,2067.12,496.44,24.02
+25826,,,,,,,4175.19,393.57,9.43
+25827,,,,,,,1777.5,152.55,8.58
+25830,,,,,,,3095.37,134.73,4.35
+25833,,,,,,,3633.21,78.21,2.15
+25834,,,,,,,858.33,37.98,4.42
+25835,,,,,,,1595.61,256.05,16.05
+25836,018,Monclova,1.0,Las Higueras,Ejido,Rural,1078.29,187.74,17.41
+25837,,,,,,,2182.41,43.38,1.99
+25838,,,,,,,3323.34,60.3,1.81
+25840,,,,,,,2186.91,307.44,14.06
+25843,018,Monclova,1.0,La Cola de Agua,Ranchería,Rural,5182.65,1087.11,20.98
+25844,018,Monclova,2.0,El Oro (Nuevo Poblado el Oro); La Coma,Pueblo; Ranchería,Rural,1717.38,387.63,22.57
+25845,018,Monclova,2.0,Carrizalejo; Capichola,Ranchería,Rural,4825.62,346.32,7.18
+25846,018,Monclova,1.0,Las Flores,Ejido,Rural,5227.56,1114.38,21.32
+25847,018,Monclova,1.0,El Oro,Ejido,Rural,3216.78,866.07,26.92
+25848,,,,,,,13776.3,2683.62,19.48
+25850,018,Monclova,1.0,Santa Rosa,Ranchería,Rural,3073.05,590.04,19.2
+25851,018,Monclova,1.0,Salitrillos (Yucatán),Ranchería,Rural,8051.67,1952.82,24.25
+25853,018,Monclova,2.0,El Mimbre; El Bragado,Ranchería,Rural,8224.56,978.84,11.9
+25854,,,,,,,9935.73,2865.6,28.84
+25855,018,Monclova,1.0,La Mota,Ejido,Rural,13798.17,1310.76,9.5
+25856,,,,,,,9277.29,1856.61,20.01
+25860,018,Monclova,1.0,Las Quintas,Colonia,Rural,2746.44,649.17,23.64
+25862,,,,,,,816.93,175.77,21.52
+25863,,,,,,,675.09,175.95,26.06
+25864,,,,,,,765.81,207.81,27.14
+25865,018,Monclova,2.0,El Rubio; San Antonio (California),Ejido; Granja,Rural,1598.22,391.05,24.47
+25866,018,Monclova,2.0,Hacienda Real; San Pablo,Ejido; Fraccionamiento,Rural,2775.06,566.73,20.42
+25867,,,,,,,1055.07,127.08,12.04
+25868,,,,,,,778.77,213.12,27.37
+25870,006,Castaños,17.0,Maxion INMAGUSA; Nogalera la Paloma; Carlos Salinas de Gortari (San Pablo delos Valdez); Castaños Centro; Bocatoche (Las Pompas); Estación Dolomita; Independencia; California; Emiliano Zapata; Héroes del 47; Libertad; Venustiano Carranza; 21 de Marzo; San José; Santa Cecilia; Colinas Independencia; Villas de Guadalupe,Colonia; Ejido; Fraccionamiento; Rancho; Zona industrial,Rural; Urbano,6219.45,1102.77,17.73
+25873,,,,,,,2329.56,552.42,23.71
+25874,006,Castaños,1.0,El Granjeno,Ejido,Rural,8929.26,1139.49,12.76
+25876,006,Castaños,1.0,Palo Blanco,Ejido,Rural,17987.67,2207.88,12.27
+25877,006,Castaños,2.0,La Soledad; Leñadero (La Soledad),Ejido,Rural,38232.99,1614.42,4.22
+25878,006,Castaños,1.0,El Zago (Loma Bola),Ejido,Rural,9626.22,806.4,8.38
+25879,006,Castaños,1.0,Valle Bocatoche,Rancho,Rural,30042.36,2774.52,9.24
+25880,006,Castaños,2.0,Congregación Baján; Estación Baján,Colonia; Rancho,Rural,6817.95,2167.2,31.79
+25884,006,Castaños,2.0,San Lorenzo (El Tanquito); San Lorenzo,Ejido,Rural,11895.12,2341.53,19.68
+25885,006,Castaños,1.0,Presa Rodríguez,Ejido,Rural,19441.53,2045.7,10.52
+25886,006,Castaños,2.0,La Gloria (El Marqués); La Gloria,Ejido,Rural,9806.4,2333.16,23.79
+25887,006,Castaños,2.0,San Isidro; Providencia,Ejido; Ranchería,Rural,20340.99,2603.52,12.8
+25888,,,,,,,13779.18,515.79,3.74
+25890,006,Castaños,2.0,Tres Marías (El Socorro); La Joya,Ejido; Rancho,Rural,16902.54,3763.98,22.27
+25893,006,Castaños,2.0,Los Lirios; Acámbaro de Arriba (Nuevo Acámbaro),Ejido; Rancho,Rural,19296.18,4284.36,22.2
+25894,006,Castaños,2.0,Espinazo; Presa de Chaires,Colonia; Ejido,Rural,20068.83,1523.43,7.59
+25895,006,Castaños,1.0,Santa Teresa,Ejido,Rural,26272.44,2401.74,9.14
+25896,006,Castaños,1.0,Dolores,Ejido,Rural,25527.24,2016.72,7.9
+25897,006,Castaños,1.0,La Bolita,Ejido,Rural,11453.58,1704.87,14.89
+25898,,,,,,,16637.85,1687.86,10.14
+25900,027,Ramos Arizpe,1.0,Ramos Arizpe Centro,Colonia,Urbano,84.51,44.64,52.82
+25902,027,Ramos Arizpe,34.0,Hacienda de las Flores; La Estación; Residencial Palmeras; Real del Valle; Valle de los Pinos; Lomas de Villasol; Valparaíso; Privada Encinales; La Libertad; El Baratillo; La Esmeralda; La Tenería; Girón de Castro; Lázaro Cárdenas; El Escorial; El Mirador; Analco; La Palma; Anacahuita; Peña Alta; La Ciénega; Subdivisión Girón de Castro; El Cura; Armillita; Cañadas del Mirador; El Cactus; Jardines de Analco; Santa Luz Analco; Valle Poniente; Privada Esmeralda; Parajes del Valle; Villa Sol; Ampliación la Ciénega; Urbivilla del Real,Colonia; Fraccionamiento; Zona comercial,Urbano,1515.87,330.75,21.82
+25903,027,Ramos Arizpe,28.0,Rincón del Valle; Lomas del Valle II; Mesón del Norte; Industrial 360 2da. Etapa; Santa María (Santa María del Rosario); Veredas; Jardín; Año de Juárez; San Antonio; Eulalio Gutiérrez; Capellanía; Del Bosque; La Hacienda; Loma Linda; Molinos del Rey; Nuevo Ramos Arizpe; Fidel Velázquez; Torremolinos; Parque Industrial Ramos Arizpe; Parque Industrial Santa María; El Capitán; La Ermita; Alameda; Villamagna; Santa María; Villas de Santa María; Lomas del Valle; Privadas el Campanario,Colonia; Ejido; Fraccionamiento; Hacienda; Zona industrial,Rural; Urbano,3129.21,628.74,20.09
+25904,027,Ramos Arizpe,32.0,La Gran Hacienda; Sierra Morena; San Fernando; Arborea; Alyssa; Valle de Fontanna; Amelia; Los Nogales Residencial; Cerrito de La Cruz; La Nogalera; Villas del Nogalar; Revolución Mexicana; Guanajuato de Arriba; Guanajuato de Abajo; El Ranchito; Huerta Vieja; Manantiales del Valle; Blanca Esthela; Rincón Blanca Esthela; Santos Saucedo; Elsa Hernández; Del Valle; La Soledad; Parque Industrial FINSA; Quinta Manantiales; Portales; Manantiales del Bosque; Santa Fe; Villa Alta; Balcones de Santa Fe; Portal las Palomas; Bonterra,Colonia; Fraccionamiento; Zona industrial,Urbano,781.29,127.53,16.32
+25905,027,Ramos Arizpe,7.0,Ramos Arizpe Industrial Park; VYNMSA Ramos Arizpe Industrial Park Sector II; Los Cedros; Rincón de los Pinos; La Providencia; VYNMSA Ramos Arizpe Industrial Park IV; Parajes de los Pinos,Colonia; Fraccionamiento; Zona industrial,Rural; Urbano,1562.4,209.97,13.44
+25908,027,Ramos Arizpe,8.0,Parque Industrial Amistad Aeropuerto; Corredor Industrial Insignia; Micro Parque Industrial Aeropuerto; San Juan Bautista; Parque Industrial Amistad Chuy María Coahuila; Parque Industrial Amistad Premier; Parque Industrial Partners; Landeros,Ranchería; Rancho; Zona industrial,Rural; Urbano,4568.67,565.02,12.37
+25909,027,Ramos Arizpe,1.0,Aeropuerto Ramos Arizpe (Plan de Guadalupe),Aeropuerto,Urbano,199.08,0.0,0.0
+25910,027,Ramos Arizpe,3.0,San Francisco; Paredón; La Azufrosa,Ejido; Pueblo,Rural,16396.56,2831.13,17.27
+25913,027,Ramos Arizpe,3.0,Luna (Carlos Pereyra); El Coyote; Anhelo,Ejido,Rural,18723.06,1454.94,7.77
+25914,027,Ramos Arizpe,3.0,San Juan de Amargos; Amargos; La Leona,Ejido; Paraje,Rural,14192.64,1772.64,12.49
+25915,027,Ramos Arizpe,6.0,San Ignacio; El Panal; Alto de Norias (El Nuevo Alto de Norias); Las Norias; Fraustro [Estación]; Fraustro,Barrio; Ejido; Paraje; Ranchería,Rural,13784.76,1221.75,8.86
+25916,027,Ramos Arizpe,2.0,El Pelillal; Las Esperanzas,Ejido,Rural,14353.02,1474.29,10.27
+25917,027,Ramos Arizpe,3.0,La Popa; Estación Reata (General Coss); Tanque Tuxtepec,Ejido; Paraje,Rural,27157.14,2264.22,8.34
+25918,027,Ramos Arizpe,2.0,Nacapa; Nuevo Nacapa,Ejido; Rancho,Rural,29317.77,2589.21,8.83
+25925,027,Ramos Arizpe,5.0,Lázaro Cárdenas (El Edén); San Felipe; La Gamuza; El Barril; Higo (La Norita),Ejido; Ranchería; Rancho,Rural,31554.9,2292.84,7.27
+25927,027,Ramos Arizpe,6.0,San Miguel; El Ojito (Estación Sauceda); La Tortuga; Cosme; El Ojito; La Sauceda (El Tanque),Ejido,Rural,39304.89,2085.03,5.3
+25929,027,Ramos Arizpe,1.0,La Paloma,Ejido,Rural,31794.66,531.81,1.67
+25930,027,Ramos Arizpe,2.0,San Lucas; San José de los Nuncios,Ranchería; Rancho,Rural,20953.62,2770.38,13.22
+25932,027,Ramos Arizpe,5.0,Santa Cruz; Santa Rita del Muerto; El Realito; Rancho Nuevo; San Antonio de Acatita,Colonia; Ejido; Ranchería; Rancho,Rural,22259.43,1575.27,7.08
+25933,027,Ramos Arizpe,3.0,San Gregorio (Comunidad San Gregorio); Higueras; Ojo Caliente,Ejido; Rancho,Rural,25764.12,1844.64,7.16
+25934,027,Ramos Arizpe,7.0,San Antonio de Encinas; La Agüita del Rosario; La Campana; San Miguel; Zertuche; Las Encinas; Santo Domingo,Colonia; Ejido; Pueblo; Ranchería,Rural,31998.78,2402.37,7.51
+25935,027,Ramos Arizpe,3.0,San Juan de la Sauceda; El Pantano; Hipólito,Ejido,Rural,21140.1,1331.64,6.3
+25936,027,Ramos Arizpe,7.0,La Cañada; Cañada Ancha; San Martín (Doce de Diciembre); Las Imágenes; Los Jacalitos; San Martín de las Vacas; Guajardo,Colonia; Ejido; Rancho,Rural,29491.65,3106.62,10.53
+25937,027,Ramos Arizpe,8.0,Mesillas; Centro Federal de Readaptación Social Número 18; Estación Higo; Agua Blanca; Noria de los Medrano; Mesita de León (Granadillo); La Noria de las Ánimas; San Rafael,Ejido; Equipamiento; Paraje; Ranchería,Rural,29406.96,2621.97,8.92
+25942,027,Ramos Arizpe,1.0,Las Coloradas,Ejido,Rural,86473.44,3850.65,4.45
+25943,027,Ramos Arizpe,2.0,Nuevo Yucatán (El Jabalí); Parreños,Ejido; Rancho,Rural,44571.42,1003.14,2.25
+25944,027,Ramos Arizpe,1.0,El Cedral,Ejido,Rural,39782.43,1375.74,3.46
+25945,,,,,,,34022.79,1042.38,3.06
+25946,027,Ramos Arizpe,1.0,Sacrificio (San Luis),Ejido,Rural,20743.47,561.6,2.71
+25947,027,Ramos Arizpe,1.0,Plan de Guadalupe (La Delfina),Ejido,Rural,14484.24,1178.55,8.14
+25950,011,General Cepeda,2.0,El Álamo; General Cepeda,Colonia; Pueblo,Urbano,256.32,54.09,21.1
+25952,011,General Cepeda,2.0,El Tejocote; Dos de Abril,Ejido; Rancho,Rural,8790.84,441.0,5.02
+25953,011,General Cepeda,1.0,El Jaralito,Ejido,Rural,4163.4,100.53,2.41
+25954,011,General Cepeda,5.0,Fermín; Huachichil; Guelatao; Porvenir de Tacubaya; San Francisco,Ejido,Rural,8306.82,1549.35,18.65
+25955,011,General Cepeda,3.0,El Gavillero; La Puerta; Las Cuatas,Ejido; Ranchería,Rural,11241.36,1414.17,12.58
+25956,011,General Cepeda,1.0,La Trinidad,Ejido,Rural,16218.18,788.49,4.86
+25957,,,,,,,1479.96,220.05,14.87
+25960,011,General Cepeda,3.0,Marte (Estación Marte); San José de la Paila (Rancho Nuevo); Piedras de Lumbre,Ejido; Paraje,Rural,32425.65,1738.89,5.36
+25970,011,General Cepeda,3.0,La Rosa; Rincón Colorado; Depósito de la Luz,Ejido; Rancho,Rural,10882.71,887.49,8.16
+25974,011,General Cepeda,1.0,La Hedionda Chica,Ejido,Rural,5956.65,602.37,10.11
+25975,011,General Cepeda,2.0,San Antonio del Jaral; El Tanque San Vicente,Ejido,Rural,10743.39,366.48,3.41
+25976,011,General Cepeda,1.0,La Parrita,Ejido,Rural,12345.39,476.73,3.86
+25977,011,General Cepeda,1.0,Agua de la Mula,Ejido,Rural,7424.55,729.9,9.83
+25978,011,General Cepeda,6.0,Independencia; La Luz y Colón; El Fortín; La Florida; La Florida (Ojo de Agua); Narigua,Ejido,Rural,15872.76,1272.51,8.02
+25980,011,General Cepeda,3.0,Presa de Guadalupe (Guadalupe); Guadalupe Alamitos; Macuyú,Ejido,Rural,8494.92,348.12,4.1
+25984,011,General Cepeda,1.0,San Juan del Cohetero (El Colorado),Ejido,Rural,19243.8,593.37,3.08
+25985,011,General Cepeda,2.0,Porvenir de Jalpa; Jalpa,Ejido,Rural,16129.17,420.12,2.6
+25986,011,General Cepeda,2.0,Benecio López Padilla (Benito Juárez); Santa Inés (El Ojito),Ejido,Rural,11234.79,712.08,6.34
+25987,011,General Cepeda,3.0,El Dorado; La Noria de la Sabina; Kilómetro Sesenta y Cuatro,Ejido; Ranchería,Rural,24679.17,1793.34,7.27
+25989,011,General Cepeda,1.0,El Pilar de Richardson,Ejido,Rural,14672.97,1108.53,7.55
+25990,011,General Cepeda,4.0,El Nogal; San Isidro de Gómez; La Paz; San José del Refugio,Ejido,Rural,5898.87,636.48,10.79
+25993,011,General Cepeda,1.0,La Casita,Ejido,Rural,8145.09,246.42,3.03
+25994,,,,,,,6856.56,120.33,1.75
+26000,025,Piedras Negras,1.0,Piedras Negras Centro,Colonia,Urbano,122.31,45.99,37.6
+26010,025,Piedras Negras,5.0,Francisco I Madero; Las Fuentes; Zaragoza; Claustro las Fuentes; El Pocito,Colonia,Urbano,358.92,133.65,37.24
+26013,025,Piedras Negras,1.0,Villa Fontana,Fraccionamiento,Urbano,368.01,123.75,33.63
+26015,025,Piedras Negras,15.0,Los Laureles; Los Olivos; Lomas de Santiago; Ampliación los Laureles; Lázaro Cárdenas; Ejido Piedras Negras; División del Norte; Ampliación Tierra y Esperanza; Los Montes; Nueva Imagen; El Cenizo; Guadalupe; Los Pinos; Ramos Arizpe; Las Américas,Colonia; Fraccionamiento,Urbano,612.09,261.72,42.76
+26016,025,Piedras Negras,11.0,Quinta Andalucía; Rubén Moreira; Las Malvinas; El Edén; Doña Irma; Valle del Norte; El Noval; Valle del Norte Ampliación; La Hacienda; Hacienda la Luna; Emiliano Zapata,Colonia; Fraccionamiento,Urbano,198.99,106.02,53.28
+26017,025,Piedras Negras,9.0,San Pedro; Las Maravillas; Lázaro Cárdenas Sector Dos; San José; Río Bravo; Country House; Álamos; Argentinas; INFONAVIT Las Fuentes,Colonia; Fraccionamiento,Urbano,177.66,105.03,59.12
+26018,025,Piedras Negras,5.0,San Carlos; Sector Sanitario; La Esperanza; Santa María; Parque Industrial del Norte,Colonia; Fraccionamiento; Zona industrial,Urbano,133.02,15.48,11.64
+26020,025,Piedras Negras,4.0,Burócratas; González; Nísperos; La Misión,Colonia,Urbano,111.6,49.95,44.76
+26025,025,Piedras Negras,1.0,Roma,Colonia,Urbano,41.94,17.28,41.2
+26030,025,Piedras Negras,11.0,Expresidentes; Zona Industrial; Bravo; Buenos Aires; Morelos; Presidentes; Americana; CROC I; Francisco Villa; El Maestro; Centenario,Colonia; Fraccionamiento; Zona industrial,Urbano,385.56,180.36,46.78
+26033,025,Piedras Negras,2.0,Ampliación Ramón Bravo; Ramón Bravo,Colonia; Fraccionamiento,Urbano,20.52,15.48,75.44
+26034,025,Piedras Negras,1.0,Valle Oriente,Colonia,Urbano,165.6,55.89,33.75
+26040,025,Piedras Negras,4.0,Buenavista Norte; Buenavista Sur; San Luis; 28 de Junio,Colonia,Urbano,160.2,57.6,35.96
+26050,025,Piedras Negras,6.0,Harold R Pape; INFONAVIT Río Grande; Ugarte; Estadio; Villa de Herrera; La Toscana,Colonia; Fraccionamiento; Unidad habitacional,Urbano,55.44,31.59,56.98
+26060,025,Piedras Negras,6.0,Central; Hidalgo; Juárez; Nueva Vista Hermosa; Vista Hermosa; Parque Industrial Piedras Negras,Colonia; Zona industrial,Urbano,171.63,56.16,32.72
+26063,025,Piedras Negras,2.0,Privada Residencial Santa Teresa; Loma Bonita,Fraccionamiento,Urbano,25.38,0.0,0.0
+26064,025,Piedras Negras,5.0,Las Lomas; Las Misiones Segundo Sector; Piedra Angular; El Oasis; Las Misiones,Colonia; Fraccionamiento,Urbano,488.25,196.29,40.2
+26065,025,Piedras Negras,1.0,Praderas,Fraccionamiento,Urbano,104.85,66.78,63.69
+26068,025,Piedras Negras,2.0,Las Torres; FSTSE,Colonia,Urbano,36.9,8.1,21.95
+26069,025,Piedras Negras,17.0,Magisterial Sección Dos; República; Las Musas Residencial; Privada San Ángel; SUTERM; Don Antonio; Tierra y Esperanza; Privada Blanca; 24 de Agosto; Residencial del Lago; Valle Real; Tierra y Esperanza 2da. Etapa; Los Gobernadores; Los Arcos; Plaza Real; Del Valle; Nueva Republica,Colonia; Fraccionamiento,Urbano,348.93,171.63,49.19
+26070,025,Piedras Negras,14.0,Chapultepec; ISSSTE; Las Delicias; Lomas del Mirador; San Felipe; Venustiano Carranza Norte; Venustiano Carranza Sur; Magisterio; Las Palmas; Real del Norte; Nueva Americana; Las Palmas Sector II; Mirador; El Pedregal,Colonia; Fraccionamiento; Unidad habitacional,Urbano,313.56,129.78,41.39
+26073,025,Piedras Negras,2.0,Las Pompas; Periodistas,Colonia,Urbano,62.73,41.67,66.43
+26080,025,Piedras Negras,10.0,Desarrollo Industrial Río Grande; Guillén; Tecnológico; Andrés S. Viesca (100 Casas); La Constancia; Cumbres; Villa del Carmen; Los Alamitos; Acoros I; Acoros II,Colonia; Fraccionamiento; Zona industrial,Urbano,459.63,178.11,38.75
+26083,025,Piedras Negras,4.0,Ampliación Acoros; Año 2000; Ampliación Año 2000; Valle de las Flores,Colonia; Fraccionamiento,Urbano,293.85,97.11,33.05
+26085,025,Piedras Negras,4.0,Reserva la Retama; FOVISSSTE; La Retama; Las Canteras Residencial,Colonia; Fraccionamiento; Unidad habitacional,Urbano,105.3,44.37,42.14
+26086,025,Piedras Negras,2.0,Villa Real; Jacarandas,Fraccionamiento,Urbano,100.8,43.92,43.57
+26088,025,Piedras Negras,3.0,Esfuerzo Nacional; Town House; Doña Pura,Colonia; Fraccionamiento,Urbano,63.54,31.41,49.43
+26089,025,Piedras Negras,4.0,Lomas del Norte; Colinas; Deportivo; Residencial Colinas,Colonia; Fraccionamiento,Urbano,265.05,125.19,47.23
+26090,025,Piedras Negras,1.0,Villa de Fuente,Colonia,Urbano,808.11,292.14,36.15
+26092,025,Piedras Negras,1.0,Ejido Villa de Fuente,Colonia,Urbano,100.53,52.11,51.84
+26093,025,Piedras Negras,16.0,Valle de San Pablo; Valle San Isidro; Lomas del Valle Residencial; Portal del Valle; La Rioja; Paseo del Valle; Villa Campestre; Los Espejos; Valle Escondido; Los Compadres; San Anselmo; Sector Uribe; Hacienda de la Laja; Lomas de La Villa; Río Escondido; Hijos de Veteranos,Colonia; Fraccionamiento,Urbano,332.55,119.7,35.99
+26094,025,Piedras Negras,9.0,Rancho Josefina; Venustiano Carranza; Loma Verde; Sector Aeropuerto; Altamira; Los Doctores; San Joaquín; Del Cap; San Ramón,Colonia; Fraccionamiento,Urbano,781.74,335.34,42.9
+26095,025,Piedras Negras,2.0,Compositores Mexicanos; Parque Industrial Aeropuerto,Colonia; Zona industrial,Urbano,114.39,53.37,46.66
+26096,025,Piedras Negras,1.0,Rincón del Río,Fraccionamiento,Urbano,66.87,39.33,58.82
+26099,025,Piedras Negras,1.0,Aeropuerto Internacional de Piedras Negras,Aeropuerto,Urbano,229.5,75.06,32.71
+26110,025,Piedras Negras,1.0,San Isidro,Pueblo,Rural,2237.04,853.02,38.13
+26114,025,Piedras Negras,2.0,La Navaja (La Loma); La Navaja,Ranchería,Rural,1827.99,552.78,30.24
+26116,,,,,,,1356.48,456.93,33.68
+26117,,,,,,,2058.75,707.58,34.37
+26119,025,Piedras Negras,2.0,El Centinela (La Loma); El Centinela,Colonia,Rural,2463.75,1020.6,41.42
+26120,025,Piedras Negras,1.0,El Moral,Pueblo,Rural,1237.41,397.17,32.1
+26124,,,,,,,2708.73,897.84,33.15
+26125,,,,,,,1911.96,770.85,40.32
+26126,,,,,,,2312.73,649.53,28.08
+26133,025,Piedras Negras,1.0,El Refugio,Ranchería,Rural,2561.67,972.09,37.95
+26134,,,,,,,2166.84,750.69,34.64
+26135,,,,,,,2459.88,806.76,32.8
+26136,,,,,,,1519.02,477.72,31.45
+26137,025,Piedras Negras,1.0,Casa Roja,Ranchería,Rural,3324.24,1052.28,31.65
+26140,025,Piedras Negras,5.0,Haciendita; Las Tinajas; Centro de Readaptación Social Piedras Negras; San Carlos; 12/o Regimiento de Caballería Motorizado,Colonia; Ejido; Equipamiento; Ranchería; Zona militar,Rural,2308.41,916.56,39.71
+26143,,,,,,,2088.0,820.08,39.28
+26144,,,,,,,2325.87,717.57,30.85
+26145,025,Piedras Negras,2.0,Los Ojitos I; Los Ojitos II,Fraccionamiento,Rural,551.25,138.51,25.13
+26146,,,,,,,1661.4,526.14,31.67
+26147,,,,,,,531.99,221.58,41.65
+26170,022,Nava,5.0,La Ribera; Nava Centro; SUTERM; Magisterio; Emiliano Zapata,Colonia; Fraccionamiento,Urbano,351.36,75.96,21.62
+26172,022,Nava,5.0,Chamizal; El Encino; Rogelio Montemayor; Carlos Salinas de Gortari; Bosques de Río Escondido,Colonia; Ejido,Urbano,190.44,55.62,29.21
+26173,022,Nava,1.0,Juan Antonio Osuna Cárdenas,Colonia,Urbano,34.56,14.67,42.45
+26174,022,Nava,7.0,Las Torres; Lázaro Cárdenas; Acosta Vidales; 20 de Noviembre; Independencia; Napoleón Gómez Sada; Progreso,Colonia,Urbano,256.95,61.02,23.75
+26175,022,Nava,2.0,Luis Donaldo Colosio; Nogalar,Colonia,Urbano,72.9,24.57,33.7
+26176,022,Nava,4.0,Los Manantiales; 2 de Agosto; Sanitaria; Camino Real,Colonia; Fraccionamiento,Rural; Urbano,60.93,22.05,36.19
+26177,022,Nava,1.0,Del Valle,Colonia,Urbano,35.91,6.75,18.8
+26180,022,Nava,3.0,Quintas 57; Estación Río Escondido; Santo Domingo,Colonia; Ranchería,Rural,4503.6,1776.78,39.45
+26181,,,,,,,6829.74,2610.54,38.22
+26182,,,,,,,2152.08,582.93,27.09
+26183,022,Nava,5.0,Plan de Ayala; Los Encinos; Granja las Villas; Venustiano Carranza Poniente; Jardín,Colonia; Rancho,Rural; Urbano,2369.34,950.13,40.1
+26184,022,Nava,2.0,Rancho Nuevo; Las Praderas,Fraccionamiento; Granja,Rural,3859.29,1600.29,41.47
+26185,022,Nava,1.0,Río Escondido,Ejido,Rural,2793.24,1023.57,36.64
+26186,022,Nava,3.0,Santo Domingo; Santo Domingo; La Miseria,Colonia; Rancho,Rural,2409.75,888.21,36.86
+26187,,,,,,,3902.13,1523.52,39.04
+26188,,,,,,,2832.21,1133.37,40.02
+26189,,,,,,,3857.4,1378.98,35.75
+26190,022,Nava,1.0,El Saucito,Ranchería,Rural,2785.86,688.68,24.72
+26191,,,,,,,5683.59,2408.31,42.37
+26192,,,,,,,5881.32,2518.65,42.82
+26193,,,,,,,6810.21,2805.03,41.19
+26194,,,,,,,9568.8,3778.56,39.49
+26195,,,,,,,4920.48,1988.82,40.42
+26196,022,Nava,2.0,La Cascajera; Nava,Ejido; Ranchería,Rural,2509.02,746.19,29.74
+26197,,,,,,,4095.09,1513.98,36.97
+26198,,,,,,,6930.45,2301.75,33.21
+26199,,,,,,,4302.27,1682.46,39.11
+26200,002,Acuña,1.0,Ciudad Acuña Centro,Colonia,Urbano,166.5,93.96,56.43
+26210,002,Acuña,5.0,Privadas de la Amistad; Granjas del Valle; La Rivera; División del Norte; Luis Donaldo Colosio,Colonia; Fraccionamiento,Urbano,354.6,115.47,32.56
+26215,002,Acuña,2.0,Benito Juárez; 10 de Mayo,Colonia,Urbano,214.02,83.97,39.23
+26220,002,Acuña,2.0,Parque Industrial La Amistad; Parque Industrial Acuña,Zona industrial,Urbano,755.55,254.34,33.66
+26230,002,Acuña,6.0,Aeropuerto; Atilano Barrera; Irene Arreola; 16 de Junio; Ángel Pérez; California,Colonia; Fraccionamiento,Urbano,212.49,122.58,57.69
+26233,002,Acuña,6.0,Noblasi; Lomas del Pedregal; Periodistas; Loma Larga; Cedros; La Obrera,Colonia; Fraccionamiento,Urbano,247.86,99.81,40.27
+26234,002,Acuña,3.0,Veracruz; Real del Pedregal; La Joya,Colonia; Fraccionamiento,Urbano,225.09,94.68,42.06
+26235,002,Acuña,4.0,Subcentro Urbano; El Sol; Municipio Libre; Los Reales,Colonia; Equipamiento; Fraccionamiento,Urbano,107.82,43.56,40.4
+26236,002,Acuña,10.0,Arizona; Cedros; Emiliano Zapata; Nueva Laguna; Las Américas; Sonora; Linda Vista; Los Nogales; Fundadores; Benjamín Canales,Colonia; Fraccionamiento,Urbano,205.56,69.21,33.67
+26237,002,Acuña,12.0,Nueva Jerusalén; Valle de los Fundadores; Revolución; Tierra y Libertad; 5 de Mayo; Venustiano Carranza; Valle Verde; Independencia; Acoros; Burócratas Municipales; Valle del Mirador; Villa Milenio,Colonia; Fraccionamiento,Urbano,443.88,141.39,31.85
+26238,002,Acuña,4.0,Parque Industrial Modelo; Maestros Federales; Parque Industrial la Paz; Ibico,Fraccionamiento; Zona industrial,Urbano,1271.79,437.67,34.41
+26239,002,Acuña,1.0,INFONAVIT Unidad Mexicanidad,Fraccionamiento,Urbano,22.14,12.24,55.28
+26240,002,Acuña,1.0,Los Álamos,Fraccionamiento,Urbano,26.28,3.69,14.04
+26248,002,Acuña,3.0,Villas del Mirador; Amistad; Las Américas,Colonia; Fraccionamiento,Urbano,91.26,47.43,51.97
+26249,002,Acuña,1.0,Francisco Villa,Colonia,Urbano,5.22,2.43,46.55
+26250,002,Acuña,5.0,Francisco I Madero; 28 de Junio; Ojo de Agua; Fresnos; Los Tigres,Colonia; Fraccionamiento,Urbano,123.3,55.89,45.33
+26260,002,Acuña,6.0,Héroes Mexicanos; Oscar Flores Tapia; San Andrés; FOVISSSTE Unidad; Yunuen; Pérez Arreola,Colonia; Fraccionamiento,Urbano,311.94,123.12,39.47
+26263,002,Acuña,4.0,Apolo; Encinos; Valle Verde; Campistrano,Fraccionamiento,Urbano,74.52,27.09,36.35
+26264,002,Acuña,2.0,Sanitaria; Morelos,Colonia,Urbano,80.28,19.44,24.22
+26269,002,Acuña,8.0,Maestros Municipales; Praderas del Valle; Colinas del Valle; FSTSE; Periodistas; Santa Martha; La Misión; Mártires del 26 de Junio de 1906,Colonia; Fraccionamiento,Urbano,147.6,49.41,33.48
+26270,002,Acuña,5.0,Refugio Rentería; Santa Cecilia; Teotihuacan Parte Alta; Teotihuacan Parte Baja; Eusebio Arizpe,Colonia,Urbano,67.5,30.06,44.53
+26272,002,Acuña,5.0,Rubén Moreira; La Estrella; San Antonio; Evaristo Pérez Arreola; Enrique Martínez y Martínez,Colonia,Rural; Urbano,240.48,99.72,41.47
+26278,002,Acuña,1.0,11 de Octubre,Colonia,Urbano,23.58,16.92,71.76
+26279,002,Acuña,1.0,Porvenir,Colonia,Urbano,108.63,42.3,38.94
+26280,002,Acuña,1.0,1° de Mayo,Colonia,Urbano,29.07,13.68,47.06
+26282,002,Acuña,2.0,Jesús María Ramón; Tierra y Esperanza,Colonia; Fraccionamiento,Urbano,29.43,15.84,53.82
+26283,002,Acuña,3.0,Valle del Sol; Santa Rosa; Las Quintas,Fraccionamiento,Urbano,98.01,44.82,45.73
+26284,002,Acuña,19.0,San Alberto; La Hacienda; El Manantial; El Mirador; Esther Talamaz; Lomas del Valle; Privada Santa Teresa Sector I; Privadas de Santa Teresa; Valle Poniente; Villa de Acuña; La Marqueza; Residencial San Ramón; Las Cuevas; Santa Teresa; Paraíso; Las Aves; Altos de Santa Teresa; Nuevo Progreso; Guanajuato,Colonia; Ejido; Fraccionamiento,Rural; Urbano,844.29,304.11,36.02
+26288,002,Acuña,1.0,Gámez Sumaran,Colonia,Urbano,56.16,32.13,57.21
+26289,002,Acuña,1.0,Lázaro Cárdenas,Colonia,Urbano,57.69,19.98,34.63
+26290,002,Acuña,2.0,San José; Vista Hermosa,Colonia,Urbano,92.7,42.48,45.83
+26293,002,Acuña,1.0,Potrero del Abuelo,Colonia,Urbano,59.67,15.57,26.09
+26299,002,Acuña,1.0,Las Alamedas,Colonia,Urbano,30.51,12.6,41.3
+26300,002,Acuña,2.0,Balcones; El Castillo,Pueblo; Rancho,Rural,1559.61,531.81,34.1
+26302,002,Acuña,4.0,Las Torres; La Pileta; Parque Industrial Internacional de Acuña; Enedina,Colonia; Zona industrial,Rural,1976.67,878.31,44.43
+26303,,,,,,,6224.58,2470.14,39.68
+26304,002,Acuña,1.0,San Lorenzo,Rancho,Rural,26412.66,10593.36,40.11
+26305,002,Acuña,1.0,El Olmo,Rancho,Rural,26724.24,7127.28,26.67
+26306,,,,,,,13507.56,4013.91,29.72
+26307,,,,,,,9534.78,3829.77,40.17
+26308,002,Acuña,2.0,El Venadito; Calles,Colonia; Rancho,Rural,2000.16,784.89,39.24
+26309,002,Acuña,3.0,La Esmeralda; El Pilar; Buena Vista,Colonia; Ranchería,Rural,1836.9,873.54,47.56
+26310,002,Acuña,1.0,Santa Rosa,Ranchería,Rural,36032.85,6574.68,18.25
+26312,,,,,,,111492.0,22975.29,20.61
+26313,,,,,,,39907.17,9450.45,23.68
+26314,,,,,,,24944.76,9353.88,37.5
+26315,002,Acuña,1.0,Ojo de Agua (San Gregorio),Rancho,Rural,65066.94,19008.99,29.21
+26320,002,Acuña,1.0,Santa María,Ranchería,Rural,110460.06,23043.69,20.86
+26324,,,,,,,139889.52,16683.84,11.93
+26325,,,,,,,147287.52,16489.17,11.2
+26326,,,,,,,116623.8,7316.91,6.27
+26327,,,,,,,102734.91,17397.81,16.93
+26328,002,Acuña,1.0,El Cedrito,Ranchería,Rural,96288.48,13947.3,14.48
+26329,,,,,,,58781.7,7211.97,12.27
+26340,020,Múzquiz,1.0,Ciudad Melchor Múzquiz Centro,Colonia,Urbano,61.83,27.9,45.12
+26342,020,Múzquiz,18.0,El Embarcadero; Reforma; Oasis del Norte; Morelos; El Aguacate; La Gloria; El Cuartel; La Nogalera; Los Terreros; El Alto; Los Franco; INFONAVIT; México; Los Fresnos; Azteca; Guillermo Hernández; El Porvenir; Estrella,Barrio; Colonia; Fraccionamiento,Urbano,851.85,308.88,36.26
+26343,020,Múzquiz,5.0,El Socorrito; El Zoológico; La Piedra; 28 de Noviembre; FONHASOL,Barrio; Colonia; Fraccionamiento,Urbano,221.22,86.49,39.1
+26344,020,Múzquiz,17.0,Las Aves; Nueva Esperanza; La Loma; El Pescadito; Placita Fundadores; La Ford; Sección 38; El Bajío; Magisterio; Casa Azul; Campestre; Los Bosques; El Colorín; El Panteón; Magisterial; Occidental; Del Sol,Barrio; Colonia; Fraccionamiento,Rural; Urbano,1865.43,598.95,32.11
+26345,,,,,,,12753.99,2482.29,19.46
+26346,020,Múzquiz,1.0,Nogalitos,Colonia,Rural,7636.86,2538.0,33.23
+26347,,,,,,,1914.93,580.41,30.31
+26348,020,Múzquiz,1.0,Nueva Santa Rosa,Colonia,Rural,6726.78,1084.95,16.13
+26350,020,Múzquiz,17.0,Obrera 2; Agrario; Arturo Pérez Bonilla; De las Frutas; Hugo Martínez Tijerina; Jardín; La Cajita; La Cobacha; Las Cuadras; Las Rampas; Licenciado Nicolás Torres; Obrera 1; Partido del Trabajo; Tiro Cuatro; Tiro Tres; Ejido la Cuchilla; Palaú,Barrio; Colonia,Urbano,739.08,202.77,27.44
+26354,,,,,,,1520.46,396.0,26.04
+26355,,,,,,,3693.06,1163.52,31.51
+26356,020,Múzquiz,1.0,El Cedral,Ranchería,Rural,6034.5,1201.68,19.91
+26357,,,,,,,797.13,210.69,26.43
+26358,,,,,,,4208.4,1269.99,30.18
+26359,,,,,,,3073.32,1090.89,35.5
+26360,020,Múzquiz,1.0,Las Esperanzas,Pueblo,Urbano,216.0,97.38,45.08
+26363,020,Múzquiz,2.0,El Cedral (La Escondida); Rancherías,Colonia; Ejido,Rural,7225.83,2314.44,32.03
+26364,,,,,,,5015.88,1623.51,32.37
+26365,020,Múzquiz,1.0,Barroterán [Estación],Paraje,Rural,2681.91,890.55,33.21
+26366,020,Múzquiz,1.0,La Mota,Ejido,Rural,8199.54,745.02,9.09
+26367,,,,,,,9036.36,1881.09,20.82
+26370,020,Múzquiz,10.0,Número Tres; 11 de Julio; De Madera; Malvinas; Número Cuatro; Número Dos; Santa Cruz; Las Esperanzas; Minas la Florida (La Florida); Minas de Barroterán,Barrio; Ejido; Pueblo; Ranchería,Rural; Urbano,4917.69,1071.27,21.78
+26380,020,Múzquiz,1.0,Morelos (Cuarterones),Ejido,Rural,12294.36,3455.37,28.11
+26381,,,,,,,29961.99,4790.79,15.99
+26382,,,,,,,31864.41,6485.94,20.35
+26383,020,Múzquiz,1.0,La Venada (El Nogal),Ranchería,Rural,28770.66,5139.72,17.86
+26384,020,Múzquiz,2.0,Negros Maskogos (Nacimiento); Tribu Kikapoo (Nacimiento),Colonia,Rural,44392.23,5193.45,11.7
+26385,,,,,,,40105.62,3158.73,7.88
+26386,,,,,,,49801.23,4716.99,9.47
+26387,,,,,,,41062.14,5045.04,12.29
+26388,,,,,,,54232.02,9941.85,18.33
+26389,,,,,,,38188.71,7130.52,18.67
+26390,,,,,,,61912.26,12103.74,19.55
+26393,,,,,,,30358.62,6812.37,22.44
+26394,,,,,,,39947.67,3132.27,7.84
+26395,,,,,,,51938.73,6092.19,11.73
+26396,,,,,,,49785.48,7314.57,14.69
+26397,,,,,,,71492.49,6635.43,9.28
+26398,,,,,,,60318.72,9224.01,15.29
+26400,014,Jiménez,3.0,Jiménez; Ejido Dolores; Santa Rosa,Colonia; Ejido; Pueblo,Rural; Urbano,5967.0,2221.29,37.23
+26401,014,Jiménez,4.0,Madero del Río; Madero del Río; Purísima; Santa María,Ejido; Rancho,Rural,10980.99,3924.9,35.74
+26404,,,,,,,6356.25,2803.68,44.11
+26405,014,Jiménez,1.0,La Potasa,Ejido,Rural,3720.15,1490.76,40.07
+26406,014,Jiménez,1.0,Casa de Rescate Cristo Vive de México,Equipamiento,Rural,2646.72,1062.63,40.15
+26407,,,,,,,5586.75,2223.18,39.79
+26409,014,Jiménez,1.0,Tepeyac (El Capricho),Ejido,Rural,5082.39,1712.61,33.7
+26410,014,Jiménez,1.0,El Divisadero,Ejido,Rural,2387.34,1005.3,42.11
+26411,014,Jiménez,1.0,Nueva Palestina (La Y),Ejido,Rural,2322.45,849.6,36.58
+26412,014,Jiménez,2.0,San Vicente; La Muralla,Ejido,Rural,3451.59,1235.16,35.79
+26415,014,Jiménez,1.0,Cristales,Ejido,Rural,5392.08,2027.97,37.61
+26416,014,Jiménez,1.0,Vieja Palestina,Ejido,Rural,3997.35,1342.71,33.59
+26417,,,,,,,18719.55,6016.68,32.14
+26418,,,,,,,17052.84,5349.78,31.37
+26420,014,Jiménez,4.0,Balcones; El Carmen; San Carlos; San Carlos,Colonia; Ejido; Pueblo,Rural; Urbano,3556.98,1326.06,37.28
+26423,014,Jiménez,3.0,La Bandera (Nueva Bandera); Balcones; Balcones (Nuevos Balcones),Ejido,Rural,5461.65,2214.45,40.55
+26424,,,,,,,11656.89,5072.49,43.51
+26425,,,,,,,12827.7,4694.4,36.6
+26426,,,,,,,6365.52,2571.21,40.39
+26429,014,Jiménez,1.0,El Orégano,Ejido,Rural,6440.4,2378.34,36.93
+26430,,,,,,,8188.38,3572.01,43.62
+26431,014,Jiménez,2.0,Emiliano Zapata (Santa Elena); San Matías,Ejido,Rural,9292.5,3825.0,41.16
+26434,,,,,,,7908.57,2913.93,36.85
+26435,014,Jiménez,2.0,Nueva Jarita; Palmira (Victoria),Ejido,Rural,10079.91,3919.41,38.88
+26436,,,,,,,9175.32,3604.32,39.28
+26437,,,,,,,13720.5,5436.09,39.62
+26438,,,,,,,21356.91,7139.88,33.43
+26450,038,Zaragoza,3.0,Presidentes; Zaragoza Centro; INFONAVIT,Colonia; Fraccionamiento,Urbano,588.6,188.82,32.08
+26452,038,Zaragoza,5.0,Sagón; La Pedrera; La Nogalera; Industrial; Manantiales del Valle,Barrio; Colonia; Fraccionamiento,Urbano,153.36,42.84,27.93
+26453,038,Zaragoza,1.0,El Mimbre,Colonia,Urbano,139.95,19.53,13.95
+26460,038,Zaragoza,3.0,La Maroma; La Maroma; Maravillas,Ejido; Rancho,Rural,21124.44,7167.6,33.93
+26462,,,,,,,3612.96,1175.58,32.54
+26463,038,Zaragoza,4.0,Corte Nuevo; Porvenir y Canal; Zaragoza; San Fernando (Dávila),Ejido,Rural,11555.46,3492.36,30.22
+26464,038,Zaragoza,1.0,Paso del Tío Pío,Ejido,Rural,13526.64,4258.08,31.48
+26465,038,Zaragoza,1.0,Patiño,Ejido,Rural,27496.44,10346.85,37.63
+26466,,,,,,,13250.97,4054.23,30.6
+26467,038,Zaragoza,2.0,La Agrícola; Congregación el Remolino,Ejido; Pueblo,Rural,15811.38,4721.67,29.86
+26468,,,,,,,35243.46,9714.42,27.56
+26470,038,Zaragoza,1.0,Minerva,Ejido,Rural,9920.88,3080.61,31.05
+26472,,,,,,,16136.46,5029.56,31.17
+26473,038,Zaragoza,1.0,El Mimbre,Ejido,Rural,9155.07,2922.93,31.93
+26474,,,,,,,20409.48,2564.73,12.57
+26475,,,,,,,25344.27,3513.96,13.86
+26476,,,,,,,9745.56,2620.08,26.88
+26477,038,Zaragoza,1.0,El Caballo,Rancho,Rural,33956.28,9718.11,28.62
+26478,,,,,,,42814.08,2565.99,5.99
+26479,,,,,,,33376.59,1878.48,5.63
+26480,,,,,,,17647.47,2800.71,15.87
+26482,,,,,,,15458.31,1993.95,12.9
+26483,,,,,,,43567.29,7453.08,17.11
+26484,,,,,,,37073.34,9871.65,26.63
+26485,038,Zaragoza,1.0,El Progreso,Ejido,Rural,22799.25,4766.85,20.91
+26486,038,Zaragoza,1.0,Santa Eulalia,Ejido,Rural,17451.27,5020.74,28.77
+26487,,,,,,,33433.74,7612.2,22.77
+26488,,,,,,,14793.3,1829.61,12.37
+26489,,,,,,,21640.14,5469.84,25.28
+26490,,,,,,,43702.83,4987.08,11.41
+26493,,,,,,,48109.41,7925.31,16.47
+26494,,,,,,,26926.02,1798.74,6.68
+26495,,,,,,,44724.51,2759.76,6.17
+26496,,,,,,,38091.6,2538.99,6.67
+26497,,,,,,,23196.33,3298.77,14.22
+26500,019,Morelos,9.0,Abelardo Galindo; Gerardo Treviño; Morelos; Rogelio Montemayor; San Antonio; Santa Rita; Morelos Centro; Santa Lucía; Jesús Perales Treviño,Colonia; Ejido; Fraccionamiento,Urbano,938.25,185.76,19.8
+26506,019,Morelos,20.0,"Antonio Bueno (La Concepción); San José (Armando Guadiana Tijerina); Bermudas; Huerta Viola; Itamar de Luna; José Ramón Garza; La Concepción; La Ilusión; Las Norias; Las Palmas; Las Raíces; Los Puente; Lunas, Flores y Rosas; Estación Ferrocarriles Nacionales de México; Lienzo Charro; San Jorge; San José; Santa Teresita; Sergio Figueroa; Víctor Puentes",Ejido; Paraje; Ranchería,Rural,2174.13,620.01,28.52
+26507,019,Morelos,34.0,7 Mares [Restaurante Pescadería]; Alfredo Hernández; Aroldo de Hoyos; Campamento Venustiano Carranza; Cipriano Delgado Alejandro; Doctor Barrera; Domingo Rodríguez; El Papalote; El Primo; El Reparo; Eleazar Barrientos; Fernando Santos; Florentino Pérez; Hilario Avitia; Huerta Jiménez; Javier Cuellar; Javier Rosas; La Pila (Mario Martínez González); Los Albañiles; Los Compadres; Luis Ángeles; Martín de Hoyos; María de la Luz Lara Zamarripa; Mi Ranchito; Don Genaro; Estación de Servicio Pemex; Real [Palenque]; San Francisco; Santa María; Santa María; Santa Rita; Sergio Zúñiga; Tres Banderas (Genaro Urdiales); Tronco Mocho,Ejido; Fraccionamiento; Ranchería,Rural,2781.54,830.79,29.87
+26510,019,Morelos,23.0,Álvaro Luna; Antonia; El Huracán; Gonzalo Treviño (Alamitos); Hacienda Cuajimulco; Huerta Patricia; Jesús Martínez; Jesús Rodríguez; Joben; La Flor; Los Abuelos; Los Alamitos; Los Nietos; Lucas de Hoyos Olivares; Luis Cervantes Molina; Manuel Galván; Noé Garza Flores; Odilón de Paz Machado; Paredes; René González González; San Antonio; San Carlos; Santa Julia,Granja; Ranchería; Rancho,Rural,2348.1,496.26,21.13
+26513,019,Morelos,18.0,Beatriz Fernández Cárdenas; Corrientes; El Campamento; El Palmito; Enrique de Luna; Guadalupe (Arsenio de Hoyos); Hugo López; La Esperanza; La Herradura; La Lajita; Las Compuertas; Los Tecolotes; Paso de Piedra; Praderas de Tarango; Rancho Nuevo; Nuevo Número Dos; Roberto Rodríguez; Rumaldo de Hoyos,Ejido; Ranchería; Rancho,Rural,6657.84,1981.44,29.76
+26514,019,Morelos,1.0,Jaco Primero,Ranchería,Rural,5797.26,1891.26,32.62
+26515,019,Morelos,2.0,Jaco Segundo; Las Conchas,Ranchería,Rural,5275.35,1683.9,31.92
+26516,019,Morelos,9.0,El Huizache; El Toro; Las Bacinicas; Las Cabeceras del Río Escondido; Leonardo Villarreal; Los Ayajiles; Lázaro García (El Yunque); De Beto; San Rafael,Ejido; Ranchería; Rancho,Rural,2179.71,571.23,26.21
+26517,019,Morelos,31.0,Albino Pérez Ramos; Casa Hogar Getsemaní; Domingo Estrada; El Consuelo; El Papalote; Eleazar Omar Rodríguez; Ernesto Aguilar; Eutimio Cuéllar; Fernando Garza; Fernando Moreno; Hermila de Hoyos; Isidro Yáñez; Jaime de Hoyos; Jesús Orozco Rubio; Predio Don Jesús Viejo; José María Pérez; La Calera; Ranch Lafuente (Fernando Garza González); La Lomita; La Dalia; Leobardo Delgado; Los Arados; Los Nogales; Manuel Esparza; Monasterio de las Carmelitas Descalzas; Ojo de Agua San Ildefonso; Oscar Rodríguez; Porfirio Cedillo; Román Aguilar; Zeferino Garza de Hoyos; Los Álamos,Ejido; Exhacienda; Pueblo; Ranchería,Rural,4282.47,1334.97,31.17
+26520,019,Morelos,5.0,Saldívar; El Sauz; La Estrella; Rancherías; Santa Rita,Ejido; Ranchería; Rancho,Rural,8066.25,2395.62,29.7
+26524,019,Morelos,1.0,La Salada,Ranchería,Rural,10723.68,2965.59,27.65
+26525,019,Morelos,1.0,San Ángel,Ranchería,Rural,5386.59,1474.65,27.38
+26526,019,Morelos,2.0,El Perro; San Ángel Viejo (Rancho Viejo),Ranchería; Rancho,Rural,7051.5,1601.55,22.71
+26530,003,Allende,1.0,Allende Centro,Colonia,Urbano,619.56,94.05,15.18
+26532,003,Allende,26.0,Emiliano Zapata; Valle Verde; Villa de las Brisas; Manantial; Ignacio Allende; Las Brisas; San Tito; El Manantial; Magisterio; Esteban Barrón; Ejidal; La Gallera; Don Pedro; El Durazno; Hipólito Peña; José Zertuche; JZG; La Liebre; Los Compadres [Restaurante]; María Victoria de Cintas; Mi Ranchito; Nicolás Portales; Santa Martha; Santa Martha Dos; Santa Rosa; INFONAVIT,Colonia; Fraccionamiento; Ranchería,Rural; Urbano,187.11,45.54,24.34
+26533,003,Allende,7.0,Las Granjas; Jardines del Sur; Las Granjas; CFE; Parque Industrial Allende; Santa Cruz; Presidentes,Colonia; Fraccionamiento; Zona industrial,Urbano,150.93,17.46,11.57
+26534,003,Allende,9.0,La Joya; Los Parques; Rogelio Montemayor Segui; Eduardo Montemayor; Nogalera; San José; Efraín Fuentes; La Molinera; Siete Once [Depósito],Colonia; Fraccionamiento; Ranchería,Rural; Urbano,182.52,51.48,28.21
+26540,003,Allende,18.0,Río Bravo; Armando Guerra; El Comanche; El Ingeniero; Enrique Lira (Osmar); Gonzalo de Luna; Guadalupe Reyna Navarro; José María Moreno Ramírez; Juan Hernández; La Mariposa; La Tembladora; La Tembladora; Los Pinos (González); Macario Trujillo; Carolina; Raúl López de Luna (Ojo de Agua); San Fernando; Vicente González Muñoz,Colonia; Ejido; Pueblo; Ranchería,Rural,322.02,101.52,31.53
+26543,003,Allende,17.0,Ábrego; Benjamín Realme; Casa Blanca; El Sauz; Elizondo [Triturados]; Enrique Navarro Montemayor (Santa Cecilia); Huerta Quinta María Teresa (Guillermo Álvarez); Los Pinos (Ignacio Salazar); Juan Ortiz; Los Laureles; Los Pinos; Los Tres Fresnos; Marco Antonio Mendoza; Oscar Barrón; Refugio Buentello Aguilar (San José); San Ángel [Mini Súper]; Tomás Navarro Valdez,Ranchería,Rural,591.48,150.75,25.49
+26544,003,Allende,8.0,Bakará [Centro Nocturno]; Baldo Valdez; El Abuelo (El Bosque); La Ladrillera; La Mota; Los Cuatro Vientos [Bar]; Los Nogalitos; Moreno [Transcarga de Ganado],Ranchería,Rural,150.48,59.49,39.53
+26545,,,,,,,185.4,59.94,32.33
+26546,003,Allende,5.0,Gaspar Apolinar Casa Nova; Las Margaritas; Nueva Frontera; Ojo de Esteban; Siete Torres,Ranchería,Rural,507.06,103.5,20.41
+26547,,,,,,,532.98,102.87,19.3
+26550,003,Allende,8.0,El Jardín; El Ranchito; El Trece (Jesús Treviño); 5 Hermanos; Juan Román Martínez; Las Playas [Zona de Tolerancia]; Los Tres Gerardos; Rogelio Lira López,Ranchería,Rural,272.88,65.34,23.94
+26553,003,Allende,12.0,Allende; Alfonso Valdez; Antonio Hernández Ortiz; Jaime López Muñoz; Jesús Canales; Jesús Sánchez Mejía; La Esmeralda; Los Corrales; Los Sauces; Juan Velázquez; Rodolfo Riojas Coronado; Simón Oliden,Ejido; Ranchería,Rural,527.13,97.65,18.52
+26554,,,,,,,473.4,120.42,25.44
+26555,003,Allende,1.0,Enrique Jiménez,Ranchería,Rural,421.56,167.76,39.8
+26556,003,Allende,10.0,El Refugio; El Cincuenta; El Dorado (Jesús López); El Indio; Fracción los Medina; Los Pepes; Los Tres Potrillos; Mariano Flores (San José); Pablo González; San José,Ranchería,Rural,481.77,49.5,10.27
+26557,,,,,,,688.23,188.28,27.36
+26563,003,Allende,5.0,Chamacuero (El Seis); El Coyotillo; El Salitre Tres (Monsiváis); Elída González García; José Moreno,Ejido; Ranchería,Rural,577.53,193.86,33.57
+26564,,,,,,,1018.89,271.44,26.64
+26565,003,Allende,9.0,Tercia de Sotas; Palomas y Dolores; Elsa Nélida Flores de Lozano (Palomas); Indalecio López Arizpe; Ismael Martínez Franco (Palomas y Dolores); La Muralla; Palomas; Palomas y Dolores; Valeriano Hernández Lira,Ejido; Ranchería; Rancho,Rural,1119.69,284.31,25.39
+26566,,,,,,,292.23,21.6,7.39
+26567,003,Allende,5.0,El Papalote (Emilio Treviño); El Picadero; Jesús Ibarra; La Huizachada (La Hacienda); José Martín Trinidad Maltos,Exhacienda; Ranchería,Rural,525.6,133.74,25.45
+26570,003,Allende,4.0,El Pesebre; La Tembladora; Las Marías (Ojo de Agua); Mario Camarillo Zertuche,Ranchería,Rural,618.66,140.13,22.65
+26573,,,,,,,389.34,131.31,33.73
+26574,003,Allende,14.0,El Centenario; El Encino; El Galeno; El Paraíso; El Pato; Gardea [Sociedad de Producción Rural]; María Isabel (El Encino) [Restaurante]; Ojo de Agua (El Consuelo); Poco Bueno; Chiquito; Río Vista (Parque Paraíso) [Motel]; Santa Margarita; Valle Verde; Villa de Guadalupe,Ejido; Ranchería; Rancho,Rural,614.34,206.73,33.65
+26575,,,,,,,1352.16,354.69,26.23
+26577,003,Allende,1.0,Don Casimiro,Ranchería,Rural,1762.74,518.85,29.43
+26580,003,Allende,1.0,San Fernando,Ranchería,Rural,1772.01,399.6,22.55
+26584,003,Allende,1.0,La Piedra,Ranchería,Rural,1931.22,385.11,19.94
+26590,003,Allende,3.0,El Gavilán; El Salitre; Los Galindo,Ranchería,Rural,1936.35,502.47,25.95
+26593,,,,,,,1492.65,408.78,27.39
+26595,003,Allende,1.0,San Isidro (Elías Galindo),Ranchería,Rural,2341.89,579.51,24.75
+26596,,,,,,,1018.08,343.35,33.73
+26600,037,Villa Unión,4.0,Universidad; Villa Unión Centro; Del Norte; Oriente,Colonia,Urbano,614.43,144.81,23.57
+26603,037,Villa Unión,18.0,"El Encino; El Moran; El Nogalito; El Pasito; El Pasito Dos; Espinoza; Ezequiel Fuentes Muñoz; Hilda Cobio; Jesús Rocha; Juan Manuel Arizpe; La Carmona; La Escondida; Las Uvas; Loma Alta [Club de Tiro, Caza y Pesca]; Los Ojitos; Manuel Arreola; Margarita Rocha; Petra de Luna",Ranchería,Rural,2461.23,684.18,27.8
+26604,037,Villa Unión,22.0,La Azufrosa; Anastasio Vázquez Gallegos; El Álamo; El Chupadero; El Divisadero (Jaime López); El Herradero; El Pedregal; Francisco Garza; Huerta Beatriz; Huerta María de Lourdes; Juan Reyes; La Mota; La Noria; Las Charcas; Las Margaritas; Los Girasoles; Mario Tapia; Palo Blanco; Palo Blanco Dos; Ricardo Vázquez Gallegos; Rolando Villanueva; San Carlos,Ejido; Ranchería,Rural,7058.79,1888.83,26.76
+26605,037,Villa Unión,47.0,Los Charcos; El Porvenir; Galeras; Allende; El Borrego Solo; Benjamín López; Caballo Blanco; Casa Blanca; Casa Blanca Dos; Chupadero; Cruz Castillo; El Arcoíris (Los Dávila); El Chupadero; El Faisán; El Sacrificio; El Silencio; Evaristo Espinoza Pérez; Hacienda la Trinidad; Higinio Delgado Ortiz; El Ingeniero; Los Roles; José Hernández; Juan Antonio Martínez; Juan Ortiz de Luna; Juan Sánchez López; La Alegría; La Gloria; La Morita; La Chuparrosa; Las Cruces; Las Encinas (La Mota de en Medio); El Gavilán; Los Álamos; Los Lupes; Los Venados (Benecio Esteban Martínez); Margil Garza; Mario Lara; Mi Ranchito; Oscar Segura; Palo Blanco; Pedro Reyes; Río Grande; Rodolfo Castellanos; San José del Carmen; Huerta Gardel; The Eagles Paradaise; Vicente Niño,Ejido; Exhacienda; Ranchería,Rural,7329.78,1851.12,25.25
+26606,037,Villa Unión,9.0,Caballo Blanco; El Fresno; Gerónimo Elizondo Buendía; La Mota del Burro; La Palangana; Moto Muñoz; San Francisco; Santa Fe; Yolanda Martínez,Ejido; Ranchería,Rural,7838.73,2453.76,31.3
+26607,037,Villa Unión,27.0,El Arroyo; Adolfo Melchor; Amparito; Antonio Martínez; Conrado Martínez; Dos Hermanas; El Limosín; El Nogal; El Nogalón; Enrique Mendoza Guajardo; Guayacán; Hilario García; Jesús Aguilar; Juan de Luna; Las Moras; Loma del Patrón; Los Liras; Verde; La Casita; Rito Castilleja González; San Esteban; San Francisco; San Javier; Santa Eulalia; Santo Cristo; Grande; Villarreal,Ejido; Ranchería; Rancho,Rural,12754.98,3303.63,25.9
+26608,,,,,,,2252.79,519.48,23.06
+26610,037,Villa Unión,13.0,Alfonso Lara Talamante; Armando Hernández; Buena Vista; El Amparo; Ernesto Acevedo; Jorge Villarreal; La Lajita; La Luz Vieja; Los Cuates Uno; Los Pepes; Paty; Pedro Contreras; Piedra Pinta,Ejido; Ranchería,Rural,3494.61,834.93,23.89
+26613,037,Villa Unión,11.0,Santa Ana; El Chivato; El Gavilán; El Vive; Ernesto González; La Herradura; La Potaza; La Zacatosa; La Zacatosa; Lomas del Tule; Mojarras,Ejido; Ranchería,Rural,8555.49,2349.99,27.47
+26614,037,Villa Unión,8.0,El Milagro; El Potrero; El Setenta; Guadalupe; Los Altares; Los Papalotes Cuates; Ojo de Agua de San Diego; San Diego,Ranchería,Rural,15293.25,2748.24,17.97
+26616,037,Villa Unión,2.0,El Cedrito; Puerto Romero,Ranchería,Rural,9448.02,728.46,7.71
+26617,037,Villa Unión,5.0,La Luz; Ex-Hacienda de Santa Ana; Jesús Rodríguez; Los Realitos; Palmira,Ejido; Exhacienda; Ranchería,Rural,5819.31,1422.81,24.45
+26620,037,Villa Unión,4.0,El Chapote; El Garabatal; La Mona; Las Flores,Ranchería,Rural,10177.47,1598.67,15.71
+26623,037,Villa Unión,5.0,El Millón (El Milagro); La Lechuza; Loma Pinta (Las Jaritas); Santa Isabel; Santa Isabel Dos,Ranchería,Rural,4043.52,168.12,4.16
+26624,037,Villa Unión,3.0,El Cimarrón; La Jauja; Santa Margarita,Ranchería,Rural,8765.55,376.92,4.3
+26625,037,Villa Unión,4.0,Casa Blanca; El Comandante; El Venadito (La Mezquitosa); Guadalupe,Ranchería,Rural,13670.01,889.56,6.51
+26626,037,Villa Unión,2.0,Matamoreño; Matamoreño Viejo,Ranchería,Rural,10108.71,1791.9,17.73
+26627,037,Villa Unión,1.0,Minas Viejas,Ranchería,Rural,12150.27,1158.3,9.53
+26630,037,Villa Unión,4.0,Ciénega Grande; Gilberto Villarreal; Los Nogales; Ojo de Agua,Ejido; Ranchería,Rural,2407.86,783.54,32.54
+26634,037,Villa Unión,4.0,El Caracol; El Refugio; Pablo Rodríguez; Piedra Pinta,Ranchería,Rural,13483.08,2423.07,17.97
+26635,037,Villa Unión,5.0,Guillermo Ochoa; La Morita; Peyotes; San Ramón; Santana Ortiz,Ranchería,Rural,8482.59,2245.14,26.47
+26636,037,Villa Unión,21.0,Las Blancas; La Amistad (Alejandro Frías); Celso Frías; Conrado Arizpe; Daniel Flores; Dora Elia Pérez; El Nogalito (Daniel Frías); Fundadores; Guadalupe Frías; Jesús Frías; José Luis Lira; Juan Raúl Méndez; Las Jaras; Los Aguilares (Alejandro Aguilar); Los Aguilares (José Elisandro Aguilar); Luis Pérez; María Leticia Valdez Rodríguez; Nicolás de Luna; Palomares (Ramón de Luna); Rafaela Salomón; Roque Martínez,Ejido; Ranchería,Rural,7369.74,1621.26,22.0
+26637,037,Villa Unión,9.0,Antonio Frías; Crescencio Frías; El Fresnito; Juan Frías; La Escondida; La Iguana; Norberto Alarcón; Pedro Lira; Roberto Frías,Ranchería,Rural,11016.18,1983.33,18.0
+26640,012,Guerrero,2.0,Doctor Virgilio P Farías Valdés; Guerrero,Colonia; Pueblo,Urbano,723.24,254.25,35.15
+26643,012,Guerrero,3.0,Congregación los Rodríguez; San José; San Vicente,Ejido; Ranchería,Rural,4142.79,1168.56,28.21
+26644,,,,,,,4025.43,1274.58,31.66
+26645,,,,,,,4311.27,1468.89,34.07
+26646,012,Guerrero,1.0,El Saucito,Colonia,Rural,8909.73,2974.59,33.39
+26647,,,,,,,5642.1,2313.9,41.01
+26648,,,,,,,14645.16,4886.64,33.37
+26650,012,Guerrero,2.0,La Reforma; Santa Mónica,Pueblo; Ranchería,Rural,11897.1,3103.38,26.09
+26653,,,,,,,9018.0,2508.21,27.81
+26654,,,,,,,13441.23,4214.7,31.36
+26655,,,,,,,13298.94,3399.66,25.56
+26656,,,,,,,19668.51,4479.66,22.78
+26657,,,,,,,26558.55,5278.77,19.88
+26658,,,,,,,23471.64,7544.97,32.15
+26659,012,Guerrero,3.0,Guadalupe; Hacienda de Guadalupe; San Pablo (El Rosario),Ejido; Exhacienda,Rural,13297.95,3489.57,26.24
+26660,,,,,,,14750.1,4465.98,30.28
+26663,,,,,,,10290.42,2944.08,28.61
+26664,,,,,,,17829.36,4927.77,27.64
+26665,,,,,,,10694.43,1175.85,10.99
+26666,,,,,,,21300.66,4533.21,21.28
+26667,,,,,,,26188.56,8978.13,34.28
+26668,,,,,,,17231.04,4951.89,28.74
+26670,013,Hidalgo,5.0,Elsa Hernández de las Fuentes; Enrique Martínez y Martínez; Hidalgo II; Hidalgo; Humberto Moreira,Colonia; Ejido; Pueblo,Urbano,271.98,93.15,34.25
+26673,,,,,,,1974.87,560.25,28.37
+26674,,,,,,,3164.94,1080.9,34.15
+26675,,,,,,,5223.42,1656.54,31.71
+26676,,,,,,,3953.07,1021.95,25.85
+26677,,,,,,,2425.32,770.22,31.76
+26680,,,,,,,12705.93,3492.45,27.49
+26683,,,,,,,10485.45,3655.53,34.86
+26684,,,,,,,8485.38,2372.31,27.96
+26685,,,,,,,5840.37,1351.89,23.15
+26686,,,,,,,6298.74,2181.24,34.63
+26687,,,,,,,12491.82,5064.66,40.54
+26690,013,Hidalgo,1.0,San Francisco,Rancho,Rural,9757.08,2494.62,25.57
+26693,013,Hidalgo,1.0,Canoítas,Rancho,Rural,5240.25,725.13,13.84
+26694,,,,,,,4308.84,1298.43,30.13
+26695,013,Hidalgo,2.0,Los Borregos; El Semoro (Arroyitos),Rancho,Rural,6649.2,2101.41,31.6
+26696,,,,,,,5942.52,1544.31,25.99
+26697,,,,,,,7161.75,2199.24,30.71
+26700,028,Sabinas,1.0,Sabinas Centro,Colonia,Urbano,92.25,20.88,22.63
+26710,028,Sabinas,1.0,21 de Marzo,Colonia,Urbano,2.88,0.0,0.0
+26719,028,Sabinas,1.0,Santa Cruz,Colonia,Urbano,24.75,10.8,43.64
+26720,028,Sabinas,1.0,Ismael Rodríguez,Colonia,Urbano,44.64,3.51,7.86
+26729,028,Sabinas,5.0,La Capilla; Los Montes; Sector Sanitario; La Retama; La Joya,Colonia; Fraccionamiento,Urbano,202.5,72.9,36.0
+26730,028,Sabinas,1.0,Reynera,Colonia,Urbano,63.63,15.57,24.47
+26736,028,Sabinas,2.0,San Luis; Rincón de Arboledas,Colonia; Fraccionamiento,Urbano,6.03,3.6,59.7
+26737,028,Sabinas,3.0,Los Pinos; Valle de Santo Domingo; Villas de Vista Hermosa,Colonia; Fraccionamiento,Urbano,87.39,35.73,40.89
+26739,028,Sabinas,3.0,Manuel López Huitrón; El Nogal; Lomas de la Virgen,Colonia; Fraccionamiento,Urbano,29.25,3.87,13.23
+26740,028,Sabinas,3.0,Fundadores; Magisterio Sección 38; Los Manzanos,Colonia; Fraccionamiento,Urbano,209.61,35.19,16.79
+26741,028,Sabinas,1.0,Arboledas,Fraccionamiento,Urbano,6.57,3.33,50.68
+26747,028,Sabinas,1.0,Zona Industrial,Colonia,Urbano,219.24,116.46,53.12
+26748,028,Sabinas,2.0,Residencial Lomas; Las Palmas,Colonia; Fraccionamiento,Urbano,174.78,52.92,30.28
+26749,028,Sabinas,3.0,Residencial del Bosque; Del Bosque Residencial; Privada Hacienda San Rafael,Colonia,Urbano,39.96,0.9,2.25
+26750,028,Sabinas,1.0,Centenario,Colonia,Urbano,62.55,1.35,2.16
+26759,028,Sabinas,1.0,Profesor Federico Berrueto Ramón,Colonia,Urbano,44.82,2.16,4.82
+26760,028,Sabinas,1.0,Francisco Sarabia,Colonia,Urbano,110.79,30.51,27.54
+26763,028,Sabinas,2.0,Sabinas 50; Ampliación Colonia Cincuenta Aniversario,Colonia; Fraccionamiento,Rural; Urbano,139.5,29.97,21.48
+26764,028,Sabinas,3.0,Guadalupe; San Antonio; Luis Donaldo Colosio,Colonia; Fraccionamiento,Urbano,227.52,60.93,26.78
+26765,028,Sabinas,1.0,La Aurora,Fraccionamiento,Urbano,16.56,4.95,29.89
+26766,028,Sabinas,6.0,Jorge B Cuéllar; El Mimbre; Nuevo Amanecer; Atenas II; San Joaquín; Buenos Aires,Colonia,Urbano,268.38,107.82,40.17
+26768,028,Sabinas,1.0,El Consuelo,Colonia,Urbano,51.03,16.83,32.98
+26769,028,Sabinas,2.0,INFONAVIT los Ángeles; Atenas I,Colonia; Unidad habitacional,Urbano,21.33,1.98,9.28
+26770,028,Sabinas,1.0,Coahuila,Colonia,Urbano,156.06,49.41,31.66
+26779,028,Sabinas,1.0,Gobernadores,Colonia,Urbano,226.17,61.38,27.14
+26780,028,Sabinas,1.0,Flores Magón,Colonia,Urbano,64.8,27.54,42.5
+26788,028,Sabinas,1.0,Del Valle,Colonia,Urbano,44.64,7.47,16.73
+26790,028,Sabinas,2.0,Chapultepec; El Mezquite,Colonia; Ejido,Rural; Urbano,217.62,55.35,25.43
+26799,028,Sabinas,1.0,Lázaro Cárdenas,Colonia,Urbano,103.41,48.06,46.48
+26800,032,San Juan de Sabinas,1.0,Nueva Rosita Centro,Colonia,Urbano,11.34,6.66,58.73
+26809,032,San Juan de Sabinas,2.0,Zona Industrial; Humberto Moreira,Colonia; Zona industrial,Urbano,301.23,64.89,21.54
+26810,032,San Juan de Sabinas,1.0,Progreso,Colonia,Urbano,20.25,8.46,41.78
+26813,032,San Juan de Sabinas,1.0,Prolongación Progreso,Colonia,Urbano,21.42,8.19,38.24
+26820,032,San Juan de Sabinas,3.0,Mina Siete; Hidalgo; Sarabia,Colonia,Urbano,91.08,34.65,38.04
+26825,032,San Juan de Sabinas,2.0,Ramos Arizpe; Antonio Gutiérrez,Colonia,Urbano,30.78,15.03,48.83
+26830,032,San Juan de Sabinas,3.0,Independencia; Nuevo León; Maseca,Colonia; Fraccionamiento,Urbano,161.1,38.61,23.97
+26832,032,San Juan de Sabinas,1.0,Las Flores,Colonia,Urbano,40.5,0.09,0.22
+26833,,,,,,,198.9,50.67,25.48
+26834,032,San Juan de Sabinas,1.0,Roma,Colonia,Urbano,19.89,11.34,57.01
+26840,032,San Juan de Sabinas,6.0,La Rioja; Allende; Morelos; Nueva Imagen; San Luisito; Paso del Coyote,Colonia; Ejido; Fraccionamiento,Rural; Urbano,335.43,165.69,49.4
+26843,032,San Juan de Sabinas,2.0,Prolongación Allende; Nueva Esperanza,Colonia,Urbano,45.81,24.57,53.63
+26850,032,San Juan de Sabinas,1.0,Comercial,Colonia,Urbano,55.17,35.19,63.78
+26860,032,San Juan de Sabinas,5.0,Chapultepec; Zaragoza; INFONAVIT; Doctor Mier; Praderas,Colonia; Fraccionamiento,Urbano,101.25,48.87,48.27
+26862,032,San Juan de Sabinas,2.0,Jardines; Las Torres,Colonia,Urbano,106.38,31.86,29.95
+26870,032,San Juan de Sabinas,2.0,Dávila; Del Maestro,Colonia,Urbano,55.44,22.23,40.1
+26875,032,San Juan de Sabinas,1.0,Las Lomas,Colonia,Urbano,26.37,15.84,60.07
+26879,032,San Juan de Sabinas,2.0,11 de Julio; Colinas del Pedregal,Colonia,Urbano,72.09,34.38,47.69
+26880,032,San Juan de Sabinas,3.0,Americana; Del 6; Lomas de Rosita,Colonia,Urbano,50.13,23.13,46.14
+26885,032,San Juan de Sabinas,3.0,Amelia Rodríguez Hernández; Carlos A Rovirosa; Los Filtros,Colonia; Fraccionamiento,Urbano,198.18,100.8,50.86
+26886,032,San Juan de Sabinas,1.0,María,Colonia,Urbano,34.29,7.56,22.05
+26890,032,San Juan de Sabinas,5.0,Lomas de Chapultepec; Francisco I Madero; Burócratas; Magisterial Sección 38; Libramiento Sur,Colonia,Urbano,64.53,28.71,44.49
+26900,032,San Juan de Sabinas,4.0,Nuevo; La Minita; San Juan de Sabinas; Santa María,Colonia; Pueblo; Rancho,Rural; Urbano,156.96,57.78,36.81
+26903,032,San Juan de Sabinas,2.0,San Juan de Sabinas; Carlos Salazar,Ejido,Rural,1662.57,583.29,35.08
+26904,,,,,,,3581.1,1292.31,36.09
+26908,032,San Juan de Sabinas,1.0,Los Garza (Paso de las Garzas),Ejido,Rural,3076.92,957.51,31.12
+26910,032,San Juan de Sabinas,1.0,Santa Isabel (La Leona),Ejido,Rural,3870.0,1264.59,32.68
+26930,032,San Juan de Sabinas,2.0,El Gallo; Ignacio Zaragoza,Ejido; Rancho,Rural,6987.51,2479.32,35.48
+26933,,,,,,,6133.95,1684.8,27.47
+26934,,,,,,,8177.13,2665.71,32.6
+26935,,,,,,,7051.41,1867.05,26.48
+26936,,,,,,,8950.32,2630.7,29.39
+26937,,,,,,,6552.36,2051.19,31.3
+26940,032,San Juan de Sabinas,1.0,Sauceda del Naranjo,Ejido,Rural,2585.43,771.03,29.82
+26942,032,San Juan de Sabinas,2.0,El Rodeo (Hacienda de Purísima); Paso del Coyote (Predio Purísima),Ejido; Exhacienda,Rural,3633.48,1097.28,30.2
+26943,,,,,,,6024.69,2003.67,33.26
+26944,,,,,,,9374.04,2869.38,30.61
+26950,028,Sabinas,14.0,Seis (Agujita); Agujita; Barrio Uno; Barrio Dos; Barrio Cuatro; Barrio Siete; Agujita; Cocedores; Nueva; Dávila; Alberto González; Villarreal; Cuauhtémoc; Mirador,Barrio; Colonia; Ejido,Rural; Urbano,795.06,272.52,34.28
+26953,,,,,,,3488.76,1280.7,36.71
+26954,028,Sabinas,2.0,Nuevo Barroterán; Valle Dorado,Colonia; Fraccionamiento,Rural,9436.05,3197.43,33.89
+26955,,,,,,,6903.27,2020.32,29.27
+26956,,,,,,,6250.95,1763.46,28.21
+26957,,,,,,,6810.39,1804.77,26.5
+26958,,,,,,,2774.07,742.95,26.78
+26959,028,Sabinas,1.0,Sabinas,Ejido,Rural,6865.56,2356.65,34.33
+26960,028,Sabinas,3.0,Corrales; Cloete; Loma Alta,Barrio; Colonia; Pueblo,Urbano,1217.07,431.1,35.42
+26963,028,Sabinas,1.0,Puente Negro,Ejido,Rural,10598.13,2222.46,20.97
+26964,028,Sabinas,1.0,San José de Cloete,Ejido,Rural,8993.16,2489.67,27.68
+26965,,,,,,,9802.98,2607.75,26.6
+26966,,,,,,,7908.84,2026.35,25.62
+26967,,,,,,,5434.11,1807.56,33.26
+26970,,,,,,,7152.57,2311.47,32.32
+26973,,,,,,,10465.83,3061.53,29.25
+26974,,,,,,,20862.9,5615.73,26.92
+26975,,,,,,,10563.84,2929.68,27.73
+26980,028,Sabinas,1.0,Guadalupe Victoria (Pueblo Nuevo),Ejido,Rural,9629.82,2642.4,27.44
+26983,,,,,,,5137.38,1251.81,24.37
+26984,,,,,,,6002.73,1622.34,27.03
+26985,,,,,,,9286.29,2801.07,30.16
+26986,,,,,,,7891.74,2749.86,34.84
+26987,,,,,,,8428.32,2628.27,31.18
+26988,,,,,,,4040.1,1506.69,37.29
+26989,,,,,,,6931.53,1781.73,25.7
+27000,035,Torreón,2.0,Torreón Centro; Jardines Reforma,Colonia,Urbano,817.47,193.5,23.67
+27009,035,Torreón,1.0,Administración Fiscal Regional Norte Centro,Equipamiento,Urbano,4.86,2.34,48.15
+27010,035,Torreón,4.0,Estrella; Magdalenas; Navarro; Las Trojes,Colonia; Fraccionamiento,Urbano,172.17,38.88,22.58
+27013,035,Torreón,10.0,Residencial Palmares; Rincón las Trojes; Veredas la Paz; La Barranca; Puerto Marfil; Quintas del Palmar; Quintas la Cima; La Paz; Villas San Agustín; San Agustín,Fraccionamiento,Urbano,577.08,141.66,24.55
+27014,035,Torreón,5.0,Alebrijes Residencial; Quintas Anna; Jardines del Sol; Real de San Agustín; Conjunto de Todos los Santos,Colonia; Fraccionamiento,Urbano,110.34,45.81,41.52
+27015,035,Torreón,4.0,Satélite de la Laguna; Villas San José; Aviación San Ignacio Segunda Etapa; Puerta Real,Fraccionamiento,Urbano,48.24,6.93,14.37
+27016,035,Torreón,8.0,Ampliación San Ignacio; Ejido Ignacio Allende; Aeropuerto; Quintas San Isidro; Torreón 2000; Aviación San Ignacio; Rincón San José; El Siglo de Torreón,Colonia; Fraccionamiento,Urbano,101.16,29.07,28.74
+27017,035,Torreón,1.0,Los Rodríguez,Ejido,Urbano,2.16,0.45,20.83
+27018,035,Torreón,23.0,La Toscana Residencial; Ejido Ana; Cerrada Ibero; Residencial Alpes; La Rioja Residencial; Paseo Aurea; Paseo Aurea Etapa II; Paseo Aurea Etapa V; Paseo del Amanecer; Paseo del Atardecer; Residencial el Fresno; Ignacio Allende; Villas de la Ibero; Residencial Cumbres; Campiñas de Iberia; Real del Nogalar; La Ciénega; Residencial Senderos; Ampliación Senderos; La Arboleda; Residencial los Fresnos; Magisterio Iberoamericana; Residencial Galerías,Colonia; Ejido; Fraccionamiento,Urbano,1026.81,234.54,22.84
+27019,035,Torreón,1.0,Ciudad Industrial,Zona industrial,Urbano,390.51,108.27,27.73
+27020,035,Torreón,2.0,Abastos; Santa María,Colonia,Urbano,91.89,33.66,36.63
+27023,035,Torreón,5.0,Puerto Cielo; Villa de las Palmas; Los Viñedos; Residencial Palma Real; Cerrada las Palmas II,Fraccionamiento,Urbano,325.89,156.69,48.08
+27029,035,Torreón,1.0,El Capricho,Colonia,Urbano,0.45,0.09,20.0
+27030,035,Torreón,2.0,Bocanegra; Moctezuma,Colonia,Urbano,62.01,14.94,24.09
+27039,035,Torreón,1.0,Torreón (Francisco Sarabia),Aeropuerto,Urbano,369.27,69.75,18.89
+27040,035,Torreón,2.0,Carolinas; Tierra y Libertad,Colonia,Urbano,92.79,19.89,21.44
+27050,035,Torreón,4.0,Aviación; Francisco Villa; Palmas Aeropuerto; Salvador Allende,Colonia,Urbano,119.43,55.98,46.87
+27053,035,Torreón,10.0,Conjunto Habitacional Oyamel; Quinta Álamos; Residencial Quintas Campestre; Cerrada Castello; Colina D Santiago; Sant Angelo Residencial; San Luis; La Libertad; Los Virreyes; Quintas Campestre los Laureles,Colonia; Ejido; Fraccionamiento,Urbano,340.47,84.51,24.82
+27054,035,Torreón,22.0,Privadas de Santa Fe; Manantiales Residencial; Villa Florencia; Paseo del Valle; Valle Revolución; Valle Verde; La Cortina; Ciudad Nazas Polígono 24 A; Pedregal del Valle; El Pedregal; Rincón de los Nogales; Rincón del Pedregal; La Amistad; Hacienda la Noria; Chapultepec; El Kiosco; Parque Industrial la Amistad; Ciudad Nazas Polígono 24; Quintas del Nazas; Residencial Victoria; Villas Centenario; Veredas de Santa Fe,Colonia; Fraccionamiento; Zona industrial,Urbano,556.38,225.45,40.52
+27055,035,Torreón,1.0,La Mina,Colonia,Urbano,68.58,12.15,17.72
+27056,035,Torreón,2.0,Elsa Hernández de las Fuentes; Villas Saltillo 400,Colonia; Fraccionamiento,Urbano,26.82,13.41,50.0
+27057,035,Torreón,2.0,Miguel de La Madrid; Residencial Santiago,Colonia; Fraccionamiento,Urbano,18.36,6.75,36.76
+27058,035,Torreón,13.0,Los Almendros; Los Almendros II; Valle de los Almendros; Desarrollo Ciudad Nazas San Antonio; Puerta de Hierro; Lomas de las Etnias; San Antonio de los Bravos; Quintas San Antonio; Rincón San Salvador; Residencial las Etnias; Jardines las Etnias; Los Portones; Las Lomas,Colonia; Ejido; Equipamiento; Fraccionamiento,Urbano,264.33,119.07,45.05
+27059,035,Torreón,1.0,Fidel Velázquez,Fraccionamiento,Urbano,34.29,5.22,15.22
+27060,035,Torreón,2.0,San Marcos; Nuevo Torreón,Colonia,Urbano,93.33,34.56,37.03
+27073,035,Torreón,6.0,Toledo; Rincón Santa Fe; Las Canteras; La Joya; Loma Real; Noria Cuatro (La Joya),Ejido; Fraccionamiento,Rural; Urbano,285.93,157.5,55.08
+27080,035,Torreón,2.0,Gustavo Díaz Ordaz; Felipe Ángeles,Colonia,Urbano,25.11,6.3,25.09
+27083,035,Torreón,9.0,Rincón de las Nóas; Valles del Nazas; Residencial del Nazas; José de las Fuentes; Quintas Laguna; Ampliación Valles del Nazas; Ciudad Nazas Polígono 27; Ciudad Nazas Polígono 30; Joyas del Oriente,Colonia; Fraccionamiento,Urbano,112.5,24.12,21.44
+27084,035,Torreón,2.0,Las Arboledas; Residencial el Secreto,Fraccionamiento,Urbano,80.1,24.03,30.0
+27085,035,Torreón,8.0,Villa California; Provenza Residencial; Residencial las Torres; San Felipe; Nueva Villas California; Horizonte; FOVISSSTE Nueva California; INFONAVIT Nueva California,Colonia; Fraccionamiento,Urbano,244.89,99.0,40.43
+27086,035,Torreón,17.0,Las Aves; Villas de la Joya; Villas de San Ángel III; Los Ciruelos; Las Puertas del Desierto; Privadas de Allende; Altaria; Kalia Residencial; Residencial Sonterra; Oscar Flores Tapia; Ex Hacienda la Joya; Jardines de la Joya; Ampliación la Joya; San Diego; Villas de San Ángel; Villas Diamante; El Castaño,Colonia; Fraccionamiento,Urbano,192.15,79.92,41.59
+27087,035,Torreón,24.0,Quintas los Nogales; Veredas de la Joya; Rincón de la Joya; Villas del Sol; Quintas del Sol; Cerrada Laureles; Terra Bella; Viñedos de la Vega; Amistad; Sol de Oriente; Sol de Oriente III; Jardines Universidad; Joyas del Desierto; Viñedos de la Joya; Villas de la Huerta; Villas del Bosque; Joyas de Torreón; Villas Universidad Oriente; Villas Universidad; Recintos Villa Universidad; San Eduardo; Real del Sol I; Real del Sol II; Joyas del Bosque,Colonia; Fraccionamiento,Urbano,529.29,177.66,33.57
+27088,035,Torreón,3.0,Plan de San Luis; Residencial Portones Paraíso; Pequeña Zona Industrial,Fraccionamiento; Zona industrial,Urbano,84.24,29.25,34.72
+27089,035,Torreón,1.0,Nueva California,Colonia,Urbano,17.46,1.62,9.28
+27090,035,Torreón,3.0,Aquiles Serdán; Cerro de la Cruz; Martínez Adame,Colonia,Urbano,45.09,12.51,27.74
+27096,035,Torreón,1.0,Torreón Viejo,Colonia,Urbano,2.79,0.0,0.0
+27098,035,Torreón,1.0,20 de Noviembre,Colonia,Urbano,3.78,1.35,35.71
+27100,035,Torreón,6.0,Residencial Paraíso del Nazas; El Tajito; Granjas San Isidro; Nuevo San Isidro; San Isidro; Villa San Isidro,Colonia; Ejido; Fraccionamiento,Urbano,213.03,49.14,23.07
+27103,035,Torreón,2.0,Club de Golf los Azulejos; Jesús María Echavarría [Recreativo],Ejido; Fraccionamiento,Rural,327.06,142.38,43.53
+27104,035,Torreón,2.0,El Tajito; Palmas San Isidro,Colonia,Urbano,34.56,19.98,57.81
+27105,035,Torreón,14.0,La Vinícola Residencial; San Marino; El Cardenchal; Villa Frondoso; Residencial las Isabeles; Villa Florida; Las Villas; Santa Bárbara; Las Quintas; Residencial Frondoso; Cipreses; Villas Santorini; Quintas del Desierto; Country Frondoso,Colonia; Fraccionamiento,Urbano,472.95,130.77,27.65
+27106,035,Torreón,7.0,Hacienda San José; San Luciano; Hacienda del Rosario; Villas las Margaritas; Ricardo Flores Magón; Residencial Ibero; Villa Romana,Colonia; Fraccionamiento,Urbano,250.65,90.09,35.94
+27107,035,Torreón,7.0,Almeras; La Rúa Residencial; El Campanario; El Ranchito; La Muralla; Las Moras; Marsella,Ejido; Fraccionamiento,Rural; Urbano,361.98,118.71,32.79
+27108,035,Torreón,3.0,Las Acacias; La Unión; Rincón San Ángel,Ejido; Fraccionamiento,Urbano,216.99,63.72,29.37
+27110,035,Torreón,9.0,Residencial los Llanos; Prolongación los Nogales; INFONAVIT Alamedas; Jacarandas; Villa Jacarandas; Nueva Laguna Norte; Nueva Laguna Sur; Universidad; Paraíso del Nazas,Colonia; Fraccionamiento,Urbano,401.49,142.29,35.44
+27119,035,Torreón,1.0,El Roble,Colonia,Urbano,125.64,60.93,48.5
+27120,035,Torreón,4.0,Ampliación Los Nogales; Leandro Rovirosa Wade; Los Nogales; Leandro Rovirosa Wade,Colonia; Fraccionamiento,Urbano,74.34,40.95,55.08
+27130,035,Torreón,3.0,Las Margaritas; Ampliación Las Margaritas; Villa Jardín,Colonia,Urbano,64.35,10.53,16.36
+27140,035,Torreón,3.0,Los Ángeles; Nueva los Ángeles; FOVISSSTE Nueva los Ángeles,Colonia; Fraccionamiento,Urbano,94.32,20.07,21.28
+27148,035,Torreón,1.0,Ampliación los Ángeles,Colonia,Urbano,120.24,46.8,38.92
+27150,035,Torreón,2.0,Esparza; Nazario Ortiz Garza,Colonia,Urbano,10.98,0.27,2.46
+27159,035,Torreón,1.0,Eugenio Aguirre Benavides,Colonia,Urbano,19.98,4.23,21.17
+27160,035,Torreón,2.0,Francisco Villa Poniente; 28 de Abril,Colonia,Urbano,22.32,6.57,29.44
+27167,035,Torreón,1.0,Arenal,Colonia,Urbano,17.55,7.83,44.62
+27168,035,Torreón,1.0,Cuauhtémoc,Colonia,Urbano,4.5,2.97,66.0
+27170,035,Torreón,2.0,Ana; Moderna,Colonia,Urbano,45.72,22.23,48.62
+27180,035,Torreón,1.0,Nueva Rosita,Colonia,Urbano,12.96,5.85,45.14
+27190,035,Torreón,1.0,Maclovio Herrera,Colonia,Urbano,8.19,2.16,26.37
+27199,035,Torreón,1.0,Plan de Ayala,Colonia,Urbano,21.24,12.51,58.9
+27200,035,Torreón,1.0,Torreón Jardín,Colonia,Urbano,197.82,81.0,40.95
+27210,035,Torreón,2.0,Antigua Aceitera; Vencedora,Colonia,Urbano,30.24,6.75,22.32
+27217,035,Torreón,1.0,José López Portillo,Colonia,Urbano,2.07,0.81,39.13
+27220,035,Torreón,2.0,Luis Echeverría Álvarez; Nueva Aurora,Colonia,Urbano,186.66,75.51,40.45
+27228,035,Torreón,1.0,Jesús María del Bosque Rodríguez,Colonia,Urbano,22.5,6.57,29.2
+27229,035,Torreón,1.0,Monumental Madero,Colonia,Urbano,1.89,1.62,85.71
+27230,035,Torreón,2.0,Lucio Blanco; Miguel Alemán,Colonia,Urbano,26.82,11.52,42.95
+27240,035,Torreón,3.0,Ferrocarrilera; Jardines de California; Bugambilias,Colonia,Urbano,38.7,9.72,25.12
+27250,035,Torreón,3.0,Residencial Campestre la Rosita; Palmas la Rosita; Villas la Rosita,Colonia; Fraccionamiento,Urbano,261.0,82.44,31.59
+27258,035,Torreón,3.0,Ampliación la Rosita; Roma; Residencial Saulo,Fraccionamiento,Urbano,102.24,37.98,37.15
+27260,035,Torreón,3.0,Los Portales; Los Ángeles Residencial; Ex Hacienda Antigua los Ángeles,Colonia; Fraccionamiento,Urbano,50.04,6.39,12.77
+27265,035,Torreón,2.0,Ex Hacienda los Ángeles; Casa Blanca,Fraccionamiento,Urbano,13.05,2.16,16.55
+27266,035,Torreón,2.0,Residencial la Rosa; Villas Residenciales,Colonia; Fraccionamiento,Urbano,11.25,3.42,30.4
+27267,035,Torreón,4.0,Rincón la Rosita; FOVISSSTE la Rosita; Quinta Isabella; Rincón Aurora,Fraccionamiento,Urbano,25.83,11.07,42.86
+27268,035,Torreón,2.0,Torreón Residencial; Florida Blanca,Colonia; Fraccionamiento,Urbano,68.31,23.85,34.91
+27269,035,Torreón,1.0,Ampliación FOVISSSTE la Rosita,Unidad habitacional,Urbano,5.31,1.26,23.73
+27270,035,Torreón,15.0,VYNMSA Torreón Industrial Park; División del Norte; Las Flores Cooperativa Habitacional; PROVITEC; Lucio Cabañas; Villas del Valle; San José; Britania; Nueva Corona; Plaza Jumbo; Rincón del Valle; Santa Bárbara; Residencial del Valle; Jesús García Corona; Ex Hacienda la Merced,Colonia; Fraccionamiento; Zona comercial; Zona industrial,Urbano,207.72,108.81,52.38
+27272,035,Torreón,9.0,Rincón de la Hacienda; Villas de la Hacienda; Santa Fe; Sección 38; Residencial las Misiones; La Orquídea; Parque Industrial Oriente; Parque Industrial Lajat; Residencial Tecnológico,Colonia; Fraccionamiento; Zona industrial,Urbano,207.27,95.76,46.2
+27273,035,Torreón,1.0,Lomas del Campestre,Colonia,Urbano,1.89,0.0,0.0
+27274,035,Torreón,4.0,Montebello; Lindavista; Residencial del Norte; Cerrada Esmeralda Montebello,Fraccionamiento,Urbano,247.59,104.13,42.06
+27275,035,Torreón,3.0,El Águila; Campo Militar la Joya; Los Sauces,Colonia; Ejido; Zona militar,Urbano,329.04,123.75,37.61
+27276,035,Torreón,5.0,Carmen Romano; La Hacienda Oriente; La Merced; La Merced II; Residencial la Hacienda,Colonia,Urbano,99.99,42.3,42.3
+27277,035,Torreón,27.0,Campiñas Romanas; Perla del Oriente; Moretto; Cerrada California; Arezzo; Parajes del Bosque; Residencial del Bosque; Dunas del Oriente; Valle Oriente; Monte Real; Campo Nuevo de Zaragoza; Cerrada las Flores II; Los Periodistas; Latinoamericano; Zaragoza Norte; La Rosita; Villas de las Perlas; Condominios Punta Diamante; Ex Hacienda la Perla; Nueva Provincia; Perla del Mar del Norte; Villas Zaragoza; Zaragoza; Hacienda Santa María; Rincón del Bosque; Los Agaves; Quintas la Perla,Colonia; Ejido; Fraccionamiento,Urbano,829.8,243.27,29.32
+27278,035,Torreón,1.0,Parque Industrial las Américas,Zona industrial,Urbano,61.47,25.47,41.43
+27279,035,Torreón,1.0,Luis Horacio Salinas,Colonia,Urbano,40.05,17.73,44.27
+27280,035,Torreón,1.0,Eduardo Guerra,Colonia,Urbano,120.51,31.23,25.91
+27287,035,Torreón,1.0,Narciso Mendoza,Colonia,Urbano,40.05,9.45,23.6
+27289,035,Torreón,1.0,Hogares Ferrocarrileros,Colonia,Urbano,7.83,3.24,41.38
+27290,035,Torreón,4.0,Impulso Comunal; Fuentes del Sur; Ampliación Fuentes del Sur; La Fuente,Colonia,Urbano,135.9,55.53,40.86
+27293,035,Torreón,6.0,Los Monasterios; Eduardo Olmos; Ejido la Perla; La Perla; Los Arenales; Santa Sofía,Colonia; Ejido; Fraccionamiento,Rural; Urbano,226.53,7.56,3.34
+27294,035,Torreón,11.0,Prados del Oriente; Santa Elena; Santa Anita; Quinta la Merced; Rincón de la Merced; Emiliano Zapata; El Oasis; Residencial los Cedros; Rogelio Montemayor; María Mercado de López Sánchez; Mayrán,Colonia; Fraccionamiento,Urbano,394.29,70.65,17.92
+27296,035,Torreón,2.0,Las Julietas; Villas la Merced el Obispado,Colonia,Urbano,160.11,61.47,38.39
+27297,035,Torreón,12.0,El Pensador; Rinconada Zaragoza; Rosario Villanueva; Valle la Rosita; Industrial Mieleras; Nueva Merced; El Arenal; Parque Industrial Ferropuerto; José Luz Torres; Zaragoza Sur; Cuca Orona; Luis Donaldo Colosio,Colonia; Zona industrial,Urbano,1366.65,109.89,8.04
+27298,035,Torreón,1.0,Valle Dorado,Colonia,Urbano,27.18,14.22,52.32
+27299,035,Torreón,2.0,Bellavista; 5 de Febrero,Colonia,Urbano,27.81,1.98,7.12
+27300,035,Torreón,2.0,Victoria; Libertad,Colonia,Urbano,83.34,8.64,10.37
+27309,035,Torreón,1.0,Vista Hermosa,Colonia,Urbano,44.82,9.63,21.49
+27310,035,Torreón,1.0,Miguel Hidalgo,Colonia,Urbano,7.02,3.78,53.85
+27320,035,Torreón,2.0,La Constancia; Durangueña,Colonia,Urbano,19.53,1.8,9.22
+27329,,,,,,,1.98,0.09,4.55
+27330,035,Torreón,4.0,Independencia; Jacobo Meyer; Guadalupe; Caleras Solares,Colonia,Urbano,4.86,0.54,11.11
+27338,,,,,,,5.58,0.81,14.52
+27340,035,Torreón,1.0,San Joaquín,Colonia,Urbano,48.33,10.35,21.42
+27349,035,Torreón,1.0,San Carlos,Colonia,Urbano,10.17,7.29,71.68
+27350,035,Torreón,3.0,Compresora; La Fe; Torreón y Anexas,Colonia,Urbano,59.31,0.72,1.21
+27357,035,Torreón,1.0,Nuevo México,Colonia,Urbano,3.51,0.0,0.0
+27360,035,Torreón,5.0,José Ramírez Mijares; Morelos; Primera Rinconada de la Unión; Segunda Rinconada de la Unión; Buenos Aires,Colonia,Urbano,199.35,0.0,0.0
+27364,035,Torreón,1.0,Camilo Torres,Colonia,Urbano,133.74,0.0,0.0
+27370,035,Torreón,3.0,Metalúrgica; Primero de Mayo; Zacatecas,Colonia,Urbano,105.21,1.8,1.71
+27376,035,Torreón,3.0,Francisco I Madero; Diana María Galindo; Nueva Creación,Colonia,Urbano,50.31,0.0,0.0
+27377,035,Torreón,1.0,Justo Sierra,Colonia,Urbano,96.39,0.0,0.0
+27380,035,Torreón,3.0,Braulio Fernández Aguirre; Vicente Guerrero; Caleras de la Laguna,Colonia,Urbano,159.66,27.99,17.53
+27390,035,Torreón,3.0,Las Luisas; Lázaro Cárdenas; Las Brisas,Colonia,Urbano,149.58,40.68,27.2
+27397,035,Torreón,2.0,La Dalia; La Dalia Oriente,Fraccionamiento,Urbano,66.87,25.2,37.69
+27399,035,Torreón,1.0,Santiago Ramírez,Colonia,Urbano,129.06,18.63,14.44
+27400,035,Torreón,3.0,San Agustín; Santa Fe; San Armando,Ejido; Fraccionamiento,Rural; Urbano,850.95,253.26,29.76
+27404,,,,,,,217.71,62.46,28.69
+27405,035,Torreón,3.0,Cruz Colunga; La Barranca; Noria la Cinco la Paz,Ejido,Rural,140.31,43.92,31.3
+27406,035,Torreón,7.0,Rincón del Marqués; La Marquesa; Parajes de Santa Fe; Rincón de Santa Fe; Rincón del Marqués Etapa V; Ciudad de los Niños; Santa Fe,Ejido; Fraccionamiento,Rural; Urbano,525.78,241.74,45.98
+27407,035,Torreón,6.0,Amapolas; Amapolas Uno; El Rosario (El Clavel); El Cariño (Patricio González Olguín); Santa Fe; Sector Doce A Santa Fe,Ejido; Granja,Rural,423.99,128.16,30.23
+27410,035,Torreón,3.0,La Partida; Anna; Kilómetro Doce (Sector Uno),Ejido; Fraccionamiento; Rancho,Rural; Urbano,288.72,111.96,38.78
+27413,035,Torreón,4.0,El Pacífico; El Cuatro; El Doce; El Estanque,Ejido,Rural,987.57,511.56,51.8
+27414,035,Torreón,4.0,La Palma; Diez de Abril (El Queso); La Noria del Perú; Monte Alegre,Colonia; Ejido,Rural,645.75,182.07,28.2
+27415,035,Torreón,9.0,El Perú; El Perú; Ricardo Flores Magón; Providencia; Braulio Fernández Aguirre (Providencia); Diana; Lagos; La Cuchilla; Nueva la Paz,Ejido; Fraccionamiento,Rural; Urbano,1155.6,369.18,31.95
+27416,035,Torreón,3.0,Paso del Águila; El Cercado (El Perico); Montolleras,Ejido,Rural,102.87,40.77,39.63
+27420,035,Torreón,3.0,Albia; Villas del Renacimiento; Albia,Ejido; Fraccionamiento; Granja,Rural,458.28,148.77,32.46
+27422,035,Torreón,2.0,Sendas del Bosque; La Concha,Ejido; Fraccionamiento,Urbano,198.72,55.98,28.17
+27423,035,Torreón,2.0,El Duraznito (El Ranchito); La Polka (Albia Sector Tres),Ejido,Rural,355.68,130.05,36.56
+27425,035,Torreón,3.0,La Cúpula; Quinta San Nicolás [Club Hípico]; Taller los Azulejos,Ejido,Rural,170.55,49.95,29.29
+27426,035,Torreón,4.0,La Conchita Roja; Antonio Noriega; El Chaparral; Noria Sector Dieciocho la Concha (Noria Uno),Ejido,Rural,276.12,95.4,34.55
+27430,035,Torreón,6.0,Rancho Alegre; Antonio Guerrero; El Águila; Residencial Rancho Alegre; La Noria (La Rosita); Sin Cabeza,Ejido; Fraccionamiento,Rural,611.46,167.85,27.45
+27433,035,Torreón,8.0,Campo Sagrado (Los Álvarez) [Establo]; El Encino; Helguera; Enrique Murey García; Dos Hermanos; Mieleras; La Sagra; San Esteban,Ejido,Rural,555.93,154.26,27.75
+27434,035,Torreón,6.0,Nuevo Mieleras (La Tres); Carroceras; El Mostrenco (Euskal); La Fortuna; Mieleras [Aeropuerto]; San Luis,Ejido,Rural,990.54,27.63,2.79
+27435,035,Torreón,5.0,Ampuero (La Arenosa); Nueva Unión (San Alberto); Quince de Mayo (Las Magdalenas); Santa Gema; Torreón [Club de Caza y Tiro],Ejido,Rural,3468.24,58.77,1.69
+27437,,,,,,,847.26,0.36,0.04
+27438,035,Torreón,20.0,Jimulco; Juan Eugenio; La Flor de Jimulco; Barreal de Guadalupe; La Nueva Colonia (Peralta); La Trinidad; Jalisco; Ávila Camacho (El Coronel); Doce de Diciembre; Juan Eugenio Cinco (Cuba); Juan Eugenio Cinco (Noria Nueva York); Juan Eugenio Número Dos; Juan Eugenio Número Uno; La Colonia; La Presa de la Flor; Noria de la Sociedad; Noria de la Trinidad; Noria del Uno; El Tejón; Santa María,Ejido; Ranchería,Rural,96448.5,3018.96,3.13
+27440,017,Matamoros,2.0,Matamoros Centro; Ejido San Miguel,Colonia,Urbano,65.7,23.31,35.48
+27442,017,Matamoros,16.0,Baltazar Agüero; Felipe Zarate; Eulalio Gutiérrez Treviño; Francisco I Madero; Ignacio Zaragoza; José López Portillo; Miguel Hidalgo; Obrera; Enrique Martínez y Martínez; Monte Calvario; Nogal; Zaragoza; La Garcita; Portal del Sol; Jesús Ríos Rueda II; Rincón del Valle,Colonia; Fraccionamiento; Ranchería,Rural; Urbano,978.93,306.09,31.27
+27443,017,Matamoros,11.0,Luis Donaldo Colosio; Gilberto Ordaz Rocha; Niños Héroes; Benito Juárez; Galeme; Jacinto Argumedo; José Ayup Tedy; Lázaro Cárdenas; Ampliación José Santos Valdéz; Ejidal y Deportiva; Rosa Rodríguez de Ordaz,Colonia,Urbano,540.18,198.45,36.74
+27444,017,Matamoros,8.0,Carolinas; Francisco Villa; José T Luna; 29 de Junio; Jardines de Oriente; José Santos Valdéz; Las Nogaleras; Las Carolinas,Colonia; Fraccionamiento,Urbano,139.86,64.35,46.01
+27445,017,Matamoros,4.0,Emiliano Zapata; Manuel Muñoz Olivares; Mariano Matamoros; Oscar González,Colonia,Urbano,35.82,13.95,38.94
+27446,017,Matamoros,8.0,Carlos Salinas de Gortari; Manuel Muñoz; Ejidal; Hortalizas; Jesús Ríos Rueda I; Rosalinda Ramírez Esquivel; Sector Tres Ejidal; Valle Hermoso,Colonia; Fraccionamiento,Urbano,142.83,67.5,47.26
+27447,017,Matamoros,5.0,Andalucía; Año de Juárez; El Chalet; Ferrocarril; Las Fuentes,Colonia,Urbano,42.12,21.33,50.64
+27448,017,Matamoros,7.0,Ladrillera; Aureliano Barajas; Maravillas; Santa Mónica; Vega de Marrufo; Residencial Punta Laguna; Villas Santa Cecilia,Colonia; Fraccionamiento,Urbano,218.79,50.13,22.91
+27449,017,Matamoros,8.0,21 de Marzo; Nuevo Matamoros; Jesús Aguilera Luna; Ejido Santo Tomás; Independencia; Matamoros; Residencial Lumbalca; Rancho Grande,Colonia; Fraccionamiento; Ranchería,Rural; Urbano,1639.44,707.67,43.17
+27450,017,Matamoros,3.0,El Fénix; San Antonio del Coyote; La Noria Tres,Colonia; Ejido; Rancho,Rural; Urbano,924.84,330.66,35.75
+27452,017,Matamoros,3.0,Guadalupe Victoria; El Tejabán; Guadalupe [Establo],Ejido; Ranchería,Rural,1220.85,525.06,43.01
+27453,017,Matamoros,3.0,Los Ángeles; La Luz; La Libertad,Ejido,Rural,3681.45,872.1,23.69
+27454,017,Matamoros,8.0,Noria Número Dos del Ejido Buen Abrigo (La Selva); Granada; Solima; Atalaya; Corona; El Coyote; El Milagro de Fresneo; Granada Noria Setecientos Sesenta y Siete,Ejido; Ranchería; Rancho,Rural,6442.29,2905.38,45.1
+27455,017,Matamoros,1.0,El Cambio,Ejido,Urbano,422.19,137.97,32.68
+27456,017,Matamoros,11.0,Maravillas; Monte Alegre; Residencial 21; Montolleras; Gracielas A; La Gavia; Las Palmas; Maravillas [Establo]; Nidia Edith; Otto el Cambio; Rancho de Afuera,Colonia; Ejido; Fraccionamiento; Ranchería,Rural,2314.98,915.84,39.56
+27457,017,Matamoros,12.0,Noria Santa Ana del Pilar Sector Dos; Entrada al Cuije; Purísima; Santa Ana del Pilar; El Cuije; Escuadrón Doscientos Uno; Hormiguero; Albia; Aldali (La Aurora); El Fuerte; San Gerardo; Santa Anita,Colonia; Ejido; Granja; Ranchería; Rancho,Rural,2753.73,1054.44,38.29
+27458,017,Matamoros,4.0,Compuertas; Veinte de Noviembre; Noria de Compuertas (El Ranchito); El Pilar (Vigo),Ejido; Ranchería,Rural,1127.34,425.07,37.71
+27459,017,Matamoros,1.0,El Pilar,Ejido,Rural,132.48,47.16,35.6
+27460,017,Matamoros,11.0,Noria Número Tres Ejido San Miguel; Cerrada Girasoles; El Consuelo; La Esperanza; Andalucía; El Carmen; El Consuelo [Establo]; Breka (Sector Cuatro Andalucía); El Loco; El Loco; El Parreño,Ejido; Fraccionamiento; Ranchería; Rancho,Rural,2985.39,1353.6,45.34
+27462,,,,,,,11559.06,1323.54,11.45
+27463,017,Matamoros,5.0,Solís; Vicente Guerrero; Corona; Vizcaya; Benito Juárez,Ejido,Rural,4484.88,2816.28,62.79
+27464,017,Matamoros,4.0,El Cariño Veinte; Ignacio Zaragoza (La Crisis); La Azufrera; La Niña,Ejido; Ranchería,Rural,5008.68,1473.75,29.42
+27465,017,Matamoros,7.0,La Escondida; El Parreño; Las Margaritas; Los Alfredos Dos; Morelos Dos (Bilbao); Nueva Soledad; Veintiuno de Marzo (La Reforma),Ejido; Ranchería,Rural,4432.77,2002.86,45.18
+27466,017,Matamoros,10.0,Benavides (Morelos Uno); Báscula la Sandillita; Campo Espiguero del Cuate; Las Palmas; Las Carolinas; El Cinco (Mariano Matamoros); Baracaldo; La Fortuna; La Luz; Torreón (Los Alcohólicos),Colonia; Ejido; Ranchería,Rural,2551.32,941.4,36.9
+27467,017,Matamoros,7.0,La Flor de Mayo y la Barca; Filipinas (Lampacitos); Irlanda; Mapulas; San Felipe Aguanaval; San José de los Emilianos; San Pablo Guelatao,Ejido; Ranchería,Rural,5780.34,1495.8,25.88
+27468,017,Matamoros,2.0,Hidalgo; Entronque Congregación Hidalgo,Colonia; Ranchería,Rural; Urbano,1952.73,732.15,37.49
+27470,017,Matamoros,5.0,Santo Niño Aguanaval; Manantial; El Dólar; Fresno del Sur (El Fresno); San Julián,Ejido; Ranchería,Rural,1997.73,232.38,11.63
+27473,017,Matamoros,6.0,Hacienda San Miguel; Valle de San Miguel; Veredas de San Miguel; El Olivo; Hacienda los Olivos; La Garcita,Ejido; Fraccionamiento; Granja,Rural,1607.04,368.28,22.92
+27474,017,Matamoros,4.0,Petronilas; San Francisco Aguanaval; Unión del Barreal; San Antonio del Alto,Ejido,Rural,3541.59,1022.31,28.87
+27475,017,Matamoros,5.0,Bozanes; El Bastan; La Grulla; Redención Agraria; Santa Brígida,Ejido; Ranchería,Rural,2667.51,983.88,36.88
+27476,017,Matamoros,8.0,El Sacrificio; El Refugio; Asturias; Congregación Sacrificio (El Dólar); Corea; El Consuelo; Las Enramadas; San Isidro,Ejido; Ranchería,Rural,2641.32,897.84,33.99
+27477,017,Matamoros,8.0,Tierra Blanca; Noacan; La Batalla; La Pola; Las Palomas; Noacan (No que No); Nuevo Mieleras (La Tres); Santa Cecilia,Ejido; Ranchería,Rural,2916.27,415.17,14.24
+27478,017,Matamoros,5.0,Parque Industrial Amistad Laguna; Doña Margarita (Monclova) [Establo]; El Carmen; El Pacífico; Monte Carlo,Ejido; Ranchería; Zona industrial,Rural,2864.34,267.12,9.33
+27480,036,Viesca,9.0,Paso del Águila; El Pueblito; El Tinaco; San Isidro; Viesca Centro; La Tapatía; Monterrey; La Ermita; Oscar Flores Tapia,Barrio; Colonia,Urbano,287.01,230.94,80.46
+27483,,,,,,,11345.85,457.47,4.03
+27484,036,Viesca,1.0,Flor de Mayo,Ejido,Rural,7879.41,642.96,8.16
+27485,036,Viesca,3.0,Las Margaritas (Casco); Venustiano Carranza (Hacienda de Hornos); Villa de Bilbao,Ejido,Rural,44286.3,32494.05,73.37
+27486,036,Viesca,3.0,Boquilla de las Perlas; San Isidro; Las Margaritas,Ejido; Ranchería,Rural,7793.37,851.49,10.93
+27487,036,Viesca,2.0,Emiliano Zapata; Saucillo,Ejido,Rural,48157.29,16199.91,33.64
+27488,036,Viesca,9.0,Poanas Margaritas (Margaritas Dos); La Fe; Tierra y Libertad; Buenavista; Gabino Vázquez (San Luis); Nuevo Margaritas; Nueva Reynosa; San Juan de Villanueva (Villanueva); San Manuel,Ejido; Pueblo,Rural,20565.45,5717.79,27.8
+27489,036,Viesca,17.0,La Rosita; Santa Cruz; Santa María Uno; Alto del Palomillo; Lázaro Cárdenas; La Noria (El Control); Juan Antonio del Sur (Sector Gilita Ocho); La Siete (Laguna Seca); Gilita; Gregorio García (El Taconazo); Ignacio Zaragoza; La Ventana; Mieleras; Río Escondido; Rosita Cuatro A (Noria los Valero); Tejabán de la Rosita; Tejabán del Esfuerzo (El Esfuerzo),Ejido; Rancho,Rural,33298.92,8232.39,24.72
+27490,036,Viesca,1.0,San José del Aguaje,Ejido,Rural,22979.16,5788.8,25.19
+27493,,,,,,,47524.23,800.64,1.68
+27494,036,Viesca,3.0,Cinco de Mayo; La Fe; Bajío de Ahuichila,Ejido; Ranchería,Rural,58710.78,1011.6,1.72
+27495,,,,,,,43894.08,11397.15,25.97
+27496,,,,,,,20638.35,2766.96,13.41
+27497,,,,,,,25457.67,4471.56,17.56
+27498,036,Viesca,4.0,La Presa de Yenti; La Mancha; Darías; Tanque Aguilereño (El Tanque),Ejido,Rural,25632.0,3332.34,13.0
+27499,036,Viesca,1.0,Punta de Santo Domingo,Ejido,Rural,17279.64,1932.93,11.19
+27500,023,Ocampo,1.0,Ocampo,Pueblo,Urbano,357.12,90.72,25.4
+27502,023,Ocampo,7.0,Altamar; Guadalupe; San Miguel (El Papalote); La Vinata; Peñalba; San Isidro; El Barrón,Rancho,Rural,77009.76,6091.83,7.91
+27505,023,Ocampo,4.0,San Antonio de la Tinaja; La Bolsa; La Trinidad; Los Corrales,Rancho,Rural,43625.07,4118.13,9.44
+27507,023,Ocampo,4.0,El Mimbre; Santa Rosa; Santo Niño; Nuevo Reforma,Ejido; Rancho,Rural,30673.71,3132.27,10.21
+27508,023,Ocampo,7.0,Agua Verde; Pedro Prieto; El Rescalco (Las Cuatas); Las Marías; Los Portales; Las Morenas; Los Laureles,Ejido; Rancho,Rural,89678.79,12229.29,13.64
+27510,023,Ocampo,6.0,Jaboncillos (Jaboncillos Chico); Los Álamos; Taraíses; Entronque San Vicente; El Mensajero; La Unión y el Olán,Ejido; Rancho,Rural,53314.74,3608.37,6.77
+27511,023,Ocampo,2.0,La Salada; San Vicente y Zacatonal,Ejido; Rancho,Rural,33704.46,1473.48,4.37
+27514,023,Ocampo,3.0,La Agüita; Las Norias; San Miguel,Ejido; Rancho,Rural,28241.37,4189.41,14.83
+27515,023,Ocampo,8.0,Buena Vista; El Veinte; El Jardín; Santa Anita; Agua del Caballo (La Pila); Agua de los Frijoles; Las Lupes; Jaboncillos (Jaboncillos Grande),Ranchería; Rancho,Rural,54103.95,4574.7,8.46
+27516,023,Ocampo,1.0,Piedritas,Ejido,Rural,59844.87,2518.38,4.21
+27517,023,Ocampo,10.0,Cuesta de Roque; La Parcela; El Pino; El Chupadero Blanco; El Revolcadero; Miguel Magallanes; La Boquillita (Los Hinojo); Álamos de Márquez; La Salada (La Salada Grande); Santa Fe del Pino (La Morita),Ejido; Ranchería; Rancho,Rural,140836.05,4829.58,3.43
+27518,023,Ocampo,5.0,Boquillas del Carmen; Los Llanos; Ojo Caliente; El Ranchito; Boquillas del Carmen (Norias),Barrio; Ejido; Rancho,Rural,26336.7,1306.62,4.96
+27520,023,Ocampo,3.0,San Ildefonso (El Caballo); Soledad; Acebuches,Ejido; Rancho,Rural,89502.12,5410.26,6.04
+27521,023,Ocampo,3.0,Cerritos; Juan de la Cruz Borrego; El Guaje,Ejido; Rancho,Rural,66095.64,15306.93,23.16
+27522,023,Ocampo,1.0,Las Burras,Rancho,Rural,70368.75,9543.96,13.56
+27523,023,Ocampo,3.0,Las Margaritas; Media Luna; San Guillermo Uno,Ejido; Rancho,Rural,78569.82,7239.96,9.21
+27524,023,Ocampo,4.0,El Bajío; El Granizo (Santa María de los Ángeles); San Enrique (El Papalote); El Granizo,Granja; Rancho,Rural,40135.77,12503.97,31.15
+27525,023,Ocampo,5.0,La Sabina; San Enrique (El Kelly); La Esmeralda; Fátima; Aries,Rancho; Zona industrial,Rural,31144.32,3055.77,9.81
+27526,023,Ocampo,6.0,Peña Blanca; Noche Buena; El Sauz; El Girasol; La Gloria; La Rosita,Ejido; Ranchería; Rancho,Rural,102120.84,6799.23,6.66
+27527,023,Ocampo,4.0,Chapala; El Centenario (Buenavista); Nueva Italia (La Reyna); Las Eutimias,Ejido; Rancho,Rural,49764.15,5351.94,10.75
+27528,023,Ocampo,2.0,Morteros; Santa Salomé,Rancho,Rural,44964.18,3452.4,7.68
+27529,023,Ocampo,4.0,El Polko; El Rincón; El Seco; El Milagro (El Polko),Ejido; Rancho,Rural,42517.62,5327.37,12.53
+27530,023,Ocampo,3.0,Ventanas; Charcos de Figueroa (Falcón); El Socorro,Ejido; Rancho,Rural,65258.28,13851.72,21.23
+27531,023,Ocampo,5.0,La Boquilla (El Cascajo); La Pista; La Rueda; Santa Teresa; La Encantada (La Prieta),Ejido; Rancho,Rural,139562.28,31338.63,22.45
+27532,023,Ocampo,3.0,La Fortuna (Fortuna de Arocha); La Presa de María Rebeca; Las Pulgas,Rancho,Rural,65963.52,21123.18,32.02
+27533,023,Ocampo,5.0,Santa Fe; Agua Chica; San Antonio de los Álamos; El Mirador; El Cenzontle (El Chonte),Ejido; Rancho,Rural,161585.73,11014.65,6.82
+27534,023,Ocampo,3.0,Claveinas; Nuevo Peñalba (El Águila); Norias del Caballo,Ejido; Rancho,Rural,70256.43,8770.5,12.48
+27535,023,Ocampo,4.0,Nuevo Gabino Vázquez; El Rayo; Santa Elena Uno (Santa Elena); Santa Elena Dos (San Josecito),Ejido; Rancho,Rural,114440.22,56799.9,49.63
+27536,023,Ocampo,2.0,San Lorenzo (El Revés); La Mora,Ranchería; Rancho,Rural,80525.79,7304.67,9.07
+27537,023,Ocampo,1.0,El Alicante,Ejido,Rural,62461.44,4085.19,6.54
+27540,023,Ocampo,5.0,Los Americanos; Laguna el Triguillo (Los Garay); Vicente Guerrero; Palitos Blancos (La Mena); El Oro [Estación],Paraje; Rancho,Rural,51574.14,28632.78,55.52
+27543,023,Ocampo,9.0,Palmira; La Marsella; Vicente Suárez (Jericó); Puertecitos; El Bandido; El Fuste; Villanueva (Macheros); La Bayoneta; Las Ánimas,Ejido; Rancho,Rural,140308.92,24449.31,17.43
+27544,023,Ocampo,5.0,Las Flores; General Gregorio A García (El Socorro); La Leona; El Albur; El Espejo,Ejido; Rancho,Rural,92311.38,49011.12,53.09
+27545,023,Ocampo,11.0,Chula Vista; Laguna del Rey (Químicas del Rey); Industrial; INFONAVIT Perla del Desierto; La Esperanza; Progreso; Guadalupe del Rey; El Porvenir (El Cuatro); León Cerda (La Rinconada); La Piedra; Salinas del Rey Norte (Salinas del Rey),Colonia; Ejido; Pueblo; Ranchería; Rancho,Rural; Urbano,47071.35,25118.37,53.36
+27546,023,Ocampo,7.0,La Palma; Magueyal; La Curva; La Víbora; Matrimonio; Laguna de la Leche (La Pompa); Santa María,Rancho,Rural,135333.36,45040.5,33.28
+27547,023,Ocampo,5.0,Cañón de Rosenda; Fernando Llamas; Charretera; Cerro de la Madera; La Cruz,Ranchería; Rancho,Rural,61097.67,1762.2,2.88
+27548,023,Ocampo,5.0,Palos Blancos (La Pasta); San Pedro; El Trozado; Casa Blanca (El Gato); La Puerta,Rancho,Rural,49246.11,1917.27,3.89
+27550,021,Nadadores,6.0,Villa de Bucareli (La Villita); Campestre la Victoria; Deportiva; La Nogalera; Nadadores Centro; Benito Juárez,Colonia,Urbano,1837.98,403.56,21.96
+27560,021,Nadadores,1.0,Estación San José del Águila,Paraje,Rural,3472.02,878.4,25.3
+27563,,,,,,,3586.68,254.07,7.08
+27564,,,,,,,4109.31,556.92,13.55
+27565,021,Nadadores,1.0,Nuevo Poblado de Nadadores (El Huizachal),Ejido,Rural,4340.43,823.32,18.97
+27570,021,Nadadores,1.0,Las Flores (Estación Celemania),Paraje,Rural,2206.62,275.04,12.46
+27573,,,,,,,839.34,273.15,32.54
+27574,,,,,,,1284.03,265.05,20.64
+27575,021,Nadadores,1.0,Villa de Nadadores,Ejido,Rural,3895.47,816.03,20.95
+27579,021,Nadadores,1.0,San Isidro (El Coyote),Ranchería,Rural,2760.21,544.23,19.72
+27580,021,Nadadores,1.0,El Gato,Ejido,Rural,1988.73,447.48,22.5
+27583,,,,,,,9233.91,313.74,3.4
+27584,,,,,,,9342.45,747.27,8.0
+27585,,,,,,,10815.3,675.81,6.25
+27586,021,Nadadores,2.0,Santiago y Paso de la Morita; Alfredo V Bonfil,Ejido,Rural,2307.15,414.27,17.96
+27587,021,Nadadores,1.0,Trincheras,Ejido,Rural,5980.14,497.97,8.33
+27588,021,Nadadores,1.0,Nuevo Poblado de Sardinas,Ejido,Rural,3114.72,898.74,28.85
+27600,034,Sierra Mojada,1.0,Sierra Mojada,Pueblo,Urbano,1066.5,106.38,9.97
+27601,034,Sierra Mojada,3.0,Licenciado Adolfo López Mateos (Jesús María); San Antonio (Los Duraznos); El Volcán (Los Muchachos),Ejido; Ranchería,Rural,24280.47,723.06,2.98
+27602,034,Sierra Mojada,2.0,Los Comanches; San Vicente,Ranchería; Rancho,Rural,16347.6,4009.5,24.53
+27603,034,Sierra Mojada,9.0,El Cariño (Santa Ana); El Espejo; La Gloria; Llanos Blancos; San Juan de Ramiro Aponte; Santa María; San Pedro; Tierra Blanca; Hércules,Ejido; Pueblo; Rancho,Urbano,42670.89,15146.91,35.5
+27604,034,Sierra Mojada,2.0,Santa Anita (La Parcela); La Alcanforada (La Mora),Ejido; Rancho,Rural,23045.49,5168.07,22.43
+27605,034,Sierra Mojada,2.0,La Esperanza; San José de Carranza,Ejido; Rancho,Rural,39211.92,1181.97,3.01
+27606,034,Sierra Mojada,3.0,La Boquilla; San Rafael; El Perdido,Rancho,Rural,28195.02,1772.28,6.29
+27607,034,Sierra Mojada,1.0,Cerros de Leija,Ranchería,Rural,23596.02,514.62,2.18
+27608,,,,,,,25992.18,1341.45,5.16
+27609,034,Sierra Mojada,1.0,El Palmo,Rancho,Rural,27607.68,631.89,2.29
+27610,034,Sierra Mojada,4.0,La Parreña; Leija; La Eta; La Esmeralda,Pueblo; Rancho,Rural,13429.89,617.04,4.59
+27611,034,Sierra Mojada,1.0,El Trozado,Rancho,Rural,15635.88,630.0,4.03
+27612,034,Sierra Mojada,3.0,El Oro Predio la Jarita; Laguna Colorada; San Fernando Uno,Ejido; Pueblo; Rancho,Rural,20747.34,1390.14,6.7
+27613,034,Sierra Mojada,12.0,Las Marías (La Florida); Nueva Era; San Bartolo; San Francisco (La Chanata); San Juan; Sección Sabaneta (Kilómetro Treinta y Cuatro); El Colorado; El Porvenir; El Refugio; Erasmo; San Marcos; San Salvador (Cerros Prietos),Ejido; Paraje; Rancho,Rural,60734.79,3365.55,5.54
+27614,034,Sierra Mojada,6.0,La Luz; La Rosita; La Victoria; Nuevos Horizontes (San Francisco); Sección San Fernando [Estación]; San Isidro de las Norias,Ejido; Paraje; Rancho,Rural,38542.5,7489.62,19.43
+27615,,,,,,,28260.72,10029.96,35.49
+27616,034,Sierra Mojada,4.0,Diana; El Pozo de San Isidro; Las Mariquitas; La Sabaneta (Tanque Cundo),Rancho,Rural,31673.52,24349.23,76.88
+27617,,,,,,,11091.06,2469.6,22.27
+27618,034,Sierra Mojada,3.0,Eliseo Gutiérrez; La Planchada; Peña Blanca,Rancho,Rural,13142.79,1149.93,8.75
+27619,,,,,,,11556.99,928.62,8.04
+27621,034,Sierra Mojada,3.0,Vicente Guerrero Uno (Las Lilas); Ganadera Constitución; Mohovano de las Lilas (Santa María),Ejido,Rural,72844.47,44796.69,61.5
+27622,034,Sierra Mojada,1.0,El Cinco,Ejido,Rural,51902.1,22953.33,44.22
+27623,034,Sierra Mojada,2.0,El Futuro; El Carmen,Ranchería; Rancho,Rural,33100.47,1717.65,5.19
+27624,034,Sierra Mojada,2.0,El Granjeno; San Juan de Astilleros,Ejido; Rancho,Rural,36094.05,13129.92,36.38
+27625,034,Sierra Mojada,3.0,Salina del Rey (Del Rey Sur); Salinas Santa Clara; Providencia,Ejido; Ranchería; Rancho,Rural,21368.52,21368.52,100.0
+27626,034,Sierra Mojada,1.0,San José de Madero,Ejido,Rural,26968.68,18708.39,69.37
+27627,034,Sierra Mojada,3.0,San Miguel; Guimbalete; La Falsa,Rancho,Rural,30957.57,4656.24,15.04
+27628,,,,,,,17281.62,2709.72,15.68
+27640,007,Cuatro Ciénegas,1.0,Cuatro Ciénegas de Carranza Centro,Colonia,Urbano,176.49,8.19,4.64
+27642,007,Cuatro Ciénegas,12.0,La Cuchilla; Maldonado; Palo Blanco; Pedregal; Siller; Francisco Villa; 1ro. de Mayo; Benito Juárez; Álamos; San José; 22 de Noviembre; San Antonio,Colonia; Fraccionamiento,Urbano,97.74,34.47,35.27
+27643,007,Cuatro Ciénegas,6.0,Chema Soto Díaz de León; Gabriel Villarreal Jordán; 26 de Marzo; Elsa Hernández de las Fuentes; Ramón Guevara; Las Magdalenas,Colonia; Fraccionamiento,Urbano,90.18,14.04,15.57
+27644,007,Cuatro Ciénegas,4.0,Campestre Rincón de la Sierra; La Bartoleña; Venustiano Carranza; Coronel Jesús Carranza,Colonia; Fraccionamiento,Urbano,42.66,0.0,0.0
+27645,007,Cuatro Ciénegas,1.0,El Oso,Ejido,Rural,41040.27,2466.36,6.01
+27646,007,Cuatro Ciénegas,1.0,La Victoria,Ejido,Rural,45514.08,3744.9,8.23
+27650,007,Cuatro Ciénegas,1.0,Estación San Juan de Boquillas (San Juan),Paraje,Rural,15995.52,2202.39,13.77
+27652,007,Cuatro Ciénegas,1.0,La Reforma (La Colonia),Ejido,Rural,55671.03,2412.45,4.33
+27654,007,Cuatro Ciénegas,1.0,San Vicente,Ejido,Rural,18567.0,2083.41,11.22
+27655,007,Cuatro Ciénegas,2.0,El Venado; La Vega,Ejido,Rural,24062.04,1694.25,7.04
+27656,007,Cuatro Ciénegas,1.0,Antiguos Mineros del Norte (Santa Tecla),Ejido,Rural,27960.39,1166.13,4.17
+27657,007,Cuatro Ciénegas,2.0,Emilio Bichara; Nuevo Atalaya (San Marcos),Colonia; Ejido,Rural,35634.69,3448.53,9.68
+27660,007,Cuatro Ciénegas,1.0,Gabino Vázquez (El Naranjo),Ejido,Rural,57081.24,21248.55,37.23
+27663,,,,,,,46683.18,3846.51,8.24
+27664,,,,,,,29930.31,998.01,3.33
+27665,,,,,,,97225.2,1344.15,1.38
+27666,,,,,,,45446.94,380.25,0.84
+27667,,,,,,,62825.4,30106.26,47.92
+27668,,,,,,,15228.45,170.73,1.12
+27680,007,Cuatro Ciénegas,2.0,Cuates de Abajo (Cerros Prietos); Tanque Nuevo (El Cinco),Ejido,Rural,49633.47,8209.44,16.54
+27682,007,Cuatro Ciénegas,1.0,Cuates de Australia,Ejido,Rural,66195.99,2446.2,3.7
+27683,,,,,,,29978.55,576.63,1.92
+27684,007,Cuatro Ciénegas,2.0,Estanque de León; Lucio Blanco (La Pelota),Ejido,Rural,64855.26,1110.24,1.71
+27689,007,Cuatro Ciénegas,1.0,Santa Teresa de Sofía,Ejido,Rural,92378.34,47738.97,51.68
+27690,007,Cuatro Ciénegas,1.0,Estanque de Palomas (Las Palomas),Ejido,Rural,41352.66,3529.89,8.54
+27693,,,,,,,34781.58,1281.96,3.69
+27694,,,,,,,24850.35,560.43,2.26
+27695,007,Cuatro Ciénegas,1.0,Estanque de Norias,Ejido,Rural,35527.41,2164.95,6.09
+27700,016,Lamadrid,4.0,El Paraíso; Manuel W González; Óscar Flores Tapia; Lamadrid,Barrio; Pueblo,Urbano,1384.92,417.51,30.15
+27704,016,Lamadrid,1.0,Polka (Estación Polka),Paraje,Rural,3063.78,568.89,18.57
+27705,,,,,,,332.46,72.0,21.66
+27706,,,,,,,4522.14,317.79,7.03
+27707,,,,,,,3932.28,85.95,2.19
+27720,016,Lamadrid,1.0,El Marqués de Aguayo (Los Ojos de Adriana),Ranchería,Rural,16887.42,363.69,2.15
+27736,,,,,,,9929.16,326.43,3.29
+27737,,,,,,,11646.81,123.21,1.06
+27739,016,Lamadrid,1.0,Potrero de Menchaca (Jaime García Sánchez),Ranchería,Rural,15172.11,704.52,4.64
+27750,029,Sacramento,3.0,Siete de Abril; Las Margaritas; Sacramento,Colonia; Pueblo,Urbano,249.21,85.59,34.34
+27753,,,,,,,610.47,159.12,26.07
+27754,,,,,,,685.8,287.37,41.9
+27755,029,Sacramento,1.0,San Felipe,Rancho,Rural,639.81,172.98,27.04
+27756,,,,,,,396.99,98.64,24.85
+27757,,,,,,,298.26,95.85,32.14
+27758,029,Sacramento,1.0,El Chamizal,Ranchería,Rural,448.02,156.6,34.95
+27759,,,,,,,1722.78,521.01,30.24
+27760,,,,,,,1560.87,187.11,11.99
+27763,,,,,,,5236.02,51.84,0.99
+27764,,,,,,,2120.67,0.0,0.0
+27765,,,,,,,4969.44,249.84,5.03
+27766,,,,,,,4318.11,186.93,4.33
+27767,,,,,,,5464.62,302.13,5.53
+27800,033,San Pedro,1.0,San Pedro Centro,Colonia,Urbano,139.86,63.54,45.43
+27804,033,San Pedro,2.0,Barrio San Luis; Viviendas Populares,Colonia,Urbano,22.68,14.22,62.7
+27805,033,San Pedro,1.0,Barrio Nuevo,Colonia,Urbano,34.56,30.24,87.5
+27810,033,San Pedro,8.0,Cerrada San Fernando; Cerrada San Javier; El Ancora; Popular el Fénix; Ampliación el Fénix; Burócratas Municipales; Raúl Gámez Espinoza; Las Palmas,Colonia; Fraccionamiento,Urbano,67.95,26.73,39.34
+27811,033,San Pedro,3.0,INFONAVIT; Eliseo Mendoza Berrueto; Los Nogales,Colonia; Unidad habitacional,Urbano,23.94,12.42,51.88
+27812,033,San Pedro,3.0,Altamira; Altamira; Valle del Norte,Colonia; Ejido; Fraccionamiento,Urbano,19.08,5.13,26.89
+27813,033,San Pedro,3.0,Villas del América; Maura Gómez; La América,Colonia; Fraccionamiento,Urbano,103.14,37.62,36.47
+27820,033,San Pedro,1.0,La Trinidad,Colonia,Urbano,18.0,11.43,63.5
+27822,033,San Pedro,1.0,Popular San Isidro,Colonia,Urbano,24.84,4.95,19.93
+27823,033,San Pedro,1.0,Junta Cívica Francisco I Madero,Colonia,Urbano,1.89,1.62,85.71
+27830,033,San Pedro,2.0,Lázaro Cárdenas; Monterrey,Barrio; Colonia,Urbano,50.22,25.29,50.36
+27838,033,San Pedro,2.0,Ramos Arizpe; Luis Donaldo Colosio,Colonia,Urbano,27.36,7.38,26.97
+27839,033,San Pedro,1.0,Ampliación Lázaro Cárdenas,Colonia,Urbano,24.93,8.91,35.74
+27840,033,San Pedro,2.0,Proletaria Benito Juárez; Ejido el Ancora,Colonia,Urbano,40.32,15.57,38.62
+27845,033,San Pedro,6.0,El Chamizal; El Mirador; Agua Nueva; Diana Laura Rioja de Colosio; Ampliación Agua Nueva; Parque Industrial San Pedro,Colonia; Zona industrial,Urbano,274.95,114.48,41.64
+27846,033,San Pedro,1.0,Aníbal Flores Neira,Colonia,Urbano,12.69,8.37,65.96
+27847,033,San Pedro,1.0,La Quinta,Fraccionamiento,Urbano,34.11,8.73,25.59
+27848,033,San Pedro,2.0,Villa Magisterial los Tulipanes; Del Valle,Colonia,Urbano,11.34,6.03,53.17
+27850,033,San Pedro,7.0,Las Rosas; Barrio Saltillo; El Fénix; Las Habas; Las Margaritas; Las Rosas Popular; El Triángulo,Colonia; Fraccionamiento,Urbano,42.39,23.13,54.56
+27860,033,San Pedro,2.0,Miguel Hidalgo; Obrera Benito Juárez,Colonia,Urbano,26.46,14.4,54.42
+27863,033,San Pedro,3.0,Villas del Desierto; Zona Industrial; Las Misiones,Fraccionamiento; Zona industrial,Urbano,138.15,79.2,57.33
+27870,033,San Pedro,3.0,Los Sauces; Francisco I Madero; Las Catarinas,Colonia; Fraccionamiento,Urbano,127.08,45.9,36.12
+27880,033,San Pedro,3.0,Emiliano Zapata; Barrio de Guadalupe; Valparaíso,Barrio; Colonia; Fraccionamiento,Urbano,77.31,35.82,46.33
+27883,,,,,,,103.14,52.56,50.96
+27890,033,San Pedro,2.0,Francisco Villa; Las Américas,Colonia; Fraccionamiento,Urbano,46.35,12.24,26.41
+27900,009,Francisco I. Madero,1.0,Francisco I Madero Centro,Colonia,Urbano,27.63,13.86,50.16
+27902,009,Francisco I. Madero,3.0,Obrera; Las Vegas; Las Gabrielas,Colonia; Fraccionamiento,Urbano,127.44,38.61,30.3
+27904,009,Francisco I. Madero,6.0,Montemayor; Insurgentes; Isaura Chávez de Montemayor; Madero; Solidaridad; Las Brisas,Colonia; Fraccionamiento,Urbano,89.37,31.23,34.94
+27905,009,Francisco I. Madero,8.0,Residencial Paraíso; Ejido Nuevo Linares; San Alberto II; Zaragoza; 2 de Marzo; Cerrada San Alberto; 7 de Abril; Torres del PRI,Colonia; Fraccionamiento,Urbano,198.18,51.75,26.11
+27906,009,Francisco I. Madero,15.0,San Francisco; Residencial los Nogales; San Francisco; San Francisco VI; Niños Héroes; Nuevo Jaboncillo; Madero; Benito Juárez; 5 de Abril; Sector Seis; Gustavo Díaz Ordaz; Pueblo Nuevo; 8 de Abril; Sector Siete; Nuevo Madero,Colonia; Fraccionamiento,Urbano,377.73,129.69,34.33
+27907,009,Francisco I. Madero,3.0,Fresno del Sur; Nuevo Linares; San Alberto,Colonia; Fraccionamiento,Urbano,116.64,41.4,35.49
+27908,009,Francisco I. Madero,5.0,Residencial el Fresno; Pinabetes; Corralitos; Fresno del Norte; Corralitos,Colonia; Fraccionamiento,Urbano,99.72,36.0,36.1
+27911,009,Francisco I. Madero,1.0,Hidalgo,Ejido,Urbano,93.24,3.42,3.67
+27913,009,Francisco I. Madero,8.0,San Juan de Ulúa; Colón; Santa María (Santa María de Arriba); Amabizkar; Benito Valenzuela; Ana Victoria; La Esperanza; Nuevo Lequeitio,Ejido; Ranchería,Rural,2064.78,965.88,46.78
+27914,009,Francisco I. Madero,15.0,Buenavista de Arriba; Florencia; Las Mercedes; Alberto Ibarra Moreno; Ana Carmen Tricio Haro; Benjamín Rivera González; Ernesto Sedma (Noria Buenavista); J Jesús Ramírez Hernández; José Luis Aguilera; Muba; Nicolás Muñiz Méndez (Sector Número Uno); Nogalera (César Muñiz); Noria Florencia; Noria Sector Número Dos; Noria Tres,Ejido; Ranchería; Rancho,Rural,2218.32,888.48,40.05
+27915,009,Francisco I. Madero,1.0,Lequeitio,Ejido,Urbano,63.54,17.01,26.77
+27916,009,Francisco I. Madero,19.0,Corralitos; El Porvenir (El Porvenir de Arriba); La Florida; San Esteban de Egipto; Palestina (El Porvenir); La Montañesa (Florida Libertad); La Amapola; La Argolla; Quinta Don Pancho; Florida Libertad; La Noria; Los Cuates; Lupita; Las Julias (Faviola Carolina Gómez Salcido); Noria del Alto; Noria Sector Ocho (Noria Dos); Óscar Javier Campos Sifuentes; San Gonzalo (La Aurora); Tolibia [Sociedad de Producción Rural],Ejido; Granja; Ranchería,Rural; Urbano,2938.05,1058.58,36.03
+27917,009,Francisco I. Madero,17.0,Las Virginias; San Agustín de Ulúa; Ampuero (Las Vegas); Beta San Gabriel; David Flores; El Trébol Dos; De los Santos; Francisco I Madero (Banco de Londres); La Estrella; Los Trejo (Los Chiveros); La Pompita; Noria del Naranjo; Noria Santo Niño; Pedro Ramírez Quevedo (El Papalote); Rubén Castañeda Vázquez; San Ramiro; Vidal Vázquez Barrios,Ejido; Fraccionamiento; Ranchería,Rural,3683.34,1563.48,42.45
+27918,009,Francisco I. Madero,18.0,Fresno del Norte (José Guadalupe Villegas); Jaboncillo; Nuevo León; Seis de Octubre (Santo Niño); Alamito; Ángel del Hoyo; Los Abuelos; Alamito (Ignacio Martínez Tricio); Caseta Treinta y Cinco más 432; José Ángel García Cabrera; La Tres; Las Tres Nenas; Lazarín González; Noria del Grupo de los Amarillos; Noé Saldaña; Pequeña Santo Niño; Toro Moro; Villas del Fresno,Ejido; Ranchería,Rural,2759.58,1187.55,43.03
+27920,009,Francisco I. Madero,12.0,El Venado; Diana; El Cañón; El Camarón; El Dorado; El Refugio; Jacaranda (Filipinas); La Botella; Rancho de los Santos; La Negra; Otzanduri; Providencia del Norte,Ejido; Granja; Ranchería,Rural,5391.72,1965.96,36.46
+27923,009,Francisco I. Madero,14.0,Covadonga; El Cántabro; Finisterre; San Salvador de Arriba; Dieciocho de Marzo; Cántabro Progreso (El Veintiocho); El Cántabro; Francisco Vega; La Marsellita (Marsella Dos); Marsella (Santa Ligia); San Gabriel; San Isidro; San Martín (Covadonga); Tierra Blanca,Ejido; Ranchería,Rural,5506.2,2284.38,41.49
+27924,009,Francisco I. Madero,13.0,San José de la Niña; El Botecito; El Cinco; El Encanto; Axa; La Pinta; Mena Chiqui; Noria Sector Seis; Santa María 2; Sector Cuatro; Sector Dos (Pascual Esparza Soto); Sector Uno; WX,Ejido; Granja; Ranchería; Rancho,Rural,2427.3,1189.89,49.02
+27925,009,Francisco I. Madero,10.0,La Coruña; La Pinta; El Once (Guillermo Garza); Francisco Aranzaba; Grupo Covadonga [Sociedad]; Lequeitio (Víctor Handall); Luz de Luna (Andrés Izaguirre); Noria de Ramón Marrufo; Ramón Marrufo; Sector Uno B Lequeitio (Teodoro López),Ejido; Ranchería,Rural,2961.54,1107.09,37.38
+27926,009,Francisco I. Madero,8.0,San Manuel; Yucatán; Francisco Rodríguez Delgado; El Cerrito; Huitrón (Heriberto Ochoa); Saloña (Tres Norias); Tomasa Alonso; Vasconia,Ejido; Ranchería,Rural,2340.09,976.41,41.73
+27927,009,Francisco I. Madero,12.0,Batopilas; Alonso Tegui; Batopilas; Castrejana; El Chaparro; Guadalupe (Las Lupes); La Aurora; La Trinidad; Lanchares; La Nueva Trinidad; Toberas; Villa Verde,Ejido; Granja; Ranchería,Rural,3947.58,1138.32,28.84
+27930,009,Francisco I. Madero,4.0,El Milagro; El Terraceño; San Elías del Álamo; Trincheras,Ejido; Ranchería,Rural,26185.05,5329.89,20.35
+27933,009,Francisco I. Madero,1.0,Charcos de Risa,Ejido,Rural,25996.68,565.2,2.17
+27934,009,Francisco I. Madero,2.0,La Noria; Tres Manantiales (La Parrita),Ranchería,Rural,57971.43,7121.7,12.28
+27935,009,Francisco I. Madero,5.0,Felipe Ángeles; La Noria de Linda Vista; La Pezuña; Linda Vista; Norias de Felipe Ángeles,Ejido; Ranchería,Rural,38461.5,28211.22,73.35
+27936,009,Francisco I. Madero,2.0,Río Aguanaval; Río Aguanaval,Ejido; Ranchería,Rural,54785.34,9446.67,17.24
+27937,009,Francisco I. Madero,1.0,Ojo de Agua (Zona de Manantiales),Ranchería,Rural,37779.66,2087.01,5.52
+27940,033,San Pedro,3.0,Luchana; Santa Teresa; Luchana Dos,Colonia; Pueblo; Ranchería,Rural; Urbano,886.59,255.42,28.81
+27943,033,San Pedro,8.0,El Retiro; Aquiles Serdán; El Estribo; El Cosaco; El Ranchito (El Faro); La Palma; La Esperanza; Pequeña Lote Cuatro Concordia,Ejido; Ranchería,Rural,4741.92,1529.1,32.25
+27944,033,San Pedro,19.0,Alejo González (Bilbao); La Fe; Veinte de Noviembre (Santa Lucía); Diez de Mayo (Las Casitas); Primero de Mayo (Algorta); San Rafael de Arriba; Emiliano Zapata (Albia); Diez de Mayo (El Chorizo); Algorta; Diez de Mayo (El Grupo); Diez de Mayo (Los Ramírez); Grupo Número Tres (Ejido Alejo González); La Fe; Las Carretas; Marte; Mitla; Noria Algorta Número 2; Noria Algorta Número 3; San Francisco de la Fe,Ejido; Ranchería; Rancho,Rural,7719.93,3122.91,40.45
+27945,033,San Pedro,10.0,La Victoria; Sofía de Arriba; Nuevo Mundo; Santa Ana; Vega Larga; Cuauhtémoc Cárdenas (Medio Pulmón); La Palma; San Carlos de la Fe; Santa Ana (Santa Ana de Arriba); Tres Estrellas,Ejido; Ranchería,Rural,4988.7,1736.01,34.8
+27946,033,San Pedro,11.0,Vigo (Bella Vista); Gabino Vázquez (Begoña); Lagos de Moreno (Ampueros); Félix Ramírez (Gavilanes); Maravillas; Purísima de Rubio; Purísima de Rubio; San José; San Alberto la Herradura (Archandas); San Ignacio; Don José (El Recuerdo),Colonia; Ejido; Ranchería; Rancho,Rural,4824.45,1644.12,34.08
+27948,033,San Pedro,17.0,Lázaro Cárdenas (Dolores); Santa Mónica; Pequeña de Urquizo; Beta Santa Mónica [Sociedad de Producción Rural]; Agrícola Aquiles Serdán Número Dos; El Gatuño; Emiliano Zapata (Las Jaulas); La Noria Número Uno (Lázaro Cárdenas); Guadalupe Ramírez; Noria Sector Tres A (Ejido Luchana); Parcela Uno de Aquiles Serdán; El Jacalón; Presa de Guadalupe (Vida Nueva); Sociedad Bellavista (Ejido Luchana); El Chubasco; Vida Nueva (Las Palmas); Vida Nueva Uno,Colonia; Ejido; Granja; Ranchería; Rancho,Rural,9211.23,2799.45,30.39
+27950,033,San Pedro,7.0,Urquizo; Concordia (La Rosita); La Rosita; San Luis de Gurza; El Triángulo (Vicente Vázquez Ontiveros); Miguel del Hoyo; Doroteo Arango,Ejido; Rancho,Rural; Urbano,402.39,42.3,10.51
+27953,033,San Pedro,17.0,San Isidro; Bolívar; La Carolina (La Nueva Carolina); Ricardo Flores Magón; San Antonio de Gurza; San Francisco de Gurza (Santa Rosa); Carolina del Norte; Carolinas; Charco Verde; El Destino de Abajo de San Isidro; Flores Magón; Héctor Chapa; El Cristo; Rafael Padilla Medina (El Olmo); San Antonio de Gurza; San Isidro (El Jacalón); Santa Rita,Ejido; Ranchería; Rancho,Rural,7994.61,3225.69,40.35
+27954,033,San Pedro,15.0,Tacubaya; Buenavista; Candelaria; San Esteban de Abajo; Santa Elena; El Triángulo; Tacuba; San Pedro (José Ruiz Velázquez); Doña Blanca; La Fe; La Pentalfa; Nueva Candelaria; Panamá; San Agustín; Tacuba,Ejido; Ranchería; Rancho,Rural,4299.66,1780.47,41.41
+27955,033,San Pedro,8.0,Santa Sofía (Sofía de Abajo); San Felipe (San Felipe de Purcell); San Marcos; San Rafael de Abajo; Ignacio Zaragoza; Las Mercedes [Agrícola]; Nuevo San Juan Bautista; San Patricio,Ejido; Ranchería,Rural,8114.67,2921.58,36.0
+27956,033,San Pedro,3.0,Alejandría; Santiago; Tacubaya Uno (San José de los Álamos),Ejido; Ranchería,Rural,3424.59,553.23,16.15
+27957,033,San Pedro,10.0,Manuel Samaniego Aguilar; San Francisco de Arriba; San Lorenzo; Santa Eulalia; Progreso; La Noria de Progreso; Los Arenales; Pequeña Propiedad Urquizo; San Ignacio [Establo]; San Ignacio Dos,Ejido; Ranchería; Rancho,Rural,5550.12,1823.49,32.85
+27958,033,San Pedro,21.0,Santa Brígida; Reynosa; San Pablo; San Ignacio; Gatas Mochas; Carlos Salinas de Gortari (San Salvador); La Ciudadela (El Eucalipto); El Porvenir (El Siete); El Retiro Viejo; El Venado; Estrellita del Norte (El Retiro Nuevo); Estrellita del Norte (Santa María); Estrellita del Norte (Santa María); La Casa de la Noria; Santo Tomás; Morelos y Pavón; Santo Tomás; Los Rebeldes; San Pablo; Santo Tomás; Santo Tomás (Ernesto Meléndez),Ejido; Ranchería; Rancho,Rural,4059.63,1592.19,39.22
+27960,033,San Pedro,14.0,El Porvenir de Abajo; El Áncora (La Independencia); Patrocinio; Santa María; El Cairo; Las Margaritas; Las Margaritas; Las Pistolas; San Roque; San Roque 2; Santa Anita; Santa Anita Uno (El Jacalón); Santa Anita Medio Lote (Gabriel Díaz López); Santa María,Ejido; Ranchería,Rural,3789.99,1613.16,42.56
+27963,,,,,,,70007.22,31271.76,44.67
+27964,,,,,,,62790.93,7707.69,12.28
+27965,033,San Pedro,6.0,Nuevo Delicias; El Rayo; El Pinto; La Candelaria; Nueva Candelaria; San Francisco del Valle,Ejido; Ranchería; Rancho,Rural,20082.15,4431.33,22.07
+27966,,,,,,,35020.35,17639.28,50.37
+27967,033,San Pedro,2.0,Nueva Victoria; Margarita del Norte,Ejido,Rural,69249.06,11373.21,16.42
+27970,033,San Pedro,17.0,El Nilo; Frontera; Mayrán; San Miguel; Cleto; Presa de Cleto; Tebas y Palmira; La Encantada (Carlos Sifuentes Ugalde); La Lucecita (La Luz Nueva); La Luz (La Luz Vieja); Menfis; San Nicolás; San Salvador (El Despepite); Santa Rita; Santo Niño; Tebas; Tebas y Palmira,Ejido; Ranchería,Rural,28649.34,17068.32,59.58
+27972,,,,,,,51209.46,44043.48,86.01
+27973,,,,,,,55991.07,21769.47,38.88
+27974,,,,,,,39381.12,13161.6,33.42
+27975,033,San Pedro,2.0,El Mezquite; Nuevo San Pedro (La Puerta),Ranchería,Rural,42924.51,10158.03,23.66
+27976,033,San Pedro,1.0,Mala Noche y Arracadas,Ranchería,Rural,82055.25,21064.95,25.67
+27977,033,San Pedro,1.0,Rincón de García (Rincón de García Chacón),Ranchería,Rural,34255.17,368.01,1.07
+27978,,,,,,,44925.3,798.93,1.78
+27980,024,Parras,4.0,Estrella; Márquez de Aguayo; Parras de la Fuente Centro; Jardines del Márquez,Colonia,Urbano,393.3,116.55,29.63
+27983,024,Parras,5.0,Santo Niño; Tacubaya; Lázaro Cárdenas; Rincón del Refugio; Del Sombreretillo,Barrio; Colonia,Urbano,316.35,44.46,14.05
+27984,024,Parras,6.0,Agua de los Padres; Ojo de Agua; Saltillo 400; PRI 92; Sol Azteca; El Mirador,Colonia,Urbano,252.72,10.8,4.27
+27985,024,Parras,7.0,CIPSA; Ciudadela; Miramar; Hacienda los Viñedos; Nuevo Sol; Viñedos del Márquez; Esmeralda,Colonia,Urbano,258.21,22.05,8.54
+27986,024,Parras,9.0,Eliseo Mendoza Berrueto; Las Tres Lomas; De La Loma; Del Santuario; Macuyu; De La Tequila; La Ermita de Guadalupe; Santa María; San Antonio,Barrio; Colonia; Fraccionamiento,Urbano,394.2,91.62,23.24
+27987,024,Parras,9.0,Rogelio Montemayor; Federico Cárdenas; Independencia; INFONAVIT Nogalera; Vidriera; Nogalar; Los Ángeles; Quintas del Valle; Parras,Colonia; Ejido; Unidad habitacional,Urbano,520.56,77.85,14.96
+27988,024,Parras,4.0,Antigua Guayulera; Burócratas; Hacienda del Rosario; Los Arcos,Colonia,Urbano,96.66,15.21,15.74
+27989,024,Parras,13.0,Profesor Humberto Moreira Váldez; Parras 85 (Y Griega); El Vergel; Emiliano Zapata; José G Madero; Luz Rodriguez de las Fuentes; Valle de Parras; Del Refugio; Las Palmeras; Rincón del Montero; Del Perico; Guillermo Urbina; Los Barrios,Barrio; Colonia; Fraccionamiento,Urbano,980.01,135.9,13.87
+27990,024,Parras,22.0,Pomona II; La Requena (La Requena de Fátima); El Progreso (San Isidro del Progreso); Santa María de las Esperanzas; Las Gordas (Las Conchas); La Luz; El Refugio (La Quiroga); Providencia (Maravillas Uno); Cuatro Hermanos (El Sol); Grande; La Candelaria; El Mimbre; El Sol; Madero [Estación]; El Sacramento (Sacramento de la Jarosa); San José de Mahoma; Paila; San Rafael de los Milagros; Santa María (Santa María Número Tres); Talía; Veintiocho de Agosto; San Carlos,Colonia; Ejido; Ranchería; Rancho,Rural,165542.4,40870.62,24.69
+27991,024,Parras,6.0,La Morita; Garambullo; Jalapa; Las Ánimas; Notillas; San José de la Unión,Barrio; Ejido,Rural,79726.05,7747.74,9.72
+27992,024,Parras,8.0,Nuevo Sabanilla (Sabanilla); Las Abras; La Candelaria de los Yeguales; La Constancia; Sabanilla Dos (Sabanilla del Tapón); San Rafael de los Yeguales; El Siete de Enero (El Mezquite); Tanque Nuevo,Ejido; Ranchería; Rancho,Rural,105011.19,5060.88,4.82
+27993,024,Parras,11.0,San Lorenzo; Santa Isabel y Santa Rita Dos; Boquillas del Refugio; Cuatro de Marzo; San Isidro; Cadillal; Cerro Colorado; San Francisco del Progreso; San Lorenzo (Casa Madero); San Rafael de la Hedionda; Santa Isabel y Santa Rita,Ejido; Hacienda,Rural,138029.49,33006.15,23.91
+27994,024,Parras,14.0,Sombreretillo; San Miguel el Alto; El Porvenir; Jazminal; Los Castro; El Cinco (Cinco de Mayo); El Durazno; Abrevadero; Huariche; La Presa; Los Hoyos (El Potrero); San José de Patagalana; San Miguel; Seis de Enero,Ejido; Ranchería; Rancho,Rural,104329.08,6557.04,6.28
+27995,024,Parras,3.0,Menchaca (Tanque de Menchaca); San Francisco del Barrial; El Capulín,Ejido,Rural,110743.83,2692.35,2.43
+27996,024,Parras,19.0,La Vega; El Porvenir de Abajo; Tizoc; El Saucillo; Bajío del Calabacillal; El Carmen; La Paloma; Cruz Verde; Ganivete; Presa de San Antonio; Santa Cecilia (La Cecilia); Seguín; Ciénega del Carmen; El Mesteño; Loma Bonita (La Vega); Palo Alto (El Carrizal); Piedra Blanca; Trincheras; Veinte de Noviembre (Veinte de Noviembre Nuevo),Ejido; Ranchería; Rancho,Rural,254796.57,9585.09,3.76
+27997,024,Parras,1.0,El Amparo (La Peña),Ejido,Rural,90441.99,17988.12,19.89
